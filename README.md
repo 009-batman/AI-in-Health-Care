@@ -157,5 +157,5 @@ Tentukan lisensi proyek Anda di sini (mis. MIT) dan tambahkan file `LICENSE`.
 
 ## Kontributor
 
-Dibuat oleh **<nama Anda>**.
+Dibuat oleh **<Ayumna, Binar, Desty>**.
 
