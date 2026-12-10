@@ -1,0 +1,1725 @@
+﻿id_pasien,tanggal_kunjungan,umur,jenis_kelamin,keluhan,durasi_hari,skala_nyeri,poli_rujukan
+PS0001,2026-02-07,81,P,kelopak mata bengkak,16,3,Mata
+PS0002,2026-08-12,59,L,"keluhan badan lemas, meriang makin parah",30,1,Umum
+PS0003,2026-11-03,58,P,keluhan batuk berdarah juga batuk berdahak lama sejak kemarin,8,3,Paru
+PS0004,2026-09-09,14,L,panu disertai jerawat meradang sama bentol-bentol makin parah,14,5,Kulit
+PS0005,2026-10-12,55,L,sudah beberapa hari pandangan dobel dan mengganggu aktivitas,30,6,Mata
+PS0006,2026-10-22,61,L,cepat lelah saat naik tangga disertai jantung berdebar dan nyeri dada sebelah kiri,29,10,Jantung
+PS0007,2026-03-07,13,L,keluhan bentol-bentol disertai kulit bersisik,3,8,Kulit
+PS0009,2026-03-31,84,P,kejang juga wajah mencong makin parah,11,7,Saraf
+PS0010,2026-04-17,44,L,sulit menekuk lutut sama leher kaku,30,5,Orthopedi
+PS0013,2026-06-06,57,P,sudah beberapa hari pilek ringan terutama malam hari,14,9,Umum
+PS0014,2026-05-26,63,L,"dok saya pendengaran berkurang sama sinus nyeri, sakit tenggorokan dan mengganggu aktivitas",12,6,THT
+PS0015,2026-06-29,36,L,sesak saat berbaring sejak kemarin,7,5,Jantung
+PS0016,2026-10-17,67,P,"saya mimisan, telinga keluar cairan makin parah",16,1,THT
+PS0018,2026-10-06,67,L,"sudah beberapa hari asma kambuh juga sesak napas, batuk kering terus, mual",3,9,Paru
+PS0019,2026-02-06,34,L,sudah beberapa hari sering haus,4,10,Penyakit Dalam
+PS0020,2026-02-09,44,L,"dada terasa tertekan, sesak saat aktivitas, kaki bengkak",10,7,Jantung
+PS0021,2026-05-01,80,L,mata terasa mengganjal sama mata gatal hilang timbul,5,10,Mata
+PS0024,2026-07-18,42,L,dok saya sakit saat mengunyah juga sakit gigi makin parah,15,6,Gigi
+PS0026,2026-05-02,19,L,sembelit juga mual muntah sama sering kencing malam dan mengganggu aktivitas,18,5,Penyakit Dalam
+PS0027,2026-03-29,82,L,dok saya tangan gemetar juga sakit kepala sebelah terutama malam hari,17,3,Saraf
+PS0028,2026-02-19,13,P,sudah beberapa hari mata terasa mengganjal dan mata gatal banget,14,10,Mata
+PS0029,2026-11-18,65,L,batuk berdahak lama sama napas pendek terutama malam hari,21,8,Paru
+PS0030,2026-04-07,63,P,"sudah beberapa hari sinus nyeri juga mimisan, telinga keluar cairan sejak kemarin",30,3,THT
+PS0031,2026-06-27,83,P,saya mata dan kulit menguning dan perut kembung banget,19,2,Penyakit Dalam
+PS0032,2026-05-14,41,P,sesak saat aktivitas disertai nyeri dada menjalar ke lengan,3,8,Jantung
+PS0033,2026-03-19,79,L,asma kambuh disertai batuk kering terus makin parah,6,9,Paru
+PS0034,2026-08-29,38,P,kulit bersisik sama kulit kering dan pecah terutama malam hari,14,7,Kulit
+PS0035,2026-07-14,27,L,badan lemas juga meriang banget,25,1,Umum
+PS0036,2026-11-15,80,P,keluhan tangan kebas sama bicara pelo sama kesemutan makin parah,4,4,Saraf
+PS0037,2026-02-05,71,P,saya nyeri dada sebelah kiri disertai tekanan darah tinggi sama nyeri dada menjalar ke lengan juga demam,25,6,Jantung
+PS0038,2026-03-22,80,L,"nyeri lutut, bahu kaku",1,5,Orthopedi
+PS0039,2026-07-25,57,L,keluhan tangan gemetar disertai tangan kebas dan mengganggu aktivitas,14,7,Saraf
+PS0040,2026-02-22,29,L,saya sendi bengkak sama tangan sulit digerakkan setelah benturan makin parah,15,5,Orthopedi
+PS0041,2026-02-19,75,L,nyeri saat tarik napas dan batuk berdarah banget,16,3,Paru
+PS0042,2026-06-11,24,L,batuk kering terus disertai asma kambuh banget,3,1,Paru
+PS0043,2026-05-01,21,L,"demam, kepala agak berat sejak kemarin",24,9,Umum
+PS0044,2026-01-06,59,L,cepat lelah saat naik tangga dan dada terasa tertekan,20,8,Jantung
+PS0046,2026-01-18,67,P,saya nyeri pinggang disertai sulit menekuk lutut,20,3,Orthopedi
+PS0047,2026-01-28,64,L,nyeri lutut banget,1,1,Orthopedi
+PS0048,2026-10-26,20,P,sering kencing malam sama gula darah tinggi juga nyeri ulu hati disertai demam terutama malam hari,12,9,Penyakit Dalam
+PS0049,2026-02-04,65,P,"sudah beberapa hari mual muntah dan sembelit, gula darah tinggi",16,7,Penyakit Dalam
+PS0050,2026-01-19,25,P,sudah beberapa hari mata perih disertai pandangan dobel dan mengganggu aktivitas,27,2,Mata
+PS0051,2026-07-16,31,L,dok saya tangan kebas juga tangan gemetar dan sakit kepala sebelah banget,3,5,Saraf
+PS0052,2026-09-26,29,P,"dok saya meriang, nafsu makan turun dan pusing",3,9,Umum
+PS0053,2026-09-19,39,L,saya sering haus juga diare juga lemas dan mengganggu aktivitas,7,6,Penyakit Dalam
+PS0054,2026-08-13,37,L,"saya badan lemas, nafsu makan turun banget",20,5,Umum
+PS0055,2026-06-06,27,L,keluhan bisul dan rambut rontok parah makin parah,12,6,Kulit
+PS0056,2026-04-11,82,P,keluhan diare dan mual muntah makin parah,26,3,Penyakit Dalam
+PS0057,2026-06-02,14,P,"mimisan disertai suara serak, pusing :(",19,5,THT
+PS0058,2026-07-17,81,P,tangan gemetar sama bicara pelo,2,7,Saraf
+PS0059,2026-06-04,41,P,"keluhan cepat lelah saat naik tangga disertai kaki bengkak, dada terasa tertekan terutama malam hari",18,3,Jantung
+PS0062,2026-11-07,36,P,saya kepala agak berat,8,4,Umum
+PS0063,2026-04-14,68,L,saya batuk kering terus dan mengganggu aktivitas,20,6,Paru
+PS0064,2026-09-05,59,P,diare juga mata dan kulit menguning disertai sering kencing malam,13,1,Penyakit Dalam
+PS0065,2026-01-21,71,P,dok saya mata gatal,6,1,Mata
+PS0066,2026-08-29,56,L,saya nyeri saat tarik napas dan batuk kering terus,14,10,Paru
+PS0067,2026-03-26,61,P,leher kaku sama nyeri punggung bawah juga mual sejak kemarin,21,9,Orthopedi
+PS0068,2026-05-28,49,P,berat badan turun drastis dan nyeri ulu hati,18,7,Penyakit Dalam
+PS0069,2026-08-11,28,L,sudah beberapa hari telinga keluar cairan disertai pendengaran berkurang hilang timbul,9,5,THT
+PS0070,2026-09-28,24,L,panu dan gatal-gatal di kulit sejak kemarin,1,3,Kulit
+PS0071,2026-08-30,56,P,saya nyeri saat tarik napas dan batuk berdarah,2,3,Paru
+PS0072,2026-02-10,76,P,"dok saya pandangan dobel, mata gatal, mata perih banget",28,3,Mata
+PS0073,2026-05-23,82,P,mata perih sejak kemarin,24,2,Mata
+PS0074,2026-08-19,68,P,keluhan tangan gemetar,16,6,Saraf
+PS0075,2026-10-07,60,P,dok saya nafsu makan turun dan pilek ringan hilang timbul,10,7,Umum
+PS0076,2026-11-29,32,P,keluhan silau saat lihat cahaya sama pusing banget,7,4,Mata
+PS0077,2026-10-20,22,L,sudah beberapa hari kepala agak berat dan tidak enak badan dan demam juga lemas terutama malam hari,10,5,Umum
+PS0078,2026-07-17,17,P,gusi bengkak dan mengganggu aktivitas,29,9,Gigi
+PS0080,2026-03-09,63,P,pusing berputar dan mengganggu aktivitas,3,9,Saraf
+PS0081,2026-02-05,23,L,"sembelit, mual muntah makin parah",18,4,Penyakit Dalam
+PS0082,2026-04-13,14,L,dok saya jerawat meradang,16,4,Kulit
+PS0083,2026-08-28,35,P,"dok saya sesak saat aktivitas sama nyeri dada menjalar ke lengan, sesak saat berbaring dan pusing makin parah",29,1,Jantung
+PS0084,2026-11-03,50,L,sudah beberapa hari sesak napas juga nyeri saat tarik napas,10,9,Paru
+PS0085,2026-07-24,26,L,sudah beberapa hari tidak enak badan disertai pilek ringan terutama malam hari,21,9,Umum
+PS0086,2026-11-12,81,P,sudah beberapa hari mata perih dan mata berair terus sama demam terutama malam hari,27,3,Mata
+PS0088,2026-02-03,56,P,"gula darah tinggi, nyeri ulu hati dan mengganggu aktivitas",15,7,Penyakit Dalam
+PS0089,2026-09-02,57,P,menggigil juga kepala agak berat,29,7,Umum
+PS0090,2026-11-13,39,P,mata perih dan banyak kotoran mata disertai mata berair terus banget,10,8,Mata
+PS0091,2026-03-31,34,P,kesemutan sama wajah mencong banget,8,9,Saraf
+PS0092,2026-05-01,33,P,gula darah tinggi sejak kemarin,16,2,Penyakit Dalam
+PS0093,2026-03-08,60,L,saya batuk berdahak lama sama nyeri saat tarik napas,13,4,Paru
+PS0095,2026-04-20,53,P,kaki bengkak dan jantung berdebar dan mengganggu aktivitas,13,5,Jantung
+PS0096,2026-11-26,40,L,"sakit kepala sebelah, sering lupa",29,1,Saraf
+PS0098,2026-06-05,29,P,sudah beberapa hari kulit mengelupas dan bisul,14,4,Kulit
+PS0100,2026-01-06,79,L,"saya gula darah tinggi, pusing makin parah",14,1,Penyakit Dalam
+PS0102,2026-06-09,59,L,"keluhan hidung tersumbat dan pendengaran berkurang, mual dan mengganggu aktivitas",7,4,THT
+PS0103,2026-05-15,51,L,dahak kental kehijauan sama asma kambuh makin parah,22,6,Paru
+PS0104,2026-01-18,66,P,keluhan pandangan dobel sama mata perih dan mengganggu aktivitas,16,2,Mata
+PS0105,2026-05-26,35,L,dok saya hidung tersumbat dan suara serak disertai pusing,29,7,THT
+PS0106,2026-03-14,22,L,"dok saya nafsu makan turun, pilek ringan sejak kemarin",13,9,Umum
+PS0107,2026-10-24,73,L,keluhan sering lupa dan mengganggu aktivitas,6,4,Saraf
+PS0108,2026-03-18,46,L,saya sakit gigi dan karang gigi menumpuk banget,9,4,Gigi
+PS0109,2026-07-21,39,P,saya jerawat meradang dan ruam merah juga panu,23,3,Kulit
+PS0110,2026-04-28,67,L,"saya sembelit, nyeri ulu hati banget",1,9,Penyakit Dalam
+PS0111,2026-11-21,54,L,batuk berdarah makin parah,27,10,Paru
+PS0112,2026-06-06,67,P,keluhan batuk kering terus,17,5,Paru
+PS0116,2026-11-20,12,P,dok saya sakit tenggorokan dan sinus nyeri terutama malam hari,1,3,THT
+PS0117,2026-08-15,47,P,dok saya telinga keluar cairan dan sinus nyeri,27,10,THT
+PS0118,2026-01-12,49,P,jantung berdebar dan mengganggu aktivitas,23,6,Jantung
+PS0119,2026-02-17,71,L,gigi goyang dan sakit saat mengunyah hilang timbul,23,6,Gigi
+PS0120,2026-10-01,79,L,saya kejang dan sering lupa juga sakit kepala sebelah hilang timbul,12,9,Saraf
+PS0121,2026-11-26,81,P,nyeri saat tarik napas juga batuk berdahak lama banget,14,10,Paru
+PS0123,2026-09-26,37,L,saya nyeri dada sebelah kiri terutama malam hari,26,6,Jantung
+PS0124,2026-01-09,20,L,saya sakit saat mengunyah dan bau mulut dan sakit gigi banget,14,4,Gigi
+PS0125,2026-09-04,18,L,sakit kepala sebelah disertai demam terutama malam hari,21,6,Saraf
+PS0126,2026-04-28,19,P,pandangan dobel juga mata merah sama banyak kotoran mata,19,10,Mata
+PS0127,2026-05-22,56,P,gigi goyang juga sakit saat mengunyah makin parah,9,8,Gigi
+PS0128,2026-02-21,20,P,sudah beberapa hari mata berair terus makin parah,14,1,Mata
+PS0129,2026-08-03,72,L,napas bunyi ngik dan sesak napas sejak kemarin,14,9,Paru
+PS0130,2026-09-19,14,L,silau saat lihat cahaya dan mata gatal sama lemas,25,3,Mata
+PS0131,2026-08-27,45,P,saya meriang juga tidak enak badan terutama malam hari,3,3,Umum
+PS0132,2026-08-27,66,P,sudah beberapa hari nyeri dada menjalar ke lengan dan jantung berdebar makin parah,10,8,Jantung
+PS0133,2026-05-23,36,L,keluhan diare banget,21,6,Penyakit Dalam
+PS0134,2026-02-03,59,P,"saya batuk kering terus juga batuk berdarah, lemas makin parah",20,5,Paru
+PS0135,2026-07-14,72,P,dok saya sakit gigi dan karang gigi menumpuk dan gusi bengkak banget,23,1,Gigi
+PS0136,2026-08-14,42,L,"dok saya sesak napas disertai batuk berdarah, napas bunyi ngik",6,3,Paru
+PS0137,2026-03-21,69,L,"dok saya sering haus, sering kencing malam makin parah",4,8,Penyakit Dalam
+PS0138,2026-09-25,78,P,"saya telinga berdengung, pendengaran berkurang terutama malam hari",21,1,THT
+PS0140,2026-02-21,48,L,sering haus sejak kemarin,18,6,Penyakit Dalam
+PS0141,2026-01-04,33,L,dok saya pergelangan kaki terkilir disertai nyeri punggung bawah sama demam dan mengganggu aktivitas,21,1,Orthopedi
+PS0144,2026-11-15,38,L,"silau saat lihat cahaya, kelopak mata bengkak disertai penglihatan buram",16,1,Mata
+PS0145,2026-11-26,68,L,gatal-gatal di kulit sama ruam merah,24,6,Kulit
+PS0146,2026-10-20,21,L,kulit bersisik dan ruam merah dan pusing sejak kemarin,25,6,Kulit
+PS0147,2026-11-04,28,P,dok saya sulit menelan banget,6,2,THT
+PS0148,2026-04-06,38,P,sudah beberapa hari gusi bengkak disertai bau mulut hilang timbul,25,4,Gigi
+PS0149,2026-03-11,50,P,dok saya gigi berlubang juga sakit saat mengunyah sejak kemarin,26,6,Gigi
+PS0150,2026-01-04,43,L,keluhan batuk berdarah sama dahak kental kehijauan dan mengganggu aktivitas,4,2,Paru
+PS0151,2026-07-11,70,L,"sembelit, mual terutama malam hari",20,9,Penyakit Dalam
+PS0152,2026-01-13,77,P,dok saya gula darah tinggi disertai diare,14,7,Penyakit Dalam
+PS0153,2026-10-05,62,L,dok saya bau mulut disertai gusi berdarah makin parah,3,1,Gigi
+PS0154,2026-09-15,40,P,saya bisul juga jerawat meradang terutama malam hari,5,5,Kulit
+PS0155,2026-10-01,73,P,keluhan gusi bengkak juga bau mulut,1,7,Gigi
+PS0157,2026-07-14,33,L,dok saya sendi bengkak dan nyeri lutut juga mual,22,9,Orthopedi
+PS0158,2026-09-02,49,L,nyeri pinggang makin parah,5,3,Orthopedi
+PS0159,2026-06-30,71,L,karang gigi menumpuk juga gigi goyang dan mengganggu aktivitas,10,10,Gigi
+PS0161,2026-03-20,75,L,saya nyeri pinggang hilang timbul,22,3,Orthopedi
+PS0162,2026-10-30,58,P,dok saya asma kambuh terutama malam hari,20,2,Paru
+PS0163,2026-02-22,58,P,sudah beberapa hari sakit saat mengunyah disertai gusi bengkak sejak kemarin,14,10,Gigi
+PS0164,2026-06-15,31,L,sudah beberapa hari sesak saat aktivitas dan jantung berdebar banget,21,1,Jantung
+PS0165,2026-08-14,15,L,"gigi goyang sama gusi berdarah, bau mulut hilang timbul",5,2,Gigi
+PS0166,2026-01-06,40,L,bicara pelo sama kesemutan banget,6,1,Saraf
+PS0167,2026-07-31,44,L,"keluhan karang gigi menumpuk, bau mulut disertai gigi berlubang terutama malam hari",24,3,Gigi
+PS0168,2026-09-09,58,P,dok saya pegal-pegal sama demam dan pilek ringan sama mual sejak kemarin,28,9,Umum
+PS0169,2026-01-16,81,P,leher kaku juga nyeri pinggang sama nyeri punggung bawah dan mengganggu aktivitas,17,10,Orthopedi
+PS0170,2026-10-02,24,P,saya mimisan disertai sulit menelan sama suara serak sejak kemarin,7,6,THT
+PS0171,2026-08-22,58,L,sudah beberapa hari berkeringat malam sama lemas makin parah,10,6,Paru
+PS0172,2026-02-26,18,L,"sudah beberapa hari kulit mengelupas, gatal-gatal di kulit terutama malam hari",25,5,Kulit
+PS0173,2026-01-29,62,L,keluhan gigi berlubang dan karang gigi menumpuk dan gigi ngilu saat minum dingin sama mual banget,6,6,Gigi
+PS0174,2026-07-11,59,P,gigi goyang sama karang gigi menumpuk terutama malam hari,1,1,Gigi
+PS0175,2026-04-29,63,P,suara serak dan telinga keluar cairan,21,6,THT
+PS0176,2026-06-26,65,L,jerawat meradang dan ruam merah makin parah,20,5,Kulit
+PS0178,2026-05-03,49,P,saya panu banget,26,10,Kulit
+PS0179,2026-09-05,62,P,dok saya menggigil sama pilek ringan dan pusing,23,6,Umum
+PS0181,2026-08-20,42,P,"nyeri dada sebelah kiri sama tekanan darah tinggi, mual sejak kemarin",10,1,Jantung
+PS0182,2026-01-14,59,L,dok saya kejang makin parah,18,3,Saraf
+PS0184,2026-02-18,40,L,sudah beberapa hari sinus nyeri juga telinga berdengung makin parah,27,5,THT
+PS0185,2026-01-28,36,L,"sulit menelan, suara serak sama pendengaran berkurang banget",16,8,THT
+PS0186,2026-04-06,31,L,pilek ringan dan menggigil,17,9,Umum
+PS0187,2026-07-02,50,P,"sudah beberapa hari amandel bengkak disertai sakit tenggorokan juga mimisan, mual makin parah",12,1,THT
+PS0188,2026-10-27,77,P,berat badan turun drastis juga sembelit hilang timbul,8,1,Penyakit Dalam
+PS0189,2026-11-12,46,L,saya batuk kering terus sama napas bunyi ngik dan mengganggu aktivitas,30,2,Paru
+PS0190,2026-10-02,40,L,saya pusing berputar juga sakit kepala sebelah disertai kejang terutama malam hari,26,5,Saraf
+PS0191,2026-05-29,65,L,sudah beberapa hari jerawat meradang makin parah,24,7,Kulit
+PS0192,2026-01-14,73,L,"dok saya kulit kering dan pecah disertai jerawat meradang, kulit mengelupas",8,7,Kulit
+PS0193,2026-10-15,43,P,keluhan kelemahan separuh badan disertai tangan gemetar makin parah,14,2,Saraf
+PS0194,2026-11-06,37,P,ruam merah dan panu,22,7,Kulit
+PS0195,2026-10-12,48,L,sudah beberapa hari tangan gemetar dan wajah mencong,17,9,Saraf
+PS0197,2026-06-07,1,P,"sudah beberapa hari kulit bersisik, rambut rontok parah hilang timbul",30,7,Kulit
+PS0198,2026-10-15,68,L,saya telinga berdengung sama sakit tenggorokan dan telinga keluar cairan sejak kemarin,25,1,THT
+PS0199,2026-05-16,78,L,"gula darah tinggi, sering haus banget",19,5,Penyakit Dalam
+PS0200,2026-03-13,32,P,saya cepat lelah saat naik tangga disertai nyeri dada menjalar ke lengan,29,1,Jantung
+PS0201,2026-07-31,43,P,dok saya sakit tenggorokan dan mimisan banget,27,2,THT
+PS0202,2026-06-13,37,L,dahak kental kehijauan juga nyeri saat tarik napas banget,14,8,Paru
+PS0203,2026-06-26,56,L,keluhan gigi patah juga gigi ngilu saat minum dingin disertai bau mulut hilang timbul,6,9,Gigi
+PS0204,2026-04-01,81,L,keluhan nyeri dada sebelah kiri makin parah,21,10,Jantung
+PS0205,2026-02-16,79,L,saya nyeri punggung bawah juga nyeri pinggang,5,5,Orthopedi
+PS0206,2026-02-12,21,L,keluhan nyeri ulu hati dan gula darah tinggi sejak kemarin,8,10,Penyakit Dalam
+PS0207,2026-05-06,24,P,napas pendek juga nyeri saat tarik napas banget,23,1,Paru
+PS0208,2026-06-01,53,P,saya berat badan turun drastis disertai sembelit makin parah,7,8,Penyakit Dalam
+PS0209,2026-05-03,77,L,saya nafsu makan turun dan demam hilang timbul,14,4,Umum
+PS0210,2026-07-01,32,P,"dok saya kepala agak berat, menggigil, pusing terutama malam hari",14,5,Umum
+PS0211,2026-06-17,59,L,sudah beberapa hari mata perih dan banyak kotoran mata,7,4,Mata
+PS0212,2026-01-08,66,P,keringat dingin disertai nyeri dada sama nyeri dada menjalar ke lengan sama dada terasa tertekan makin parah,12,8,Jantung
+PS0213,2026-10-14,10,L,dok saya nyeri lutut juga nyeri pinggang juga nyeri punggung bawah banget,24,2,Orthopedi
+PS0214,2026-10-31,45,P,saya telinga berdengung dan amandel bengkak,8,6,THT
+PS0215,2026-06-27,19,P,gusi berdarah banget,25,1,Gigi
+PS0216,2026-11-22,19,L,"keluhan sering kencing malam, perut kembung disertai sembelit banget",16,6,Penyakit Dalam
+PS0217,2026-08-02,16,L,saya gusi berdarah sama gigi ngilu saat minum dingin hilang timbul,29,10,Gigi
+PS0220,2026-04-17,24,L,keluhan kesemutan dan bicara pelo,5,2,Saraf
+PS0221,2026-05-05,85,L,sering kencing malam dan mengganggu aktivitas,5,3,Penyakit Dalam
+PS0222,2026-04-23,10,L,pendengaran berkurang sama telinga berdengung dan mengganggu aktivitas,20,3,THT
+PS0223,2026-06-05,13,L,saya nyeri pinggang dan nyeri lutut terutama malam hari,3,9,Orthopedi
+PS0224,2026-04-02,53,P,keluhan sesak napas disertai napas pendek disertai berkeringat malam hilang timbul,7,7,Paru
+PS0225,2026-02-18,13,L,keluhan nyeri pinggang dan bahu kaku dan tangan sulit digerakkan setelah benturan,3,3,Orthopedi
+PS0226,2026-10-24,11,P,"sudah beberapa hari sakit saat mengunyah sama gigi ngilu saat minum dingin, sakit gigi terutama malam hari",14,2,Gigi
+PS0227,2026-11-26,69,P,saya ruam merah disertai panu sejak kemarin,28,7,Kulit
+PS0228,2026-02-24,43,L,"telinga keluar cairan, amandel bengkak disertai mimisan hilang timbul",12,7,THT
+PS0229,2026-05-11,24,P,"wajah mencong, kejang sejak kemarin",8,8,Saraf
+PS0230,2026-01-09,67,P,keluhan perut kembung dan sering haus disertai demam dan mengganggu aktivitas,3,1,Penyakit Dalam
+PS0232,2026-10-16,38,P,nyeri saat tarik napas disertai batuk berdahak lama juga napas bunyi ngik dan mengganggu aktivitas,19,5,Paru
+PS0233,2026-06-21,57,L,dok saya nyeri lutut sama tangan sulit digerakkan setelah benturan makin parah,19,3,Orthopedi
+PS0234,2026-01-12,65,L,tangan kebas sama sering lupa :(,21,3,Saraf
+PS0236,2026-10-10,45,L,"dok saya jantung berdebar, nyeri dada sebelah kiri sejak kemarin",2,8,Jantung
+PS0237,2026-05-13,43,P,saya sering lupa sama sakit kepala sebelah dan mengganggu aktivitas,6,7,Saraf
+PS0238,2026-09-02,73,L,batuk kering terus terutama malam hari,19,4,Paru
+PS0239,2026-11-22,33,P,"keluhan batuk berdahak lama disertai batuk kering terus, mual",11,6,Paru
+PS0240,2026-04-09,65,P,keluhan menggigil sama tidak enak badan makin parah,20,10,Umum
+PS0241,2026-05-29,49,P,"panu, ruam merah sejak kemarin",21,10,Kulit
+PS0242,2026-06-27,48,L,keluhan nyeri pinggang juga bahu kaku juga tulang nyeri setelah jatuh dan mengganggu aktivitas,11,3,Orthopedi
+PS0243,2026-05-07,83,P,mual muntah juga gula darah tinggi makin parah,8,5,Penyakit Dalam
+PS0244,2026-09-25,59,L,berat badan turun drastis disertai nyeri ulu hati sama mata dan kulit menguning dan pusing sejak kemarin,22,9,Penyakit Dalam
+PS0245,2026-03-14,73,L,sesak saat berbaring sama jantung berdebar makin parah,23,2,Jantung
+PS0246,2026-06-17,26,P,saya gigi patah sama sakit gigi sama lemas hilang timbul,8,3,Gigi
+PS0247,2026-11-04,15,P,anak saya nyeri punggung bawah disertai nyeri pinggang disertai sulit menekuk lutut sejak kemarin,26,4,Orthopedi
+PS0248,2026-02-17,25,L,sudah beberapa hari ruam merah juga panu hilang timbul,17,1,Kulit
+PS0249,2026-10-31,35,L,keluhan gigi goyang sama gigi ngilu saat minum dingin terutama malam hari,24,8,Gigi
+PS0250,2026-04-26,66,L,saya nyeri pinggang makin parah,12,9,Orthopedi
+PS0251,2026-10-21,62,P,saya badan lemas juga tidak enak badan hilang timbul,27,10,Umum
+PS0253,2026-07-26,39,P,"mata terasa mengganjal, silau saat lihat cahaya disertai pandangan dobel banget",16,4,Mata
+PS0254,2026-06-24,41,L,dok saya kesemutan disertai pusing berputar,30,5,Saraf
+PS0256,2026-06-08,16,L,saya leher kaku disertai tulang nyeri setelah jatuh makin parah,12,5,Orthopedi
+PS0258,2026-09-12,46,P,keluhan gigi ngilu saat minum dingin dan gigi patah sejak kemarin,12,7,Gigi
+PS0260,2026-07-07,9,L,keluhan suara serak,14,6,THT
+PS0261,2026-07-05,41,P,keluhan diare sejak kemarin,4,3,Penyakit Dalam
+PS0262,2026-04-19,32,L,keluhan sulit menekuk lutut sama nyeri lutut dan mengganggu aktivitas,28,5,Orthopedi
+PS0263,2026-02-19,61,P,badan lemas,19,9,Umum
+PS0264,2026-09-09,64,L,"menggigil, masuk angin, badan lemas hilang timbul",29,8,Umum
+PS0265,2026-02-25,81,P,saya sesak saat aktivitas juga nyeri dada sebelah kiri sama kaki bengkak,15,7,Jantung
+PS0266,2026-11-20,41,L,"saya nyeri dada menjalar ke lengan, tekanan darah tinggi, lemas banget",26,5,Jantung
+PS0267,2026-08-25,76,P,hidung tersumbat juga telinga berdengung sama suara serak banget,14,10,THT
+PS0268,2026-05-08,83,L,dahak kental kehijauan terutama malam hari,30,8,Paru
+PS0269,2026-03-26,55,P,keluhan sesak saat berbaring hilang timbul,20,5,Jantung
+PS0270,2026-08-07,65,L,bicara pelo juga sakit kepala sebelah makin parah,28,5,Saraf
+PS0271,2026-03-14,82,P,bicara pelo sejak kemarin,21,5,Saraf
+PS0272,2026-02-23,57,L,saya sendi bengkak juga sulit menekuk lutut sama leher kaku,18,1,Orthopedi
+PS0273,2026-11-18,48,L,keluhan sering kencing malam juga sering haus makin parah,23,5,Penyakit Dalam
+PS0274,2026-02-03,43,L,keluhan kulit bersisik sejak kemarin,18,4,Kulit
+PS0275,2026-11-02,18,L,sudah beberapa hari mata berair terus dan mata merah banget,11,5,Mata
+PS0276,2026-02-04,73,P,saya tekanan darah tinggi juga sesak saat aktivitas sama keringat dingin disertai nyeri dada makin parah,5,9,Jantung
+PS0277,2026-10-02,33,L,"dok saya bisul, kulit mengelupas makin parah",15,3,Kulit
+PS0278,2026-01-19,69,P,saya meriang makin parah,24,5,Umum
+PS0279,2026-02-17,5,P,"keluhan gusi berdarah, bau mulut hilang timbul",4,3,Gigi
+PS0280,2026-09-08,53,P,sering haus disertai diare terutama malam hari,14,8,Penyakit Dalam
+PS0281,2026-01-03,57,P,keluhan sesak saat aktivitas dan mengganggu aktivitas,13,3,Jantung
+PS0282,2026-02-23,65,L,saya gigi berlubang dan gusi berdarah dan sakit saat mengunyah hilang timbul,3,9,Gigi
+PS0283,2026-04-20,22,P,saya batuk kering terus banget,5,2,Paru
+PS0284,2026-08-05,52,P,dok saya badan lemas disertai pegal-pegal makin parah,28,4,Umum
+PS0285,2026-06-25,41,L,keluhan gigi goyang sama karang gigi menumpuk terutama malam hari,16,6,Gigi
+PS0286,2026-06-17,61,L,dok saya bicara pelo dan kejang sejak kemarin,28,6,Saraf
+PS0287,2026-10-17,28,L,keluhan wajah mencong juga sakit kepala sebelah dan mengganggu aktivitas,6,1,Saraf
+PS0288,2026-08-24,9,L,keluhan kulit kering dan pecah juga kulit bersisik banget,29,8,Kulit
+PS0289,2026-05-20,60,L,sudah beberapa hari asma kambuh disertai batuk berdahak lama makin parah,26,4,Paru
+PS0291,2026-01-10,59,L,"bau mulut, sakit saat mengunyah",21,5,Gigi
+PS0292,2026-07-26,66,P,karang gigi menumpuk sama gigi ngilu saat minum dingin sejak kemarin,15,5,Gigi
+PS0293,2026-09-07,22,L,saya mata merah sama mata gatal dan mengganggu aktivitas,2,4,Mata
+PS0294,2026-04-24,20,L,mual muntah sama sering kencing malam,9,2,Penyakit Dalam
+PS0295,2026-05-30,71,P,"dok saya dahak kental kehijauan, batuk berdarah terutama malam hari",16,5,Paru
+PS0296,2026-06-20,22,P,saya ruam merah sama panu makin parah,3,6,Kulit
+PS0297,2026-05-08,3,L,"hidung tersumbat, mimisan makin parah",14,6,THT
+PS0298,2026-04-07,15,L,anak saya gigi berlubang sama sakit gigi juga gigi ngilu saat minum dingin sejak kemarin,11,5,Gigi
+PS0299,2026-10-25,31,L,saya jantung berdebar juga dada terasa tertekan terutama malam hari,29,5,Jantung
+PS0300,2026-01-27,28,L,saya gatal-gatal di kulit dan rambut rontok parah banget,30,4,Kulit
+PS0301,2026-04-26,36,L,"saya bisul, kulit bersisik sama kulit kering dan pecah, pusing terutama malam hari",28,8,Kulit
+PS0302,2026-03-27,17,P,sudah beberapa hari sakit gigi,13,2,Gigi
+PS0303,2026-11-03,75,P,sering lupa,21,6,Saraf
+PS0304,2026-01-24,45,L,keluhan batuk berdarah,10,1,Paru
+PS0305,2026-01-21,20,P,sudah beberapa hari karang gigi menumpuk dan gigi ngilu saat minum dingin makin parah,14,10,Gigi
+PS0306,2026-02-01,80,P,kelemahan separuh badan juga wajah mencong makin parah,11,5,Saraf
+PS0307,2026-05-01,11,L,sudah beberapa hari sulit menelan sama telinga berdengung makin parah,25,9,THT
+PS0308,2026-01-30,13,P,dok saya mata merah juga silau saat lihat cahaya dan mengganggu aktivitas,27,5,Mata
+PS0310,2026-10-22,32,P,demam dan menggigil dan mengganggu aktivitas,4,7,Umum
+PS0312,2026-01-19,48,L,dok saya telinga berdengung disertai mimisan dan mengganggu aktivitas,6,2,THT
+PS0313,2026-01-20,38,P,dada terasa tertekan juga sesak saat berbaring sejak kemarin,23,4,Jantung
+PS0314,2026-02-04,59,L,keluhan mata dan kulit menguning hilang timbul,5,6,Penyakit Dalam
+PS0315,2026-01-26,36,P,berkeringat malam terutama malam hari,16,4,Paru
+PS0316,2026-01-23,43,L,keluhan nyeri ulu hati juga gula darah tinggi banget,26,5,Penyakit Dalam
+PS0317,2026-03-03,70,L,keluhan sulit menekuk lutut disertai nyeri lutut terutama malam hari,24,9,Orthopedi
+PS0318,2026-02-15,23,L,keluhan mata merah disertai penglihatan buram,24,7,Mata
+PS0319,2026-07-14,22,P,nafsu makan turun disertai kepala agak berat makin parah,14,5,Umum
+PS0320,2026-07-31,81,L,dok saya bahu kaku disertai sulit menekuk lutut juga tulang nyeri setelah jatuh sejak kemarin,17,3,Orthopedi
+PS0321,2026-09-26,43,P,"sudah beberapa hari berat badan turun drastis, mual muntah terutama malam hari",13,9,Penyakit Dalam
+PS0322,2026-09-30,58,P,sesak saat aktivitas,11,5,Jantung
+PS0323,2026-08-06,31,P,sudah beberapa hari pendengaran berkurang dan sakit tenggorokan dan suara serak,4,8,THT
+PS0324,2026-07-20,70,L,saya mata dan kulit menguning disertai pusing makin parah,17,5,Penyakit Dalam
+PS0325,2026-09-03,34,P,"sudah beberapa hari banyak kotoran mata, mata perih dan mengganggu aktivitas",14,3,Mata
+PS0327,2026-09-08,23,L,sudah beberapa hari sering kencing malam disertai mata dan kulit menguning,14,2,Penyakit Dalam
+PS0330,2026-11-12,20,L,dok saya ruam merah sama jerawat meradang disertai pusing,23,4,Kulit
+PS0332,2026-07-08,52,P,sudah beberapa hari gatal-gatal di kulit juga ruam merah terutama malam hari,1,6,Kulit
+PS0334,2026-03-07,37,P,sakit gigi banget,24,7,Gigi
+PS0335,2026-03-22,78,L,"nyeri ulu hati, diare disertai mual sejak kemarin",23,3,Penyakit Dalam
+PS0336,2026-08-26,55,P,dok saya meriang sama masuk angin disertai demam makin parah,20,9,Umum
+PS0337,2026-01-09,41,L,pendengaran berkurang sejak kemarin,21,4,THT
+PS0338,2026-02-05,51,L,saya tangan gemetar disertai sering lupa terutama malam hari,4,3,Saraf
+PS0339,2026-03-10,43,P,gigi ngilu saat minum dingin terutama malam hari,14,9,Gigi
+PS0340,2026-07-16,4,L,saya kulit mengelupas disertai kulit kering dan pecah terutama malam hari,8,2,Kulit
+PS0343,2026-04-11,41,P,sudah beberapa hari jantung berdebar sama tekanan darah tinggi terutama malam hari,14,9,Jantung
+PS0344,2026-06-20,58,P,keluhan penglihatan buram disertai pandangan dobel sama demam dan mengganggu aktivitas,10,7,Mata
+PS0345,2026-07-28,53,L,"dok saya sakit kepala sebelah disertai sering lupa, wajah mencong makin parah",4,1,Saraf
+PS0346,2026-05-06,80,L,"saya badan lemas juga kepala agak berat, pegal-pegal sejak kemarin",10,5,Umum
+PS0347,2026-11-26,40,L,kelemahan separuh badan disertai kesemutan,16,6,Saraf
+PS0348,2026-08-17,10,P,gigi berlubang sama gigi patah disertai gigi goyang sama mual banget,13,7,Gigi
+PS0349,2026-03-19,64,L,sudah beberapa hari sembelit makin parah,28,9,Penyakit Dalam
+PS0350,2026-11-24,16,P,sudah beberapa hari gigi ngilu saat minum dingin disertai bau mulut,19,7,Gigi
+PS0351,2026-07-14,11,P,kulit kering dan pecah disertai rambut rontok parah hilang timbul,16,2,Kulit
+PS0352,2026-10-24,82,P,saya sulit menekuk lutut juga leher kaku dan sendi bengkak banget,7,9,Orthopedi
+PS0353,2026-08-18,10,L,"anak saya mimisan, sinus nyeri sejak kemarin",26,10,THT
+PS0354,2026-11-22,69,L,sudah beberapa hari sering lupa sama tangan kebas juga wajah mencong banget,9,2,Saraf
+PS0356,2026-10-20,60,P,nyeri lutut disertai sulit menekuk lutut sejak kemarin,19,5,Orthopedi
+PS0357,2026-01-19,58,P,"sudah beberapa hari sering lupa dan kelemahan separuh badan, kesemutan banget",20,2,Saraf
+PS0358,2026-08-02,16,L,saya pendengaran berkurang disertai sinus nyeri sejak kemarin,6,5,THT
+PS0359,2026-01-25,79,P,saya kesemutan disertai kelemahan separuh badan,9,2,Saraf
+PS0360,2026-06-25,31,P,bahu kaku banget,28,9,Orthopedi
+PS0361,2026-03-04,50,L,"dok saya sesak saat berbaring, sesak saat aktivitas banget",14,6,Jantung
+PS0362,2026-10-26,64,L,nafsu makan turun sama kepala agak berat dan pilek ringan sama mual terutama malam hari,27,8,Umum
+PS0363,2026-04-30,3,L,sudah beberapa hari kulit kering dan pecah juga bisul disertai kulit mengelupas,25,4,Kulit
+PS0364,2026-09-18,35,P,dok saya nyeri dada sebelah kiri sama kaki bengkak makin parah,10,5,Jantung
+PS0365,2026-02-11,70,P,"sendi bengkak, tangan sulit digerakkan setelah benturan",20,3,Orthopedi
+PS0366,2026-11-25,68,P,saya meriang juga pegal-pegal,28,9,Umum
+PS0367,2026-03-31,45,L,saya napas pendek disertai lemas hilang timbul,13,3,Paru
+PS0368,2026-05-07,35,L,dahak kental kehijauan dan batuk kering terus dan mengganggu aktivitas,8,8,Paru
+PS0369,2026-11-18,55,P,dok saya pendengaran berkurang juga sakit tenggorokan sejak kemarin,8,4,THT
+PS0371,2026-07-01,58,L,saya tekanan darah tinggi dan nyeri dada menjalar ke lengan sejak kemarin,17,6,Jantung
+PS0373,2026-03-20,35,L,tidak enak badan dan masuk angin,15,7,Umum
+PS0374,2026-06-23,65,L,"gusi bengkak sama gigi goyang, lemas terutama malam hari",16,6,Gigi
+PS0375,2026-06-05,37,P,keluhan dahak kental kehijauan dan batuk kering terus dan mengganggu aktivitas,5,10,Paru
+PS0376,2026-10-18,30,P,tidak enak badan terutama malam hari,24,10,Umum
+PS0377,2026-11-28,73,L,bau mulut terutama malam hari,23,5,Gigi
+PS0378,2026-04-29,81,L,sembelit dan mata dan kulit menguning makin parah,2,5,Penyakit Dalam
+PS0379,2026-02-13,18,P,saya pendengaran berkurang disertai sakit tenggorokan disertai mimisan banget,28,1,THT
+PS0381,2026-02-24,48,P,"keluhan nyeri dada sebelah kiri dan dada terasa tertekan, kaki bengkak",17,10,Jantung
+PS0382,2026-05-22,58,P,napas pendek disertai batuk berdarah terutama malam hari,14,10,Paru
+PS0383,2026-03-03,25,P,gusi berdarah dan gigi goyang terutama malam hari,15,10,Gigi
+PS0384,2026-05-26,24,P,pilek ringan dan mengganggu aktivitas,14,8,Umum
+PS0385,2026-11-04,38,L,gigi patah dan sakit gigi makin parah,10,5,Gigi
+PS0386,2026-05-02,20,L,kejang disertai tangan gemetar sejak kemarin,3,4,Saraf
+PS0388,2026-10-04,29,L,saya batuk berdarah disertai nyeri saat tarik napas juga demam makin parah,8,4,Paru
+PS0389,2026-06-15,71,L,"dok saya kelopak mata bengkak juga silau saat lihat cahaya, pandangan dobel",24,5,Mata
+PS0390,2026-05-07,37,P,nyeri dada sebelah kiri sejak kemarin :(,9,10,Jantung
+PS0391,2026-08-27,39,L,"dok saya masuk angin, demam dan mengganggu aktivitas",26,3,Umum
+PS0392,2026-07-02,77,L,dok saya sulit menelan dan mengganggu aktivitas,19,2,THT
+PS0393,2026-03-23,73,P,sudah beberapa hari tangan sulit digerakkan setelah benturan sama sendi bengkak terutama malam hari,15,8,Orthopedi
+PS0394,2026-09-29,67,P,"keluhan meriang, nafsu makan turun sama tidak enak badan makin parah",1,3,Umum
+PS0395,2026-04-08,73,P,saya kaki bengkak juga cepat lelah saat naik tangga hilang timbul,26,8,Jantung
+PS0396,2026-04-09,56,P,ruam merah terutama malam hari,21,4,Kulit
+PS0397,2026-07-18,6,L,saya bau mulut juga sakit saat mengunyah dan mengganggu aktivitas,2,8,Gigi
+PS0398,2026-07-08,55,P,saya suara serak dan hidung tersumbat banget,17,2,THT
+PS0399,2026-01-23,9,L,keluhan mimisan sama hidung tersumbat banget,26,1,THT
+PS0400,2026-03-05,72,P,"mata gatal, mata perih makin parah",10,4,Mata
+PS0401,2026-04-03,61,P,bicara pelo makin parah,13,6,Saraf
+PS0402,2026-02-21,74,P,badan lemas disertai demam terutama malam hari,12,6,Umum
+PS0403,2026-09-02,26,L,gigi goyang dan karang gigi menumpuk sama bau mulut makin parah,22,9,Gigi
+PS0404,2026-06-30,6,L,saya pendengaran berkurang dan mengganggu aktivitas,27,10,THT
+PS0405,2026-03-06,43,L,sering kencing malam juga sembelit sejak kemarin,28,2,Penyakit Dalam
+PS0406,2026-07-31,13,L,dok saya gigi berlubang dan gigi patah hilang timbul,6,6,Gigi
+PS0407,2026-11-08,49,P,keluhan nyeri pinggang juga pergelangan kaki terkilir terutama malam hari,3,5,Orthopedi
+PS0408,2026-11-04,58,P,sudah beberapa hari tulang nyeri setelah jatuh juga tangan sulit digerakkan setelah benturan sama sendi bengkak,24,6,Orthopedi
+PS0409,2026-10-31,49,P,dok saya tekanan darah tinggi disertai keringat dingin disertai nyeri dada banget,8,5,Jantung
+PS0410,2026-10-10,77,L,saya sesak napas dan batuk kering terus,12,4,Paru
+PS0411,2026-07-13,55,P,"saya panu, kulit kering dan pecah",1,8,Kulit
+PS0412,2026-02-22,53,L,"saya bau mulut dan gusi bengkak, mual hilang timbul",17,7,Gigi
+PS0413,2026-06-15,67,L,"nyeri dada menjalar ke lengan, keringat dingin disertai nyeri dada makin parah",22,6,Jantung
+PS0414,2026-03-03,70,L,"keluhan pilek ringan, menggigil banget",8,10,Umum
+PS0415,2026-04-05,55,P,kelopak mata bengkak disertai mata perih makin parah,20,4,Mata
+PS0416,2026-05-31,20,L,"sudah beberapa hari bicara pelo, pusing berputar makin parah",10,7,Saraf
+PS0417,2026-05-01,26,P,dok saya sering lupa juga kejang sejak kemarin,12,1,Saraf
+PS0418,2026-05-15,60,L,"gigi berlubang disertai gigi goyang, gusi bengkak banget",25,4,Gigi
+PS0419,2026-01-16,16,L,mimisan makin parah,1,3,THT
+PS0420,2026-03-22,26,P,pusing berputar juga bicara pelo juga mual sejak kemarin,26,3,Saraf
+PS0421,2026-08-18,40,L,"sendi bengkak juga sulit menekuk lutut, mual",29,5,Orthopedi
+PS0422,2026-03-03,71,P,"dok saya sendi bengkak, nyeri pinggang terutama malam hari",4,4,Orthopedi
+PS0424,2026-01-22,50,L,keluhan perut kembung sama berat badan turun drastis makin parah,27,5,Penyakit Dalam
+PS0425,2026-10-12,82,L,"saya sering haus sama sering kencing malam, nyeri ulu hati banget",19,1,Penyakit Dalam
+PS0426,2026-05-06,43,P,keluhan berat badan turun drastis dan perut kembung terutama malam hari,18,6,Penyakit Dalam
+PS0428,2026-06-27,50,P,sudah beberapa hari tulang nyeri setelah jatuh makin parah,11,1,Orthopedi
+PS0429,2026-02-28,43,L,pegal-pegal juga demam banget,12,3,Umum
+PS0430,2026-11-19,74,P,bau mulut sama gigi patah,29,4,Gigi
+PS0431,2026-11-27,67,P,"dok saya pilek ringan, pegal-pegal makin parah",14,8,Umum
+PS0432,2026-04-05,23,P,amandel bengkak sama sakit tenggorokan,14,2,THT
+PS0433,2026-10-18,23,L,"saya pegal-pegal sama menggigil, masuk angin dan mengganggu aktivitas",4,5,Umum
+PS0434,2026-07-30,61,L,saya pegal-pegal dan badan lemas,4,1,Umum
+PS0435,2026-04-08,12,L,keluhan pandangan dobel dan penglihatan buram,18,9,Mata
+PS0437,2026-04-28,53,L,keluhan nyeri lutut sama nyeri pinggang dan mengganggu aktivitas,6,5,Orthopedi
+PS0439,2026-05-13,35,P,saya penglihatan buram dan mata perih,14,4,Mata
+PS0440,2026-04-23,29,P,kulit mengelupas sama lemas hilang timbul,23,2,Kulit
+PS0441,2026-09-28,53,L,keluhan gigi berlubang sejak kemarin,5,5,Gigi
+PS0442,2026-09-24,35,L,keluhan sembelit sama mual muntah,6,4,Penyakit Dalam
+PS0443,2026-02-03,66,P,"keluhan sinus nyeri, suara serak dan telinga berdengung",1,5,THT
+PS0445,2026-03-12,47,P,keluhan bicara pelo disertai kelemahan separuh badan juga demam terutama malam hari,2,1,Saraf
+PS0446,2026-04-23,78,P,keringat dingin disertai nyeri dada sama kaki bengkak disertai nyeri dada menjalar ke lengan makin parah,17,4,Jantung
+PS0447,2026-11-24,26,P,dok saya mata gatal sejak kemarin,22,6,Mata
+PS0448,2026-02-24,70,L,keluhan gusi bengkak disertai gigi goyang sejak kemarin,29,6,Gigi
+PS0449,2026-08-23,48,L,dok saya pergelangan kaki terkilir dan bahu kaku terutama malam hari,11,3,Orthopedi
+PS0451,2026-07-14,27,L,nafsu makan turun makin parah,26,6,Umum
+PS0452,2026-10-19,66,L,dok saya meriang dan pusing sejak kemarin,19,10,Umum
+PS0453,2026-10-15,45,L,keluhan pilek ringan disertai nafsu makan turun hilang timbul,5,1,Umum
+PS0454,2026-08-04,50,P,kaki bengkak makin parah,30,6,Jantung
+PS0456,2026-02-14,1,L,sudah beberapa hari bisul dan panu disertai ruam merah makin parah,5,10,Kulit
+PS0457,2026-04-09,48,L,kulit bersisik dan ruam merah dan mengganggu aktivitas,7,10,Kulit
+PS0459,2026-06-17,51,P,sudah beberapa hari gatal-gatal di kulit makin parah,18,4,Kulit
+PS0460,2026-05-04,30,L,gigi ngilu saat minum dingin sama gusi bengkak hilang timbul,3,5,Gigi
+PS0461,2026-03-30,30,P,nyeri pinggang sejak kemarin,30,2,Orthopedi
+PS0462,2026-01-22,31,L,kulit bersisik dan kulit mengelupas sejak kemarin,14,1,Kulit
+PS0463,2026-07-23,15,L,sudah beberapa hari sulit menekuk lutut dan nyeri pinggang sama demam,10,10,Orthopedi
+PS0464,2026-06-08,20,L,saya masuk angin dan tidak enak badan terutama malam hari,29,5,Umum
+PS0465,2026-03-08,33,L,saya meriang juga tidak enak badan disertai badan lemas,26,6,Umum
+PS0466,2026-06-14,69,L,saya pandangan dobel sama mata terasa mengganjal terutama malam hari,24,5,Mata
+PS0467,2026-03-28,41,L,sudah beberapa hari dada terasa tertekan,29,4,Jantung
+PS0468,2026-06-30,47,P,sering lupa sama bicara pelo makin parah,18,10,Saraf
+PS0469,2026-03-02,47,L,keluhan sesak saat aktivitas disertai keringat dingin disertai nyeri dada dan cepat lelah saat naik tangga dan mengganggu aktivitas,4,2,Jantung
+PS0470,2026-05-20,32,P,"dok saya jerawat meradang, kulit bersisik terutama malam hari",14,7,Kulit
+PS0471,2026-11-21,53,L,saya rambut rontok parah sama gatal-gatal di kulit makin parah,12,1,Kulit
+PS0473,2026-11-04,47,P,tangan gemetar disertai kesemutan disertai bicara pelo sejak kemarin,18,5,Saraf
+PS0474,2026-02-21,81,L,saya tangan kebas makin parah,21,9,Saraf
+PS0475,2026-08-05,62,L,"nyeri dada sebelah kiri, tekanan darah tinggi",17,10,Jantung
+PS0476,2026-05-07,74,L,gigi goyang juga gusi berdarah hilang timbul,26,3,Gigi
+PS0477,2026-11-20,31,L,"saya sering lupa, kesemutan makin parah",2,4,Saraf
+PS0478,2026-05-01,54,L,saya sering haus dan sering kencing malam terutama malam hari,19,7,Penyakit Dalam
+PS0479,2026-10-31,58,P,keluhan mual muntah dan diare sejak kemarin,25,5,Penyakit Dalam
+PS0480,2026-07-10,20,P,sudah beberapa hari gula darah tinggi sama sering kencing malam banget,27,9,Penyakit Dalam
+PS0481,2026-03-08,83,P,saya penglihatan buram sama kelopak mata bengkak juga mata perih dan mengganggu aktivitas,16,3,Mata
+PS0482,2026-02-15,67,P,dok saya perut kembung dan berat badan turun drastis sama sembelit,3,3,Penyakit Dalam
+PS0483,2026-01-01,56,L,nyeri saat tarik napas juga batuk berdahak lama dan dahak kental kehijauan makin parah,29,8,Paru
+PS0484,2026-11-13,77,L,penglihatan buram disertai mata merah banget,27,2,Mata
+PS0485,2026-04-27,6,L,sudah beberapa hari hidung tersumbat makin parah,26,5,THT
+PS0486,2026-06-14,71,L,saya menggigil sama nafsu makan turun hilang timbul,19,4,Umum
+PS0487,2026-08-30,41,L,jerawat meradang dan lemas hilang timbul,16,6,Kulit
+PS0488,2026-06-30,45,P,keluhan sulit menekuk lutut dan mengganggu aktivitas,21,5,Orthopedi
+PS0489,2026-11-05,64,L,masuk angin dan pilek ringan,14,6,Umum
+PS0491,2026-02-20,78,P,batuk berdahak lama dan berkeringat malam disertai dahak kental kehijauan dan mengganggu aktivitas,28,5,Paru
+PS0493,2026-06-13,43,P,saya bau mulut sama gigi patah banget,28,4,Gigi
+PS0496,2026-11-02,50,L,"sudah beberapa hari cepat lelah saat naik tangga, kaki bengkak",19,1,Jantung
+PS0497,2026-09-30,32,P,"dok saya pergelangan kaki terkilir, tangan sulit digerakkan setelah benturan",20,4,Orthopedi
+PS0499,2026-06-05,23,P,"saya sering kencing malam, sembelit dan mengganggu aktivitas",16,9,Penyakit Dalam
+PS0500,2026-05-21,17,P,dok saya karang gigi menumpuk juga bau mulut terutama malam hari,5,5,Gigi
+PS0501,2026-09-24,29,P,dok saya batuk berdahak lama dan batuk kering terus sejak kemarin,23,9,Paru
+PS0502,2026-08-26,75,P,"saya meriang, demam makin parah",3,5,Umum
+PS0503,2026-04-10,79,P,saya nafsu makan turun juga pegal-pegal banget,13,9,Umum
+PS0504,2026-03-03,13,L,saya gusi berdarah disertai gusi bengkak sama mual,28,2,Gigi
+PS0505,2026-06-29,79,L,"saya demam disertai pilek ringan, kepala agak berat dan mengganggu aktivitas",7,1,Umum
+PS0506,2026-02-18,9,L,keluhan sinus nyeri dan hidung tersumbat banget,10,10,THT
+PS0507,2026-10-20,11,L,"sudah beberapa hari mata perih, mata merah makin parah",25,5,Mata
+PS0510,2026-03-08,37,L,leher kaku dan tangan sulit digerakkan setelah benturan disertai pergelangan kaki terkilir banget,10,5,Orthopedi
+PS0511,2026-08-01,28,P,dok saya nafsu makan turun sama pegal-pegal,12,3,Umum
+PS0512,2026-08-23,50,P,"batuk kering terus, batuk berdarah dan mengganggu aktivitas",18,9,Paru
+PS0514,2026-11-25,49,P,nafsu makan turun juga masuk angin dan pilek ringan hilang timbul,24,5,Umum
+PS0515,2026-02-08,54,P,"saya berkeringat malam, asma kambuh disertai dahak kental kehijauan",13,3,Paru
+PS0516,2026-08-15,59,P,keluhan pergelangan kaki terkilir dan sendi bengkak sama pusing banget,7,5,Orthopedi
+PS0517,2026-07-22,47,L,"saya amandel bengkak, sinus nyeri juga demam sejak kemarin",29,7,THT
+PS0518,2026-02-25,46,P,"saya nyeri saat tarik napas, berkeringat malam hilang timbul",3,9,Paru
+PS0519,2026-07-15,33,P,pilek ringan sama pegal-pegal terutama malam hari,27,7,Umum
+PS0520,2026-05-30,22,L,"saya sakit kepala sebelah, tangan kebas sama tangan gemetar hilang timbul",22,10,Saraf
+PS0522,2026-04-10,47,L,banyak kotoran mata disertai pandangan dobel hilang timbul,18,8,Mata
+PS0523,2026-07-15,77,L,"batuk berdahak lama, sesak napas sejak kemarin",10,7,Paru
+PS0524,2026-07-23,50,L,saya sakit kepala sebelah sama pusing berputar sejak kemarin,24,8,Saraf
+PS0525,2026-06-15,60,L,saya amandel bengkak disertai pendengaran berkurang hilang timbul,3,7,THT
+PS0526,2026-02-23,51,L,sakit saat mengunyah disertai gigi patah banget,23,8,Gigi
+PS0527,2026-05-11,71,P,"saya banyak kotoran mata, mata perih sejak kemarin",8,10,Mata
+PS0529,2026-03-17,70,P,"saya berat badan turun drastis, sembelit hilang timbul",14,2,Penyakit Dalam
+PS0530,2026-03-27,60,P,saya sakit tenggorokan hilang timbul,22,7,THT
+PS0531,2026-07-25,31,P,"saya sesak saat aktivitas, nyeri dada sebelah kiri",17,7,Jantung
+PS0532,2026-05-09,58,P,saya sesak napas hilang timbul,12,5,Paru
+PS0533,2026-05-14,75,P,keluhan batuk berdarah juga berkeringat malam juga napas bunyi ngik,12,6,Paru
+PS0534,2026-04-25,69,L,nyeri pinggang juga tangan sulit digerakkan setelah benturan,24,1,Orthopedi
+PS0535,2026-08-20,62,L,saya cepat lelah saat naik tangga sama nyeri dada sebelah kiri sejak kemarin,16,10,Jantung
+PS0536,2026-06-05,27,L,saya mual muntah juga nyeri ulu hati dan mata dan kulit menguning,26,4,Penyakit Dalam
+PS0537,2026-03-16,28,P,hidung tersumbat sama telinga berdengung,2,10,THT
+PS0538,2026-03-23,63,P,keluhan bahu kaku sama pergelangan kaki terkilir juga sendi bengkak,18,7,Orthopedi
+PS0539,2026-02-11,54,L,menggigil,23,6,Umum
+PS0540,2026-08-29,28,L,diare juga berat badan turun drastis,26,4,Penyakit Dalam
+PS0541,2026-10-28,7,P,anak saya bau mulut juga sakit saat mengunyah banget,22,4,Gigi
+PS0542,2026-02-22,49,L,keluhan sering lupa disertai kejang dan pusing dan mengganggu aktivitas,25,4,Saraf
+PS0543,2026-06-21,4,P,anak saya sakit gigi juga gigi berlubang,4,4,Gigi
+PS0544,2026-08-14,44,P,"sudah beberapa hari bahu kaku, tulang nyeri setelah jatuh dan tangan sulit digerakkan setelah benturan dan demam",14,6,Orthopedi
+PS0545,2026-08-01,12,P,saya sinus nyeri sama mimisan terutama malam hari,29,1,THT
+PS0546,2026-06-12,80,P,"dok saya kejang, sering lupa dan mengganggu aktivitas",29,1,Saraf
+PS0547,2026-02-15,31,L,sudah beberapa hari sakit tenggorokan terutama malam hari,2,7,THT
+PS0549,2026-05-31,29,P,dok saya mata dan kulit menguning dan nyeri ulu hati juga sering kencing malam makin parah,8,7,Penyakit Dalam
+PS0550,2026-02-16,15,P,saya gigi ngilu saat minum dingin disertai sakit gigi makin parah,14,5,Gigi
+PS0551,2026-02-02,70,P,keluhan sesak saat aktivitas juga cepat lelah saat naik tangga dan nyeri dada sebelah kiri dan mengganggu aktivitas,28,8,Jantung
+PS0552,2026-05-09,85,P,saya mata dan kulit menguning juga perut kembung,10,6,Penyakit Dalam
+PS0553,2026-05-09,85,P,saya kelopak mata bengkak dan mata berair terus makin parah,18,8,Mata
+PS0554,2026-03-23,53,L,dok saya sering haus juga gula darah tinggi,11,8,Penyakit Dalam
+PS0555,2026-05-21,45,P,dok saya cepat lelah saat naik tangga dan kaki bengkak disertai sesak saat aktivitas sejak kemarin,14,5,Jantung
+PS0556,2026-02-08,51,L,batuk kering terus disertai sesak napas sejak kemarin,30,10,Paru
+PS0557,2026-04-14,60,P,saya pusing berputar sama sering lupa,28,3,Saraf
+PS0558,2026-03-05,26,L,"tangan gemetar, kejang sejak kemarin",12,2,Saraf
+PS0559,2026-08-28,54,P,saya jantung berdebar juga dada terasa tertekan dan mengganggu aktivitas,1,9,Jantung
+PS0560,2026-03-14,14,P,bau mulut disertai gusi bengkak dan mengganggu aktivitas,14,3,Gigi
+PS0561,2026-10-01,55,L,dok saya kelopak mata bengkak sama banyak kotoran mata sejak kemarin,23,2,Mata
+PS0562,2026-04-30,60,P,dok saya sulit menelan juga telinga berdengung,29,8,THT
+PS0564,2026-03-17,77,L,pilek ringan dan pegal-pegal,14,4,Umum
+PS0565,2026-09-11,74,L,saya cepat lelah saat naik tangga dan sesak saat berbaring hilang timbul,20,5,Jantung
+PS0566,2026-10-30,28,L,"dok saya kesemutan, sakit kepala sebelah sejak kemarin",14,8,Saraf
+PS0567,2026-01-07,27,L,saya silau saat lihat cahaya juga mata gatal dan mata terasa mengganjal sejak kemarin,24,5,Mata
+PS0568,2026-02-23,56,L,dok saya mata terasa mengganjal,22,3,Mata
+PS0569,2026-09-27,51,P,sesak saat aktivitas disertai keringat dingin disertai nyeri dada,10,5,Jantung
+PS0570,2026-07-09,33,P,"saya diare, mata dan kulit menguning, sering kencing malam makin parah",11,5,Penyakit Dalam
+PS0571,2026-04-15,36,P,"sesak saat berbaring, tekanan darah tinggi",20,4,Jantung
+PS0572,2026-02-26,69,P,saya kepala agak berat sama pilek ringan dan mengganggu aktivitas,23,1,Umum
+PS0573,2026-06-17,14,P,saya bau mulut sama sakit gigi disertai gusi bengkak,8,6,Gigi
+PS0574,2026-01-28,61,L,tangan kebas dan bicara pelo banget,18,8,Saraf
+PS0575,2026-08-18,28,L,dok saya batuk berdarah juga napas bunyi ngik,8,8,Paru
+PS0576,2026-08-12,80,L,dok saya pergelangan kaki terkilir juga nyeri pinggang makin parah,27,9,Orthopedi
+PS0577,2026-03-27,58,P,hidung tersumbat sama telinga berdengung disertai mimisan sejak kemarin,28,8,THT
+PS0578,2026-02-17,71,L,"saya nyeri pinggang juga nyeri lutut, pusing",11,4,Orthopedi
+PS0579,2026-09-11,53,L,gigi patah dan sakit gigi banget,11,5,Gigi
+PS0580,2026-09-18,37,P,keluhan leher kaku makin parah,9,6,Orthopedi
+PS0582,2026-08-23,45,L,keluhan kulit mengelupas sama jerawat meradang,23,1,Kulit
+PS0583,2026-09-21,53,L,"saya badan lemas, tidak enak badan",14,1,Umum
+PS0584,2026-01-17,83,P,mata berair terus disertai mata merah dan mata gatal makin parah,4,7,Mata
+PS0585,2026-03-12,37,P,telinga berdengung juga sinus nyeri,30,3,THT
+PS0586,2026-04-23,60,P,"dok saya mual muntah, perut kembung",8,5,Penyakit Dalam
+PS0587,2026-10-28,11,P,"keluhan kulit bersisik sama kulit mengelupas, jerawat meradang",14,2,Kulit
+PS0588,2026-09-26,76,P,keluhan keringat dingin disertai nyeri dada juga jantung berdebar banget,10,4,Jantung
+PS0589,2026-07-29,17,L,"gigi berlubang, karang gigi menumpuk dan mengganggu aktivitas",23,8,Gigi
+PS0590,2026-09-23,49,P,saya kelopak mata bengkak dan banyak kotoran mata,19,3,Mata
+PS0591,2026-06-26,37,L,dok saya kepala agak berat,23,2,Umum
+PS0594,2026-02-18,26,L,keluhan gigi goyang terutama malam hari,3,10,Gigi
+PS0595,2026-03-10,68,L,sudah beberapa hari masuk angin sejak kemarin,10,5,Umum
+PS0596,2026-05-12,65,L,saya nyeri saat tarik napas disertai napas bunyi ngik,5,10,Paru
+PS0597,2026-11-10,21,P,sudah beberapa hari mata perih juga kelopak mata bengkak juga penglihatan buram sama demam hilang timbul,15,9,Mata
+PS0598,2026-10-26,30,P,saya meriang dan mengganggu aktivitas,12,9,Umum
+PS0599,2026-03-13,83,P,saya sesak saat berbaring dan jantung berdebar,8,3,Jantung
+PS0600,2026-02-11,52,P,"saya sinus nyeri, sakit tenggorokan terutama malam hari",30,6,THT
+PS0601,2026-02-04,11,L,dok saya nyeri lutut disertai bahu kaku banget,15,6,Orthopedi
+PS0602,2026-10-29,33,P,"bahu kaku, pusing dan mengganggu aktivitas",14,5,Orthopedi
+PS0603,2026-11-09,65,L,sudah beberapa hari kejang juga sakit kepala sebelah hilang timbul,14,1,Saraf
+PS0605,2026-07-25,17,L,dok saya mata terasa mengganjal dan mata berair terus dan mengganggu aktivitas,7,1,Mata
+PS0607,2026-06-06,65,L,saya bentol-bentol juga kulit mengelupas terutama malam hari,11,2,Kulit
+PS0609,2026-08-17,8,L,karang gigi menumpuk disertai sakit gigi,8,10,Gigi
+PS0610,2026-03-19,78,P,"sudah beberapa hari nyeri dada sebelah kiri, tekanan darah tinggi dan mengganggu aktivitas",7,9,Jantung
+PS0611,2026-05-22,33,P,"saya telinga berdengung disertai telinga keluar cairan, hidung tersumbat",17,2,THT
+PS0612,2026-07-28,72,L,masuk angin terutama malam hari,16,5,Umum
+PS0613,2026-05-08,11,L,saya sulit menekuk lutut sama sendi bengkak dan mengganggu aktivitas,2,3,Orthopedi
+PS0614,2026-03-09,37,P,keluhan nyeri saat tarik napas sama batuk kering terus hilang timbul,30,1,Paru
+PS0615,2026-07-27,33,P,saya kelemahan separuh badan dan bicara pelo juga tangan gemetar makin parah,22,5,Saraf
+PS0616,2026-04-04,56,L,jerawat meradang disertai panu banget,14,5,Kulit
+PS0617,2026-06-11,43,L,"nafsu makan turun, pilek ringan terutama malam hari",10,1,Umum
+PS0618,2026-09-06,7,L,"sudah beberapa hari pendengaran berkurang disertai mimisan, pusing",20,5,THT
+PS0620,2026-01-18,29,L,tidak enak badan disertai masuk angin banget,14,5,Umum
+PS0621,2026-04-01,42,L,gatal-gatal di kulit hilang timbul,25,10,Kulit
+PS0623,2026-09-22,68,P,sudah beberapa hari kesemutan sama wajah mencong sejak kemarin,18,1,Saraf
+PS0624,2026-03-18,58,L,dok saya sakit saat mengunyah sama sakit gigi juga bau mulut,28,4,Gigi
+PS0625,2026-01-23,35,L,saya napas bunyi ngik disertai berkeringat malam,30,7,Paru
+PS0626,2026-03-24,24,P,"saya menggigil sama nafsu makan turun, badan lemas sejak kemarin",27,9,Umum
+PS0627,2026-07-11,82,L,sesak saat berbaring juga jantung berdebar dan mengganggu aktivitas,17,5,Jantung
+PS0629,2026-10-18,67,L,saya dada terasa tertekan terutama malam hari,2,2,Jantung
+PS0631,2026-08-30,55,P,nyeri dada menjalar ke lengan,28,9,Jantung
+PS0632,2026-11-11,63,P,saya amandel bengkak dan suara serak dan mengganggu aktivitas,3,5,THT
+PS0634,2026-10-17,50,P,bentol-bentol sama ruam merah,25,6,Kulit
+PS0635,2026-02-15,29,P,keluhan nyeri pinggang juga tulang nyeri setelah jatuh makin parah,14,5,Orthopedi
+PS0636,2026-06-06,56,L,keluhan tekanan darah tinggi disertai nyeri dada menjalar ke lengan disertai jantung berdebar terutama malam hari,13,7,Jantung
+PS0637,2026-06-15,61,P,"saya napas pendek, batuk berdahak lama makin parah",4,8,Paru
+PS0638,2026-09-27,11,L,gusi berdarah sejak kemarin,13,10,Gigi
+PS0639,2026-06-06,35,P,saya pergelangan kaki terkilir sama tangan sulit digerakkan setelah benturan,14,1,Orthopedi
+PS0640,2026-09-12,84,P,bicara pelo sama kesemutan,28,1,Saraf
+PS0641,2026-08-11,58,L,dok saya nyeri punggung bawah disertai bahu kaku makin parah,17,9,Orthopedi
+PS0642,2026-03-28,74,L,sudah beberapa hari sering haus dan perut kembung juga diare,23,5,Penyakit Dalam
+PS0643,2026-08-13,25,P,tidak enak badan dan nafsu makan turun disertai masuk angin hilang timbul,23,5,Umum
+PS0644,2026-07-10,43,P,dok saya mata perih terutama malam hari,17,3,Mata
+PS0645,2026-06-16,69,P,sudah beberapa hari gatal-gatal di kulit dan mengganggu aktivitas,20,5,Kulit
+PS0646,2026-09-04,27,P,sudah beberapa hari silau saat lihat cahaya sama kelopak mata bengkak makin parah,11,8,Mata
+PS0647,2026-09-08,34,L,saya berat badan turun drastis juga sering haus terutama malam hari,14,3,Penyakit Dalam
+PS0648,2026-08-08,48,L,mata dan kulit menguning disertai perut kembung,5,5,Penyakit Dalam
+PS0649,2026-08-19,68,P,sudah beberapa hari menggigil disertai badan lemas sejak kemarin,6,6,Umum
+PS0650,2026-03-08,54,P,keluhan sesak saat berbaring juga dada terasa tertekan hilang timbul,3,1,Jantung
+PS0651,2026-01-26,82,P,keluhan nyeri punggung bawah dan sendi bengkak,25,10,Orthopedi
+PS0652,2026-03-03,35,L,keluhan mata merah juga mata terasa mengganjal juga pusing sejak kemarin,21,10,Mata
+PS0653,2026-05-17,53,L,"saya meriang disertai pegal-pegal sama kepala agak berat, mual terutama malam hari",16,4,Umum
+PS0654,2026-07-27,66,P,"sudah beberapa hari kelopak mata bengkak, mata merah dan pandangan dobel",18,3,Mata
+PS0655,2026-05-31,71,L,keluhan nyeri pinggang juga leher kaku dan mengganggu aktivitas,14,10,Orthopedi
+PS0656,2026-07-18,14,L,kulit mengelupas juga jerawat meradang terutama malam hari,18,8,Kulit
+PS0657,2026-07-25,23,P,keluhan asma kambuh terutama malam hari,22,5,Paru
+PS0658,2026-11-22,8,L,saya kulit mengelupas disertai bisul dan mual hilang timbul,11,5,Kulit
+PS0659,2026-06-15,75,P,dok saya tulang nyeri setelah jatuh makin parah,28,8,Orthopedi
+PS0660,2026-08-13,52,L,keluhan nyeri saat tarik napas dan dahak kental kehijauan,27,1,Paru
+PS0661,2026-08-26,22,P,saya batuk berdarah disertai napas pendek juga dahak kental kehijauan dan mengganggu aktivitas,13,3,Paru
+PS0662,2026-07-16,66,L,keluhan menggigil sama nafsu makan turun makin parah,26,7,Umum
+PS0663,2026-01-22,36,L,dok saya sering haus juga mual muntah terutama malam hari :(,7,7,Penyakit Dalam
+PS0664,2026-10-08,47,P,"sudah beberapa hari kesemutan, sering lupa, sakit kepala sebelah makin parah",13,4,Saraf
+PS0665,2026-11-10,31,L,dok saya demam juga tidak enak badan makin parah,24,8,Umum
+PS0666,2026-06-24,29,P,"sudah beberapa hari sinus nyeri, sulit menelan sama amandel bengkak dan mengganggu aktivitas",1,8,THT
+PS0667,2026-04-28,65,P,dok saya mata terasa mengganjal juga mata merah makin parah,27,7,Mata
+PS0668,2026-05-16,12,P,anak saya sinus nyeri juga suara serak,16,7,THT
+PS0669,2026-07-28,38,P,dok saya nyeri punggung bawah disertai tangan sulit digerakkan setelah benturan dan mengganggu aktivitas,30,3,Orthopedi
+PS0670,2026-08-18,19,L,demam sama pilek ringan banget,8,5,Umum
+PS0671,2026-11-28,44,L,saya gigi ngilu saat minum dingin dan demam dan mengganggu aktivitas,17,3,Gigi
+PS0672,2026-02-15,22,L,ruam merah juga bisul makin parah,4,3,Kulit
+PS0673,2026-04-27,55,L,sudah beberapa hari bahu kaku disertai sendi bengkak banget,6,1,Orthopedi
+PS0674,2026-02-24,33,P,"saya nyeri ulu hati, perut kembung juga sering haus",23,5,Penyakit Dalam
+PS0675,2026-08-11,62,L,karang gigi menumpuk disertai mual,9,4,Gigi
+PS0676,2026-07-13,68,L,mata gatal sama silau saat lihat cahaya terutama malam hari,3,8,Mata
+PS0677,2026-10-21,5,L,mata merah juga mata gatal,13,5,Mata
+PS0678,2026-11-07,15,L,sudah beberapa hari karang gigi menumpuk dan sakit saat mengunyah makin parah,1,7,Gigi
+PS0679,2026-06-16,65,L,dok saya telinga berdengung sama amandel bengkak juga hidung tersumbat terutama malam hari,24,7,THT
+PS0680,2026-10-18,56,P,"sudah beberapa hari berat badan turun drastis, sering kencing malam terutama malam hari",22,4,Penyakit Dalam
+PS0681,2026-04-30,76,L,saya sesak saat berbaring sama kaki bengkak,19,7,Jantung
+PS0683,2026-05-25,60,P,saya pendengaran berkurang disertai mimisan dan mengganggu aktivitas,13,10,THT
+PS0684,2026-04-04,21,L,mimisan disertai telinga keluar cairan hilang timbul,12,3,THT
+PS0685,2026-08-27,20,P,"keluhan meriang, masuk angin banget",9,8,Umum
+PS0686,2026-07-05,39,P,sering kencing malam disertai sembelit makin parah,18,2,Penyakit Dalam
+PS0687,2026-06-29,60,P,keluhan gusi bengkak disertai karang gigi menumpuk,8,9,Gigi
+PS0688,2026-11-21,46,P,saya karang gigi menumpuk sama sakit saat mengunyah dan bau mulut disertai demam dan mengganggu aktivitas,4,1,Gigi
+PS0690,2026-08-03,42,L,"sudah beberapa hari gusi bengkak, gigi patah makin parah",10,2,Gigi
+PS0691,2026-04-22,34,P,"saya penglihatan buram, banyak kotoran mata disertai mual dan mengganggu aktivitas",4,2,Mata
+PS0694,2026-09-27,84,P,"saya tekanan darah tinggi, nyeri dada menjalar ke lengan terutama malam hari",7,6,Jantung
+PS0696,2026-10-10,41,L,saya pendengaran berkurang disertai mimisan,14,5,THT
+PS0697,2026-01-15,84,P,saya kesemutan disertai sering lupa,26,10,Saraf
+PS0698,2026-10-18,29,L,keluhan kulit mengelupas juga kulit kering dan pecah,18,7,Kulit
+PS0699,2026-10-09,85,P,dok saya nyeri dada sebelah kiri sama keringat dingin disertai nyeri dada sama pusing,8,5,Jantung
+PS0700,2026-02-21,43,L,"saya amandel bengkak, suara serak banget",25,5,THT
+PS0701,2026-07-23,5,P,sudah beberapa hari gigi berlubang sama gusi bengkak terutama malam hari,18,6,Gigi
+PS0702,2026-05-27,28,P,dok saya pergelangan kaki terkilir disertai sulit menekuk lutut dan nyeri lutut banget,11,3,Orthopedi
+PS0703,2026-03-18,18,P,telinga berdengung sama sulit menelan disertai hidung tersumbat sejak kemarin,30,1,THT
+PS0704,2026-10-05,44,L,sudah beberapa hari menggigil juga badan lemas sama tidak enak badan banget,12,5,Umum
+PS0705,2026-02-23,84,P,"saya sering haus dan gula darah tinggi, perut kembung",25,8,Penyakit Dalam
+PS0706,2026-06-10,17,P,dok saya pergelangan kaki terkilir juga sulit menekuk lutut sama bahu kaku sejak kemarin,3,10,Orthopedi
+PS0707,2026-07-25,55,L,bentol-bentol juga ruam merah terutama malam hari,18,10,Kulit
+PS0708,2026-02-22,16,P,saya nyeri lutut sama nyeri punggung bawah banget,11,5,Orthopedi
+PS0709,2026-01-07,34,L,sudah beberapa hari bisul disertai jerawat meradang juga bentol-bentol makin parah,13,5,Kulit
+PS0710,2026-04-26,71,P,sulit menelan sama sakit tenggorokan,7,3,THT
+PS0711,2026-03-06,60,P,saya kelemahan separuh badan makin parah,28,7,Saraf
+PS0713,2026-11-20,80,L,keluhan kaki bengkak dan sesak saat berbaring sama pusing banget,1,3,Jantung
+PS0714,2026-05-18,69,P,saya amandel bengkak disertai telinga keluar cairan banget,2,9,THT
+PS0715,2026-04-12,46,L,saya dada terasa tertekan disertai tekanan darah tinggi makin parah,24,4,Jantung
+PS0716,2026-06-10,70,L,"sudah beberapa hari sembelit, perut kembung disertai mual sejak kemarin",5,7,Penyakit Dalam
+PS0717,2026-10-13,67,L,keluhan napas pendek dan batuk kering terus sejak kemarin,3,10,Paru
+PS0718,2026-09-07,36,P,"saya banyak kotoran mata, mata gatal banget",4,6,Mata
+PS0719,2026-04-15,38,P,keluhan nyeri ulu hati hilang timbul,21,4,Penyakit Dalam
+PS0720,2026-08-22,8,P,dok saya sulit menelan hilang timbul,8,9,THT
+PS0721,2026-05-26,38,L,"sudah beberapa hari gula darah tinggi, perut kembung sama mual muntah banget",2,6,Penyakit Dalam
+PS0722,2026-07-17,59,L,"nyeri lutut, pergelangan kaki terkilir",27,3,Orthopedi
+PS0723,2026-02-08,85,L,sudah beberapa hari penglihatan buram juga mata perih disertai mata gatal sejak kemarin,25,10,Mata
+PS0724,2026-05-05,66,P,sudah beberapa hari panu sama gatal-gatal di kulit terutama malam hari,23,3,Kulit
+PS0725,2026-05-08,54,L,"gatal-gatal di kulit, kulit bersisik",11,3,Kulit
+PS0726,2026-07-18,66,L,"saya asma kambuh, dahak kental kehijauan makin parah",26,5,Paru
+PS0727,2026-02-12,12,L,kulit mengelupas sama bentol-bentol sejak kemarin,21,7,Kulit
+PS0728,2026-09-08,49,P,dahak kental kehijauan dan napas pendek sejak kemarin,7,4,Paru
+PS0729,2026-03-12,80,L,kelopak mata bengkak disertai pandangan dobel terutama malam hari,3,3,Mata
+PS0730,2026-11-04,27,P,saya mimisan sama telinga keluar cairan terutama malam hari,6,7,THT
+PS0731,2026-08-05,40,P,saya kulit kering dan pecah,5,9,Kulit
+PS0733,2026-10-14,50,P,keluhan batuk berdarah hilang timbul,3,2,Paru
+PS0734,2026-10-31,36,L,saya kaki bengkak dan dada terasa tertekan disertai pusing banget,17,10,Jantung
+PS0735,2026-02-03,18,L,sudah beberapa hari suara serak juga amandel bengkak makin parah,13,2,THT
+PS0736,2026-06-26,35,L,"saya penglihatan buram, kelopak mata bengkak hilang timbul",20,4,Mata
+PS0737,2026-02-14,64,L,keluhan rambut rontok parah dan kulit bersisik juga kulit mengelupas terutama malam hari,14,5,Kulit
+PS0739,2026-01-14,42,P,"bisul, jerawat meradang banget",28,4,Kulit
+PS0740,2026-09-16,80,L,dok saya nyeri lutut disertai leher kaku sejak kemarin,16,2,Orthopedi
+PS0741,2026-05-14,32,P,saya gigi berlubang sama gigi ngilu saat minum dingin dan mengganggu aktivitas,28,10,Gigi
+PS0742,2026-04-28,61,L,telinga keluar cairan terutama malam hari,12,1,THT
+PS0743,2026-06-30,31,L,keluhan dada terasa tertekan dan nyeri dada menjalar ke lengan banget,14,7,Jantung
+PS0744,2026-01-23,59,P,saya pegal-pegal juga kepala agak berat,13,3,Umum
+PS0747,2026-06-11,27,L,"kulit mengelupas disertai kulit kering dan pecah disertai ruam merah, pusing",27,5,Kulit
+PS0748,2026-09-04,34,L,"keluhan mual muntah, sering kencing malam terutama malam hari",22,9,Penyakit Dalam
+PS0749,2026-03-25,50,P,saya sakit kepala sebelah sama wajah mencong,25,7,Saraf
+PS0750,2026-08-23,70,P,dok saya kelopak mata bengkak dan pandangan dobel makin parah,22,4,Mata
+PS0751,2026-01-09,66,P,dok saya sakit gigi,17,7,Gigi
+PS0752,2026-04-15,74,L,"saya sakit kepala sebelah, tangan gemetar dan kelemahan separuh badan terutama malam hari",7,9,Saraf
+PS0753,2026-01-03,81,P,saya jantung berdebar dan nyeri dada sebelah kiri makin parah,11,5,Jantung
+PS0754,2026-08-16,51,P,kaki bengkak sama sesak saat aktivitas terutama malam hari,17,2,Jantung
+PS0755,2026-11-22,82,L,sudah beberapa hari nyeri punggung bawah sama tulang nyeri setelah jatuh hilang timbul,19,8,Orthopedi
+PS0756,2026-10-09,45,P,"keluhan mual muntah, sering haus, nyeri ulu hati sejak kemarin",4,7,Penyakit Dalam
+PS0757,2026-09-03,60,P,"sudah beberapa hari gigi goyang, gusi berdarah terutama malam hari",23,8,Gigi
+PS0760,2026-04-20,67,P,gigi goyang dan mengganggu aktivitas,2,10,Gigi
+PS0761,2026-08-08,66,L,sudah beberapa hari kulit bersisik dan bentol-bentol terutama malam hari,6,4,Kulit
+PS0762,2026-11-13,38,L,dok saya nyeri lutut juga nyeri punggung bawah hilang timbul,7,7,Orthopedi
+PS0763,2026-09-19,60,L,dok saya gigi berlubang sejak kemarin,15,10,Gigi
+PS0765,2026-04-19,61,P,keluhan perut kembung dan berat badan turun drastis sama nyeri ulu hati terutama malam hari,19,10,Penyakit Dalam
+PS0766,2026-11-22,57,P,"nyeri dada menjalar ke lengan, nyeri dada sebelah kiri dan mengganggu aktivitas",18,5,Jantung
+PS0768,2026-04-14,51,P,saya sulit menelan juga pendengaran berkurang juga mimisan dan mual banget,11,9,THT
+PS0769,2026-02-10,68,L,keluhan napas bunyi ngik juga asma kambuh dan nyeri saat tarik napas,14,4,Paru
+PS0770,2026-03-06,43,P,jantung berdebar dan sesak saat aktivitas sejak kemarin,14,5,Jantung
+PS0771,2026-04-16,32,L,dok saya tulang nyeri setelah jatuh disertai nyeri pinggang,20,5,Orthopedi
+PS0772,2026-04-19,25,P,"keluhan tangan sulit digerakkan setelah benturan, nyeri punggung bawah juga nyeri lutut dan demam",19,6,Orthopedi
+PS0773,2026-11-16,33,P,saya sulit menekuk lutut hilang timbul,28,5,Orthopedi
+PS0774,2026-01-24,5,L,keluhan bentol-bentol juga ruam merah banget,12,5,Kulit
+PS0775,2026-07-08,20,L,"saya kulit kering dan pecah, bentol-bentol banget",5,3,Kulit
+PS0776,2026-02-04,29,P,badan lemas terutama malam hari,16,4,Umum
+PS0777,2026-05-24,56,P,dok saya batuk berdarah juga asma kambuh sejak kemarin,9,6,Paru
+PS0778,2026-03-14,52,P,saya kejang disertai sakit kepala sebelah,4,5,Saraf
+PS0779,2026-05-23,34,P,sudah beberapa hari dada terasa tertekan juga kaki bengkak makin parah,27,8,Jantung
+PS0783,2026-09-25,14,P,gigi patah juga gigi goyang,14,7,Gigi
+PS0784,2026-03-16,35,P,saya gigi patah disertai gusi berdarah disertai gigi goyang banget,26,2,Gigi
+PS0785,2026-03-02,54,P,kaki bengkak sama dada terasa tertekan hilang timbul,24,1,Jantung
+PS0786,2026-03-25,20,P,saya batuk berdarah terutama malam hari,10,4,Paru
+PS0787,2026-03-10,30,L,saya sakit kepala sebelah sama pusing berputar dan mengganggu aktivitas,4,9,Saraf
+PS0788,2026-08-01,34,L,saya sulit menelan juga mimisan dan mengganggu aktivitas,12,1,THT
+PS0789,2026-10-08,64,L,saya nyeri ulu hati sejak kemarin,22,7,Penyakit Dalam
+PS0791,2026-10-16,63,P,"sudah beberapa hari silau saat lihat cahaya, banyak kotoran mata, mata terasa mengganjal hilang timbul",22,5,Mata
+PS0792,2026-09-04,69,P,saya berkeringat malam sama napas bunyi ngik,26,1,Paru
+PS0793,2026-08-05,48,L,"sudah beberapa hari nyeri dada sebelah kiri, tekanan darah tinggi",20,5,Jantung
+PS0794,2026-04-02,33,L,dok saya tangan sulit digerakkan setelah benturan makin parah,25,2,Orthopedi
+PS0795,2026-07-13,78,L,dok saya batuk berdarah sama nyeri saat tarik napas,20,1,Paru
+PS0796,2026-06-26,81,P,sering haus disertai nyeri ulu hati juga sembelit hilang timbul,8,10,Penyakit Dalam
+PS0797,2026-10-28,81,P,gula darah tinggi juga perut kembung terutama malam hari,11,7,Penyakit Dalam
+PS0798,2026-03-05,51,L,saya hidung tersumbat disertai sinus nyeri dan mengganggu aktivitas,10,5,THT
+PS0799,2026-10-03,62,P,saya sering kencing malam,12,8,Penyakit Dalam
+PS0800,2026-09-30,67,L,saya sering lupa disertai kelemahan separuh badan juga pusing,14,5,Saraf
+PS0801,2026-07-08,67,P,saya tangan kebas disertai sakit kepala sebelah makin parah,25,5,Saraf
+PS0802,2026-01-20,30,P,sudah beberapa hari jantung berdebar juga tekanan darah tinggi makin parah,8,6,Jantung
+PS0804,2026-10-25,65,P,keluhan kejang sama sering lupa terutama malam hari,19,5,Saraf
+PS0805,2026-07-02,32,P,saya telinga keluar cairan juga mimisan,5,8,THT
+PS0806,2026-11-08,35,L,dok saya kelopak mata bengkak,9,10,Mata
+PS0808,2026-02-10,49,L,"sudah beberapa hari kulit kering dan pecah, gatal-gatal di kulit banget",26,3,Kulit
+PS0809,2026-08-23,58,P,"saya kaki bengkak, keringat dingin disertai nyeri dada dan mengganggu aktivitas",17,10,Jantung
+PS0810,2026-04-05,75,L,sudah beberapa hari silau saat lihat cahaya juga penglihatan buram sejak kemarin,29,7,Mata
+PS0812,2026-04-12,24,P,wajah mencong,2,2,Saraf
+PS0813,2026-09-17,44,L,keluhan nyeri lutut dan sendi bengkak,7,8,Orthopedi
+PS0814,2026-11-06,42,L,nyeri lutut sama nyeri punggung bawah hilang timbul,10,10,Orthopedi
+PS0816,2026-01-02,54,L,saya tulang nyeri setelah jatuh dan nyeri punggung bawah makin parah,6,4,Orthopedi
+PS0817,2026-05-06,68,P,keluhan sering lupa,9,5,Saraf
+PS0818,2026-10-21,78,L,banyak kotoran mata juga silau saat lihat cahaya sejak kemarin,18,2,Mata
+PS0819,2026-08-07,46,P,"nyeri punggung bawah, bahu kaku",3,1,Orthopedi
+PS0820,2026-06-09,27,L,saya napas bunyi ngik juga asma kambuh dan batuk berdahak lama sejak kemarin,17,3,Paru
+PS0821,2026-02-26,41,P,dok saya telinga keluar cairan disertai suara serak banget,19,8,THT
+PS0822,2026-07-22,48,L,dok saya penglihatan buram juga mata perih dan pandangan dobel,5,7,Mata
+PS0823,2026-03-24,71,L,dok saya tangan kebas sejak kemarin,25,9,Saraf
+PS0824,2026-01-19,70,L,saya pergelangan kaki terkilir dan leher kaku sejak kemarin,9,9,Orthopedi
+PS0825,2026-10-19,28,P,"saya nyeri ulu hati, mual muntah sejak kemarin",16,6,Penyakit Dalam
+PS0827,2026-03-19,11,L,saya jerawat meradang terutama malam hari,2,9,Kulit
+PS0829,2026-07-20,40,L,keluhan gigi ngilu saat minum dingin terutama malam hari,8,8,Gigi
+PS0830,2026-03-20,65,P,keluhan asma kambuh dan nyeri saat tarik napas banget,2,7,Paru
+PS0831,2026-10-14,38,P,"tekanan darah tinggi, cepat lelah saat naik tangga, sesak saat berbaring terutama malam hari",27,9,Jantung
+PS0832,2026-05-03,50,P,saya sering kencing malam juga berat badan turun drastis dan mengganggu aktivitas,17,7,Penyakit Dalam
+PS0833,2026-02-11,15,L,sudah beberapa hari karang gigi menumpuk disertai sakit saat mengunyah disertai pusing hilang timbul,16,5,Gigi
+PS0835,2026-02-09,75,L,saya sesak saat aktivitas juga cepat lelah saat naik tangga disertai mual sejak kemarin,21,9,Jantung
+PS0836,2026-05-31,58,P,keluhan telinga berdengung,1,8,THT
+PS0837,2026-04-02,57,P,keluhan silau saat lihat cahaya disertai mata perih sama banyak kotoran mata banget,12,7,Mata
+PS0838,2026-09-23,39,P,"dok saya sakit kepala sebelah, kelemahan separuh badan banget",22,9,Saraf
+PS0839,2026-06-07,58,P,pandangan dobel sama mata perih juga silau saat lihat cahaya banget,20,4,Mata
+PS0840,2026-04-08,34,P,sudah beberapa hari pandangan dobel juga banyak kotoran mata sama mata merah,10,8,Mata
+PS0841,2026-10-26,52,P,saya kesemutan sama tangan gemetar sama sakit kepala sebelah terutama malam hari,12,4,Saraf
+PS0843,2026-03-11,35,P,sendi bengkak disertai leher kaku,7,4,Orthopedi
+PS0844,2026-02-25,65,P,saya gigi goyang juga gigi patah dan karang gigi menumpuk sejak kemarin,8,8,Gigi
+PS0845,2026-05-17,50,L,mata merah dan silau saat lihat cahaya,29,5,Mata
+PS0846,2026-03-09,17,L,"saya nyeri pinggang, pergelangan kaki terkilir terutama malam hari",2,5,Orthopedi
+PS0847,2026-03-20,32,P,"saya mata merah, banyak kotoran mata juga mata terasa mengganjal juga pusing terutama malam hari",19,9,Mata
+PS0849,2026-10-20,81,L,"keluhan sulit menekuk lutut, nyeri lutut",12,6,Orthopedi
+PS0850,2026-01-09,57,L,berkeringat malam dan asma kambuh dan mengganggu aktivitas,11,9,Paru
+PS0851,2026-11-01,53,P,"sudah beberapa hari berat badan turun drastis, sembelit dan sering haus banget",6,2,Penyakit Dalam
+PS0852,2026-10-15,58,L,dok saya mata gatal juga kelopak mata bengkak terutama malam hari,12,10,Mata
+PS0853,2026-10-18,26,L,"karang gigi menumpuk, bau mulut dan mengganggu aktivitas",16,9,Gigi
+PS0854,2026-09-21,46,P,saya pegal-pegal disertai demam hilang timbul,7,5,Umum
+PS0855,2026-04-13,49,P,kaki bengkak sama tekanan darah tinggi makin parah,7,4,Jantung
+PS0856,2026-02-01,47,P,keluhan silau saat lihat cahaya disertai mata perih hilang timbul,1,9,Mata
+PS0857,2026-03-30,73,L,gigi berlubang sama karang gigi menumpuk disertai gigi ngilu saat minum dingin makin parah,14,5,Gigi
+PS0858,2026-04-14,63,L,sudah beberapa hari bahu kaku juga tangan sulit digerakkan setelah benturan hilang timbul,10,4,Orthopedi
+PS0859,2026-06-14,17,L,kelopak mata bengkak juga mata berair terus,10,1,Mata
+PS0860,2026-04-21,18,P,"sudah beberapa hari berkeringat malam, napas pendek terutama malam hari",8,3,Paru
+PS0861,2026-09-16,4,L,gusi berdarah dan gigi berlubang terutama malam hari,14,8,Gigi
+PS0862,2026-09-24,52,P,saya kelopak mata bengkak dan mata merah sejak kemarin,18,10,Mata
+PS0864,2026-02-10,78,P,kelopak mata bengkak disertai banyak kotoran mata dan mata gatal hilang timbul,15,3,Mata
+PS0865,2026-01-14,30,P,"napas bunyi ngik, berkeringat malam dan mengganggu aktivitas",19,2,Paru
+PS0866,2026-02-22,40,P,dok saya kelemahan separuh badan dan wajah mencong hilang timbul,16,5,Saraf
+PS0867,2026-03-09,67,P,sudah beberapa hari amandel bengkak juga sulit menelan banget,22,6,THT
+PS0868,2026-03-14,73,L,"telinga berdengung, hidung tersumbat juga pendengaran berkurang terutama malam hari",14,9,THT
+PS0869,2026-09-06,56,P,napas pendek disertai asma kambuh hilang timbul,6,6,Paru
+PS0870,2026-09-27,57,P,"mimisan, pendengaran berkurang disertai telinga berdengung",8,4,THT
+PS0871,2026-02-12,68,P,batuk berdarah juga napas bunyi ngik disertai napas pendek terutama malam hari,8,4,Paru
+PS0872,2026-07-06,58,L,berkeringat malam disertai napas bunyi ngik makin parah,7,5,Paru
+PS0873,2026-08-31,14,L,kulit mengelupas disertai kulit kering dan pecah dan mengganggu aktivitas,24,7,Kulit
+PS0874,2026-05-12,46,L,saya pendengaran berkurang dan suara serak,6,5,THT
+PS0875,2026-02-02,3,P,"banyak kotoran mata juga mata gatal, mata merah dan mengganggu aktivitas",4,8,Mata
+PS0876,2026-01-28,51,L,saya pandangan dobel disertai mata merah dan mata perih hilang timbul,3,10,Mata
+PS0878,2026-09-15,67,P,keluhan nyeri pinggang disertai nyeri lutut juga tulang nyeri setelah jatuh banget,26,10,Orthopedi
+PS0879,2026-01-28,48,L,saya nyeri dada menjalar ke lengan dan pusing sejak kemarin,1,1,Jantung
+PS0880,2026-01-30,51,P,keluhan bentol-bentol dan rambut rontok parah banget,1,6,Kulit
+PS0881,2026-08-09,68,L,dok saya nyeri ulu hati disertai mata dan kulit menguning sama pusing,27,9,Penyakit Dalam
+PS0882,2026-07-09,54,P,saya meriang sama menggigil juga badan lemas,4,6,Umum
+PS0883,2026-01-28,85,P,"mata gatal, demam sejak kemarin",8,5,Mata
+PS0885,2026-04-18,59,L,saya kulit kering dan pecah sama jerawat meradang makin parah,24,10,Kulit
+PS0886,2026-10-15,38,L,keluhan pendengaran berkurang hilang timbul,29,1,THT
+PS0887,2026-01-11,62,L,saya kaki bengkak sama cepat lelah saat naik tangga terutama malam hari,18,10,Jantung
+PS0888,2026-05-06,10,P,kulit kering dan pecah dan jerawat meradang sejak kemarin,5,1,Kulit
+PS0889,2026-03-08,66,L,sudah beberapa hari nyeri lutut dan nyeri punggung bawah terutama malam hari,19,6,Orthopedi
+PS0890,2026-05-16,37,L,saya mata dan kulit menguning disertai sering kencing malam dan pusing,18,6,Penyakit Dalam
+PS0891,2026-03-22,34,P,keluhan keringat dingin disertai nyeri dada terutama malam hari,30,6,Jantung
+PS0892,2026-03-09,78,L,saya sulit menekuk lutut disertai nyeri punggung bawah hilang timbul,5,3,Orthopedi
+PS0893,2026-07-13,58,P,keluhan tidak enak badan dan pilek ringan sejak kemarin,28,6,Umum
+PS0894,2026-06-22,27,P,"mual muntah disertai nyeri ulu hati, pusing banget",20,5,Penyakit Dalam
+PS0895,2026-04-23,71,P,keluhan karang gigi menumpuk disertai gigi berlubang disertai lemas,28,3,Gigi
+PS0896,2026-02-07,84,L,sesak saat aktivitas dan cepat lelah saat naik tangga,4,6,Jantung
+PS0897,2026-09-14,43,P,bisul disertai kulit bersisik,13,6,Kulit
+PS0898,2026-04-06,74,L,dok saya bahu kaku disertai nyeri punggung bawah sejak kemarin,29,5,Orthopedi
+PS0899,2026-03-08,63,L,"amandel bengkak, hidung tersumbat banget",14,8,THT
+PS0900,2026-11-14,48,L,saya kulit mengelupas :(,14,3,Kulit
+PS0901,2026-07-04,62,P,saya gigi ngilu saat minum dingin dan sakit saat mengunyah disertai demam hilang timbul,28,1,Gigi
+PS0902,2026-06-22,67,L,saya batuk kering terus juga batuk berdahak lama,12,7,Paru
+PS0903,2026-05-16,39,L,saya napas bunyi ngik juga batuk kering terus hilang timbul,17,5,Paru
+PS0905,2026-08-06,41,L,saya kaki bengkak dan mengganggu aktivitas,24,1,Jantung
+PS0906,2026-09-12,8,L,keluhan karang gigi menumpuk juga bau mulut sejak kemarin,12,5,Gigi
+PS0907,2026-09-30,46,L,saya batuk kering terus dan nyeri saat tarik napas,30,9,Paru
+PS0908,2026-03-17,60,L,sudah beberapa hari nyeri dada menjalar ke lengan,16,1,Jantung
+PS0909,2026-06-22,69,P,"kepala agak berat disertai pegal-pegal, nafsu makan turun",30,3,Umum
+PS0911,2026-09-01,72,P,"telinga keluar cairan, hidung tersumbat dan mengganggu aktivitas",10,6,THT
+PS0912,2026-08-08,45,P,"dok saya sakit gigi, gusi bengkak dan sakit saat mengunyah terutama malam hari",11,9,Gigi
+PS0913,2026-05-16,39,L,menggigil juga pilek ringan dan demam terutama malam hari,8,5,Umum
+PS0915,2026-05-14,17,P,"saya gusi bengkak, bau mulut hilang timbul",1,8,Gigi
+PS0916,2026-07-31,37,L,saya mual muntah sama sembelit sama mual banget,3,5,Penyakit Dalam
+PS0917,2026-05-16,62,P,keluhan tangan sulit digerakkan setelah benturan makin parah,5,5,Orthopedi
+PS0918,2026-08-30,77,L,keluhan pusing berputar sama sering lupa makin parah,6,6,Saraf
+PS0919,2026-08-19,79,L,sudah beberapa hari masuk angin juga menggigil juga nafsu makan turun,5,1,Umum
+PS0920,2026-07-21,55,P,dok saya keringat dingin disertai nyeri dada,30,2,Jantung
+PS0921,2026-11-03,68,L,nyeri punggung bawah terutama malam hari,9,6,Orthopedi
+PS0922,2026-06-15,13,P,tangan sulit digerakkan setelah benturan disertai sendi bengkak sejak kemarin,24,5,Orthopedi
+PS0923,2026-09-18,29,L,keluhan dahak kental kehijauan sama batuk berdahak lama makin parah,6,4,Paru
+PS0924,2026-07-04,13,P,keluhan telinga keluar cairan disertai telinga berdengung sama suara serak,10,6,THT
+PS0926,2026-03-12,75,P,sudah beberapa hari nyeri pinggang sama nyeri punggung bawah sejak kemarin,4,9,Orthopedi
+PS0927,2026-05-14,77,L,dok saya kejang dan bicara pelo juga tangan gemetar hilang timbul,29,9,Saraf
+PS0928,2026-07-06,47,P,"keluhan kepala agak berat, pegal-pegal sama demam terutama malam hari",4,5,Umum
+PS0929,2026-09-25,48,P,sudah beberapa hari cepat lelah saat naik tangga hilang timbul,10,9,Jantung
+PS0930,2026-06-29,33,P,"nyeri dada menjalar ke lengan, nyeri dada sebelah kiri terutama malam hari",12,8,Jantung
+PS0931,2026-03-28,78,L,saya silau saat lihat cahaya dan penglihatan buram,2,3,Mata
+PS0932,2026-05-23,22,P,sudah beberapa hari gatal-gatal di kulit disertai rambut rontok parah makin parah,8,4,Kulit
+PS0933,2026-11-22,8,P,keluhan kulit bersisik sama bentol-bentol sejak kemarin,1,10,Kulit
+PS0934,2026-06-28,51,P,dok saya jerawat meradang juga gatal-gatal di kulit banget,30,5,Kulit
+PS0935,2026-08-19,21,L,saya gula darah tinggi dan sering haus makin parah,8,3,Penyakit Dalam
+PS0936,2026-10-10,64,L,saya wajah mencong,4,6,Saraf
+PS0937,2026-06-08,46,P,dok saya nyeri punggung bawah dan pergelangan kaki terkilir dan tangan sulit digerakkan setelah benturan sama mual hilang timbul,15,10,Orthopedi
+PS0938,2026-02-08,78,L,"dok saya badan lemas dan meriang juga pilek ringan, mual terutama malam hari",12,8,Umum
+PS0939,2026-01-08,82,P,dok saya bahu kaku banget,27,7,Orthopedi
+PS0940,2026-03-27,61,L,bicara pelo sama tangan gemetar sejak kemarin,12,5,Saraf
+PS0941,2026-01-11,79,L,sesak saat berbaring,12,9,Jantung
+PS0942,2026-01-27,72,P,"saya badan lemas, menggigil",7,3,Umum
+PS0943,2026-08-29,39,P,kelemahan separuh badan,5,2,Saraf
+PS0944,2026-06-19,85,L,"keluhan penglihatan buram, mata perih dan mata terasa mengganjal banget",1,6,Mata
+PS0945,2026-04-01,69,L,dok saya tangan gemetar terutama malam hari,4,8,Saraf
+PS0946,2026-02-14,46,L,saya kaki bengkak juga nyeri dada menjalar ke lengan makin parah :(,30,2,Jantung
+PS0947,2026-03-06,76,L,keluhan kelemahan separuh badan dan tangan kebas terutama malam hari,29,2,Saraf
+PS0949,2026-05-18,46,L,saya pegal-pegal,30,5,Umum
+PS0950,2026-04-26,27,L,"saya nyeri punggung bawah, sendi bengkak terutama malam hari",23,4,Orthopedi
+PS0951,2026-07-07,4,L,keluhan hidung tersumbat disertai amandel bengkak juga mimisan dan pusing banget,6,6,THT
+PS0952,2026-05-23,41,P,kulit mengelupas sama bisul,13,6,Kulit
+PS0953,2026-08-19,72,P,sakit tenggorokan,6,9,THT
+PS0954,2026-08-22,8,P,keluhan gigi patah juga sakit gigi juga gusi bengkak terutama malam hari,28,8,Gigi
+PS0955,2026-05-09,10,P,"gigi goyang, karang gigi menumpuk",23,6,Gigi
+PS0956,2026-06-21,5,P,saya gatal-gatal di kulit dan mengganggu aktivitas,24,3,Kulit
+PS0957,2026-03-05,18,L,saya suara serak sama sulit menelan,25,5,THT
+PS0958,2026-07-30,39,P,dok saya rambut rontok parah sama ruam merah,4,3,Kulit
+PS0959,2026-09-14,32,L,dada terasa tertekan sama tekanan darah tinggi dan mengganggu aktivitas,13,9,Jantung
+PS0960,2026-08-12,46,P,saya tidak enak badan dan mengganggu aktivitas,6,8,Umum
+PS0961,2026-10-04,39,L,sudah beberapa hari tangan sulit digerakkan setelah benturan juga sulit menekuk lutut,21,6,Orthopedi
+PS0962,2026-05-30,37,L,asma kambuh banget,27,7,Paru
+PS0963,2026-09-22,27,L,"kelopak mata bengkak, pandangan dobel sejak kemarin",11,8,Mata
+PS0964,2026-07-13,27,P,sudah beberapa hari gatal-gatal di kulit dan jerawat meradang makin parah,22,10,Kulit
+PS0965,2026-03-06,6,P,"sudah beberapa hari kulit kering dan pecah disertai kulit bersisik, bentol-bentol hilang timbul",16,8,Kulit
+PS0966,2026-04-18,73,L,dok saya sesak saat berbaring juga kaki bengkak banget,15,5,Jantung
+PS0967,2026-10-26,43,P,saya mata terasa mengganjal sama mata perih sejak kemarin,2,6,Mata
+PS0968,2026-01-10,28,L,mual muntah disertai perut kembung hilang timbul,11,3,Penyakit Dalam
+PS0969,2026-02-17,20,L,dok saya telinga berdengung sama mimisan juga sakit tenggorokan dan mengganggu aktivitas,7,1,THT
+PS0970,2026-02-02,20,P,saya pegal-pegal banget,17,10,Umum
+PS0971,2026-04-02,60,P,dok saya kulit mengelupas sama panu,3,5,Kulit
+PS0972,2026-01-21,58,P,tidak enak badan makin parah,20,3,Umum
+PS0973,2026-07-04,7,P,dok saya gigi berlubang dan karang gigi menumpuk,13,2,Gigi
+PS0974,2026-09-01,14,L,saya banyak kotoran mata sama mata perih sejak kemarin,13,9,Mata
+PS0975,2026-03-06,29,L,sudah beberapa hari masuk angin dan pilek ringan hilang timbul,7,3,Umum
+PS0976,2026-04-30,21,L,sering haus terutama malam hari,25,5,Penyakit Dalam
+PS0977,2026-08-15,48,L,"saya sakit kepala sebelah, kejang banget",10,6,Saraf
+PS0978,2026-07-16,35,L,sakit saat mengunyah juga gigi goyang hilang timbul,8,9,Gigi
+PS0979,2026-06-10,55,P,"keluhan nafsu makan turun, meriang disertai pegal-pegal",6,1,Umum
+PS0980,2026-03-08,28,P,saya nyeri saat tarik napas sama batuk berdahak lama,11,2,Paru
+PS0981,2026-10-13,50,L,saya nafsu makan turun juga masuk angin juga pilek ringan dan mual dan mengganggu aktivitas,14,5,Umum
+PS0982,2026-03-03,63,L,sudah beberapa hari pusing berputar dan kesemutan juga bicara pelo banget,19,10,Saraf
+PS0984,2026-10-16,28,L,dok saya pusing berputar disertai kejang,18,8,Saraf
+PS0985,2026-01-05,30,P,dok saya napas pendek dan nyeri saat tarik napas,19,5,Paru
+PS0986,2026-02-16,18,L,saya hidung tersumbat dan telinga keluar cairan sama suara serak hilang timbul,6,8,THT
+PS0987,2026-06-20,77,P,dok saya hidung tersumbat juga mimisan,24,5,THT
+PS0988,2026-05-04,37,P,nyeri ulu hati dan mata dan kulit menguning hilang timbul,4,4,Penyakit Dalam
+PS0990,2026-04-25,73,L,keluhan sakit tenggorokan juga mimisan banget,30,4,THT
+PS0992,2026-07-05,48,P,dok saya tangan kebas sama demam sejak kemarin,8,3,Saraf
+PS0993,2026-05-21,74,L,saya batuk berdahak lama juga batuk kering terus,20,7,Paru
+PS0994,2026-07-15,59,P,keluhan panu juga jerawat meradang,30,2,Kulit
+PS0995,2026-09-02,22,P,kulit mengelupas disertai kulit kering dan pecah,5,4,Kulit
+PS0996,2026-10-29,31,L,keringat dingin disertai nyeri dada sejak kemarin,26,6,Jantung
+PS0997,2026-04-26,26,L,asma kambuh sama napas bunyi ngik dan napas pendek dan mengganggu aktivitas,12,1,Paru
+PS0998,2026-04-12,38,L,dada terasa tertekan makin parah,13,1,Jantung
+PS0999,2026-11-23,38,P,saya tidak enak badan juga badan lemas makin parah,7,3,Umum
+PS1000,2026-09-05,28,P,"keluhan bicara pelo, tangan kebas, pusing dan mengganggu aktivitas",6,7,Saraf
+PS1001,2026-09-02,58,L,bahu kaku juga tulang nyeri setelah jatuh sama nyeri punggung bawah,29,10,Orthopedi
+PS1002,2026-06-07,11,L,anak saya jerawat meradang juga bisul makin parah,1,4,Kulit
+PS1003,2026-06-18,35,P,saya telinga berdengung juga hidung tersumbat dan mengganggu aktivitas,30,7,THT
+PS1004,2026-10-27,68,L,keluhan sakit saat mengunyah juga sakit gigi,27,3,Gigi
+PS1005,2026-09-29,48,P,saya napas bunyi ngik disertai batuk berdarah disertai sesak napas dan mengganggu aktivitas,11,3,Paru
+PS1006,2026-07-28,51,L,"kulit bersisik, panu disertai kulit mengelupas dan mengganggu aktivitas",1,10,Kulit
+PS1008,2026-10-23,27,L,batuk berdarah disertai batuk kering terus terutama malam hari,8,5,Paru
+PS1009,2026-11-23,85,L,batuk berdahak lama disertai asma kambuh sejak kemarin,6,9,Paru
+PS1010,2026-05-24,27,L,keluhan nyeri punggung bawah juga sendi bengkak dan mengganggu aktivitas,30,9,Orthopedi
+PS1011,2026-02-27,59,L,mata gatal disertai kelopak mata bengkak disertai mata merah sejak kemarin,28,5,Mata
+PS1012,2026-09-09,80,L,sudah beberapa hari tangan kebas dan kesemutan sejak kemarin,28,4,Saraf
+PS1013,2026-07-21,34,L,dok saya banyak kotoran mata juga mata merah dan mengganggu aktivitas,27,1,Mata
+PS1014,2026-05-28,45,L,saya mata gatal disertai mata terasa mengganjal dan pandangan dobel banget,1,10,Mata
+PS1015,2026-06-02,77,P,"dok saya leher kaku, tulang nyeri setelah jatuh, sulit menekuk lutut terutama malam hari",10,4,Orthopedi
+PS1016,2026-01-20,36,L,napas pendek disertai batuk berdahak lama banget,12,10,Paru
+PS1017,2026-11-23,69,P,sudah beberapa hari pilek ringan dan demam makin parah,19,1,Umum
+PS1018,2026-07-19,13,P,panu juga bentol-bentol dan rambut rontok parah dan mengganggu aktivitas,1,9,Kulit
+PS1019,2026-02-09,63,P,keluhan nyeri lutut sama sendi bengkak makin parah,5,1,Orthopedi
+PS1020,2026-11-04,70,L,"sering haus, mata dan kulit menguning",25,3,Penyakit Dalam
+PS1021,2026-01-04,59,L,saya diare sama perut kembung makin parah,16,6,Penyakit Dalam
+PS1022,2026-04-18,22,P,sudah beberapa hari banyak kotoran mata disertai mata terasa mengganjal makin parah,14,1,Mata
+PS1023,2026-10-27,28,P,keluhan leher kaku disertai nyeri pinggang,10,5,Orthopedi
+PS1024,2026-07-13,75,L,"saya amandel bengkak, hidung tersumbat, sulit menelan makin parah",7,8,THT
+PS1028,2026-07-27,79,L,"dok saya bahu kaku disertai leher kaku, pergelangan kaki terkilir hilang timbul",27,8,Orthopedi
+PS1029,2026-04-29,55,L,"sering lupa, kelemahan separuh badan disertai pusing banget",23,3,Saraf
+PS1030,2026-10-06,80,P,"saya nyeri ulu hati, sering kencing malam, mual banget",11,6,Penyakit Dalam
+PS1031,2026-10-15,48,L,"dok saya sesak saat berbaring, nyeri dada menjalar ke lengan hilang timbul",28,5,Jantung
+PS1034,2026-04-21,78,L,saya perut kembung banget,17,3,Penyakit Dalam
+PS1035,2026-08-17,18,L,saya sering kencing malam juga sembelit,15,8,Penyakit Dalam
+PS1037,2026-03-31,55,L,sudah beberapa hari panu juga kulit bersisik sama gatal-gatal di kulit terutama malam hari,14,5,Kulit
+PS1039,2026-11-27,79,L,sudah beberapa hari diare sama perut kembung,2,5,Penyakit Dalam
+PS1040,2026-01-28,33,P,saya dada terasa tertekan dan cepat lelah saat naik tangga banget,11,10,Jantung
+PS1041,2026-02-06,59,P,saya jerawat meradang disertai bentol-bentol juga lemas sejak kemarin,9,8,Kulit
+PS1042,2026-06-26,69,P,keluhan batuk kering terus juga dahak kental kehijauan makin parah,7,8,Paru
+PS1043,2026-02-21,47,P,"keringat dingin disertai nyeri dada, jantung berdebar",8,5,Jantung
+PS1045,2026-03-02,52,P,saya gigi patah dan mengganggu aktivitas,8,1,Gigi
+PS1046,2026-10-05,51,P,"keluhan sakit kepala sebelah dan tangan kebas, sering lupa terutama malam hari",5,5,Saraf
+PS1047,2026-01-26,80,P,dok saya demam dan menggigil sama kepala agak berat makin parah,25,1,Umum
+PS1048,2026-04-12,22,L,"masuk angin, pegal-pegal disertai tidak enak badan hilang timbul",6,8,Umum
+PS1049,2026-06-14,81,P,sudah beberapa hari kelemahan separuh badan dan wajah mencong sejak kemarin,2,1,Saraf
+PS1050,2026-11-16,72,P,sudah beberapa hari kelemahan separuh badan sama tangan kebas,27,5,Saraf
+PS1051,2026-05-01,7,P,keluhan kulit bersisik dan jerawat meradang terutama malam hari,24,4,Kulit
+PS1052,2026-05-13,36,P,keluhan pergelangan kaki terkilir sama sendi bengkak banget,27,3,Orthopedi
+PS1053,2026-10-03,4,P,saya penglihatan buram sama mata perih terutama malam hari,5,1,Mata
+PS1054,2026-07-07,37,P,sembelit disertai gula darah tinggi dan mual muntah disertai demam hilang timbul,6,5,Penyakit Dalam
+PS1055,2026-01-13,61,P,sudah beberapa hari kejang disertai wajah mencong sama kelemahan separuh badan terutama malam hari,30,8,Saraf
+PS1056,2026-07-02,41,L,saya hidung tersumbat dan sinus nyeri hilang timbul,2,2,THT
+PS1058,2026-01-21,21,P,saya rambut rontok parah sama kulit kering dan pecah disertai panu,16,2,Kulit
+PS1059,2026-05-08,46,P,dok saya napas pendek dan asma kambuh banget,24,7,Paru
+PS1060,2026-10-03,53,P,sesak saat berbaring sama sesak saat aktivitas makin parah,20,5,Jantung
+PS1061,2026-11-30,64,L,"sudah beberapa hari batuk berdarah, sesak napas sama berkeringat malam makin parah",17,7,Paru
+PS1062,2026-07-07,17,L,"saya kulit mengelupas, rambut rontok parah dan mengganggu aktivitas",14,9,Kulit
+PS1063,2026-02-07,55,L,dok saya sering lupa dan wajah mencong makin parah,20,9,Saraf
+PS1064,2026-04-25,43,L,saya tangan gemetar juga sering lupa sejak kemarin,12,1,Saraf
+PS1065,2026-05-24,78,P,dok saya cepat lelah saat naik tangga juga tekanan darah tinggi juga jantung berdebar banget,7,10,Jantung
+PS1066,2026-08-16,30,P,keluhan nyeri dada sebelah kiri disertai kaki bengkak,23,2,Jantung
+PS1068,2026-05-01,78,P,perut kembung hilang timbul,7,7,Penyakit Dalam
+PS1069,2026-04-15,7,P,sudah beberapa hari mata merah sama mata perih terutama malam hari,11,8,Mata
+PS1070,2026-02-21,50,L,banyak kotoran mata sama mata perih terutama malam hari,7,3,Mata
+PS1071,2026-01-13,41,L,sudah beberapa hari kesemutan juga sakit kepala sebelah disertai tangan kebas dan mengganggu aktivitas,24,9,Saraf
+PS1072,2026-11-25,64,P,saya gigi ngilu saat minum dingin makin parah,15,7,Gigi
+PS1073,2026-11-14,66,P,"saya gusi berdarah sama gigi patah, karang gigi menumpuk banget",7,7,Gigi
+PS1074,2026-10-04,30,P,keluhan kejang sama pusing berputar dan mengganggu aktivitas,28,1,Saraf
+PS1075,2026-01-28,41,L,sudah beberapa hari kesemutan sama wajah mencong makin parah,15,4,Saraf
+PS1076,2026-06-27,50,L,saya cepat lelah saat naik tangga disertai jantung berdebar sejak kemarin,26,8,Jantung
+PS1077,2026-11-01,29,P,saya napas bunyi ngik juga napas pendek banget,19,7,Paru
+PS1079,2026-07-25,25,L,napas bunyi ngik sama dahak kental kehijauan banget,21,5,Paru
+PS1080,2026-01-17,64,P,sesak napas disertai batuk kering terus sama napas bunyi ngik,28,7,Paru
+PS1081,2026-01-07,55,L,dok saya sering haus sama mata dan kulit menguning banget,20,7,Penyakit Dalam
+PS1082,2026-02-21,64,P,keluhan meriang dan mengganggu aktivitas,26,5,Umum
+PS1083,2026-11-03,60,P,"sudah beberapa hari dada terasa tertekan, nyeri dada menjalar ke lengan sama sesak saat aktivitas",14,8,Jantung
+PS1084,2026-10-18,82,L,keluhan pergelangan kaki terkilir dan sulit menekuk lutut terutama malam hari,21,8,Orthopedi
+PS1085,2026-02-23,12,L,keluhan ruam merah,26,1,Kulit
+PS1086,2026-09-18,75,L,"saya asma kambuh, nyeri saat tarik napas sama demam dan mengganggu aktivitas",7,4,Paru
+PS1087,2026-01-08,26,P,saya kulit kering dan pecah dan mengganggu aktivitas,11,2,Kulit
+PS1088,2026-11-10,3,P,dok saya gatal-gatal di kulit sama panu,30,8,Kulit
+PS1089,2026-05-30,84,P,"saya banyak kotoran mata dan mata terasa mengganjal, pusing dan mengganggu aktivitas",28,6,Mata
+PS1090,2026-03-07,23,P,keluhan pusing berputar dan mengganggu aktivitas,8,8,Saraf
+PS1091,2026-05-15,47,P,dok saya menggigil juga demam dan mengganggu aktivitas,10,7,Umum
+PS1092,2026-05-27,22,L,saya sakit gigi makin parah,14,4,Gigi
+PS1093,2026-07-10,10,L,bisul sama panu,12,10,Kulit
+PS1094,2026-01-12,55,L,tangan sulit digerakkan setelah benturan juga nyeri pinggang sejak kemarin,22,2,Orthopedi
+PS1095,2026-03-04,52,L,sudah beberapa hari sesak saat berbaring dan keringat dingin disertai nyeri dada hilang timbul,25,3,Jantung
+PS1096,2026-09-24,55,L,"saya nafsu makan turun sama meriang, kepala agak berat hilang timbul",14,4,Umum
+PS1097,2026-04-07,10,P,"keluhan sulit menekuk lutut dan nyeri pinggang, bahu kaku hilang timbul",14,9,Orthopedi
+PS1098,2026-05-13,68,L,dok saya gusi berdarah disertai gigi patah makin parah,21,2,Gigi
+PS1099,2026-07-17,81,P,"dok saya nyeri saat tarik napas, napas bunyi ngik makin parah",11,4,Paru
+PS1100,2026-11-04,71,P,sudah beberapa hari mata dan kulit menguning hilang timbul :(,10,2,Penyakit Dalam
+PS1102,2026-01-23,63,L,rambut rontok parah juga panu sejak kemarin,18,5,Kulit
+PS1103,2026-06-06,76,L,sudah beberapa hari jantung berdebar banget,14,3,Jantung
+PS1104,2026-05-27,51,P,keluhan sesak saat berbaring,2,4,Jantung
+PS1105,2026-05-16,75,L,mata gatal dan kelopak mata bengkak disertai silau saat lihat cahaya sejak kemarin,26,6,Mata
+PS1106,2026-03-24,67,L,"pusing berputar sama kesemutan, wajah mencong banget",26,6,Saraf
+PS1107,2026-07-07,37,L,"saya demam disertai badan lemas, menggigil :(",10,2,Umum
+PS1109,2026-09-06,19,L,"badan lemas dan menggigil, tidak enak badan dan mengganggu aktivitas",6,10,Umum
+PS1111,2026-08-08,57,P,dok saya nyeri dada sebelah kiri sama nyeri dada menjalar ke lengan disertai keringat dingin disertai nyeri dada juga mual hilang timbul,30,9,Jantung
+PS1112,2026-01-31,30,P,saya bau mulut juga gigi goyang disertai gusi berdarah terutama malam hari,23,5,Gigi
+PS1113,2026-08-08,25,P,saya sendi bengkak disertai pergelangan kaki terkilir banget,13,3,Orthopedi
+PS1114,2026-02-27,51,L,mual muntah sama sering kencing malam juga mual makin parah,7,10,Penyakit Dalam
+PS1115,2026-04-11,53,L,sudah beberapa hari diare disertai berat badan turun drastis makin parah,3,3,Penyakit Dalam
+PS1116,2026-01-29,56,L,saya batuk kering terus sejak kemarin,20,5,Paru
+PS1117,2026-05-06,23,P,"sudah beberapa hari asma kambuh, batuk berdarah dan mual banget",26,8,Paru
+PS1118,2026-05-10,42,L,"kaki bengkak disertai keringat dingin disertai nyeri dada, lemas dan mengganggu aktivitas",9,8,Jantung
+PS1119,2026-11-24,42,L,sudah beberapa hari tangan kebas sama kesemutan sejak kemarin,16,8,Saraf
+PS1121,2026-08-10,56,L,saya napas bunyi ngik sejak kemarin,20,9,Paru
+PS1122,2026-04-28,46,P,sudah beberapa hari kelopak mata bengkak sama mata merah dan mual terutama malam hari,1,5,Mata
+PS1123,2026-05-18,14,P,bentol-bentol disertai rambut rontok parah dan mengganggu aktivitas,16,3,Kulit
+PS1124,2026-09-09,37,P,saya berat badan turun drastis dan sembelit terutama malam hari,20,7,Penyakit Dalam
+PS1125,2026-07-13,3,L,silau saat lihat cahaya juga mata berair terus sama banyak kotoran mata :(,26,5,Mata
+PS1126,2026-02-03,48,L,"saya pusing berputar juga sering lupa, kesemutan terutama malam hari",21,2,Saraf
+PS1127,2026-10-25,6,P,mimisan dan mengganggu aktivitas,16,2,THT
+PS1128,2026-07-07,15,L,kelopak mata bengkak hilang timbul,14,8,Mata
+PS1129,2026-03-26,34,L,kelemahan separuh badan juga kejang,4,7,Saraf
+PS1131,2026-04-10,20,P,"saya leher kaku, nyeri lutut sama nyeri punggung bawah makin parah",27,2,Orthopedi
+PS1132,2026-05-23,68,L,gigi patah sama gigi goyang makin parah,18,6,Gigi
+PS1133,2026-07-14,33,P,batuk kering terus juga asma kambuh dan nyeri saat tarik napas,12,5,Paru
+PS1134,2026-10-23,11,P,anak saya sakit saat mengunyah makin parah,5,10,Gigi
+PS1135,2026-10-13,37,P,dok saya kejang hilang timbul,26,5,Saraf
+PS1136,2026-09-23,71,L,saya jerawat meradang banget,14,8,Kulit
+PS1137,2026-09-02,34,L,dok saya tekanan darah tinggi sama cepat lelah saat naik tangga hilang timbul,27,5,Jantung
+PS1138,2026-01-15,44,L,keluhan dada terasa tertekan disertai jantung berdebar makin parah,26,4,Jantung
+PS1139,2026-06-19,43,P,saya ruam merah dan kulit kering dan pecah makin parah,20,6,Kulit
+PS1140,2026-09-24,38,L,mata gatal sama silau saat lihat cahaya,14,5,Mata
+PS1141,2026-01-13,80,P,kejang juga tangan gemetar dan sering lupa,19,5,Saraf
+PS1142,2026-08-21,23,L,"sudah beberapa hari sinus nyeri, telinga berdengung dan mengganggu aktivitas",15,3,THT
+PS1143,2026-11-03,73,P,saya sering kencing malam juga sering haus makin parah,3,1,Penyakit Dalam
+PS1145,2026-03-20,74,P,keluhan sembelit dan mata dan kulit menguning sejak kemarin,24,5,Penyakit Dalam
+PS1146,2026-09-15,81,P,sudah beberapa hari batuk kering terus dan napas pendek dan mengganggu aktivitas,19,7,Paru
+PS1147,2026-08-12,21,P,wajah mencong disertai kejang dan mengganggu aktivitas,20,8,Saraf
+PS1148,2026-06-24,46,L,dok saya telinga berdengung dan hidung tersumbat hilang timbul,29,3,THT
+PS1149,2026-03-12,31,P,berat badan turun drastis juga sering kencing malam hilang timbul,10,5,Penyakit Dalam
+PS1151,2026-05-27,16,P,sudah beberapa hari sulit menekuk lutut dan mengganggu aktivitas,28,2,Orthopedi
+PS1152,2026-10-21,68,P,sudah beberapa hari keringat dingin disertai nyeri dada dan sesak saat aktivitas sejak kemarin,27,6,Jantung
+PS1153,2026-05-23,49,P,saya dada terasa tertekan dan nyeri dada menjalar ke lengan makin parah,9,4,Jantung
+PS1154,2026-04-17,34,P,"saya nafsu makan turun, pegal-pegal juga masuk angin hilang timbul",30,5,Umum
+PS1155,2026-06-20,65,P,"keluhan rambut rontok parah disertai ruam merah dan bentol-bentol, demam terutama malam hari",25,5,Kulit
+PS1156,2026-05-01,18,P,saya leher kaku sama mual sejak kemarin,6,7,Orthopedi
+PS1157,2026-03-31,28,L,keluhan tidak enak badan juga meriang disertai pusing hilang timbul,14,2,Umum
+PS1158,2026-02-17,50,P,sudah beberapa hari nyeri pinggang dan sulit menekuk lutut dan nyeri lutut sejak kemarin,13,1,Orthopedi
+PS1159,2026-10-23,79,L,"sudah beberapa hari sesak saat aktivitas, jantung berdebar hilang timbul",4,4,Jantung
+PS1160,2026-09-27,53,L,saya kepala agak berat disertai nafsu makan turun juga demam banget,18,6,Umum
+PS1162,2026-02-18,28,L,sudah beberapa hari bicara pelo disertai demam hilang timbul,1,9,Saraf
+PS1163,2026-07-21,80,L,keluhan napas pendek disertai lemas,28,5,Paru
+PS1164,2026-11-20,60,P,"dok saya kepala agak berat, nafsu makan turun disertai tidak enak badan banget",3,5,Umum
+PS1165,2026-02-27,73,P,"penglihatan buram, mata perih disertai kelopak mata bengkak terutama malam hari",9,10,Mata
+PS1166,2026-02-07,41,P,sudah beberapa hari sendi bengkak disertai nyeri punggung bawah juga mual makin parah,2,2,Orthopedi
+PS1167,2026-04-23,75,P,sakit saat mengunyah sama gigi goyang sama karang gigi menumpuk,25,1,Gigi
+PS1168,2026-01-15,23,P,amandel bengkak sama hidung tersumbat terutama malam hari,14,7,THT
+PS1169,2026-07-05,76,P,saya penglihatan buram sama pandangan dobel disertai mata merah,28,9,Mata
+PS1170,2026-09-16,52,P,sudah beberapa hari rambut rontok parah sama jerawat meradang makin parah,9,9,Kulit
+PS1171,2026-03-14,76,L,menggigil juga badan lemas hilang timbul,27,10,Umum
+PS1172,2026-03-20,65,L,"keluhan masuk angin, badan lemas terutama malam hari",17,1,Umum
+PS1173,2026-08-09,37,L,nyeri dada menjalar ke lengan sama keringat dingin disertai nyeri dada,28,9,Jantung
+PS1174,2026-07-27,19,P,keluhan tulang nyeri setelah jatuh banget,24,7,Orthopedi
+PS1176,2026-04-29,79,L,sudah beberapa hari mimisan sama sakit tenggorokan sama telinga keluar cairan banget,3,5,THT
+PS1177,2026-09-30,45,P,dok saya asma kambuh sama napas bunyi ngik terutama malam hari,28,10,Paru
+PS1178,2026-02-10,25,P,mata terasa mengganjal juga penglihatan buram,14,2,Mata
+PS1179,2026-03-18,44,P,"sudah beberapa hari pilek ringan, demam juga kepala agak berat banget",18,7,Umum
+PS1180,2026-05-03,74,L,dok saya mata perih,11,4,Mata
+PS1181,2026-03-07,14,P,saya sinus nyeri disertai suara serak,10,5,THT
+PS1182,2026-08-13,75,L,dok saya sering kencing malam sama gula darah tinggi terutama malam hari,13,4,Penyakit Dalam
+PS1183,2026-03-09,66,L,dok saya telinga berdengung dan sinus nyeri terutama malam hari,16,5,THT
+PS1184,2026-10-16,64,L,saya gigi berlubang juga karang gigi menumpuk sama gusi bengkak sejak kemarin,14,9,Gigi
+PS1185,2026-11-08,37,L,bentol-bentol,13,2,Kulit
+PS1186,2026-04-12,24,P,sudah beberapa hari batuk kering terus hilang timbul,2,2,Paru
+PS1187,2026-09-16,41,P,"mata terasa mengganjal, pandangan dobel, pusing sejak kemarin",21,1,Mata
+PS1188,2026-11-08,39,P,gula darah tinggi terutama malam hari,23,2,Penyakit Dalam
+PS1189,2026-10-24,80,L,dok saya meriang dan badan lemas,30,5,Umum
+PS1190,2026-02-26,55,L,saya menggigil disertai tidak enak badan juga pegal-pegal,3,7,Umum
+PS1191,2026-09-03,11,L,dok saya rambut rontok parah dan bisul makin parah,30,1,Kulit
+PS1192,2026-02-27,82,P,saya dahak kental kehijauan sama batuk kering terus dan mengganggu aktivitas,22,2,Paru
+PS1193,2026-11-13,75,P,keluhan batuk berdahak lama dan sesak napas,4,4,Paru
+PS1194,2026-05-26,79,P,saya napas pendek juga batuk kering terus,18,3,Paru
+PS1195,2026-02-26,73,L,saya mata merah dan mengganggu aktivitas,16,3,Mata
+PS1197,2026-08-11,59,L,"saya sakit tenggorokan dan sinus nyeri, mual makin parah",29,10,THT
+PS1198,2026-03-19,26,P,saya napas bunyi ngik disertai sesak napas terutama malam hari,13,5,Paru
+PS1199,2026-01-27,65,P,saya dahak kental kehijauan,13,9,Paru
+PS1200,2026-04-10,54,L,pandangan dobel disertai mata perih sama mata merah hilang timbul,12,4,Mata
+PS1201,2026-09-17,27,P,saya perdarahan di luar jadwal haid dan darah haid sangat banyak juga demam,5,5,Kandungan
+PS1202,2026-10-08,34,P,saya mual di pagi hari saat hamil juga kontraksi saat hamil sejak kemarin,20,4,Kandungan
+PS1203,2026-10-22,31,P,mau kontrol kehamilan disertai haid tidak teratur disertai keputihan berbau sejak kemarin,11,8,Kandungan
+PS1204,2026-10-13,30,P,sudah beberapa hari haid tidak teratur sama keluar flek saat hamil sejak kemarin,11,6,Kandungan
+PS1205,2026-02-01,31,P,dok saya mual di pagi hari saat hamil sejak kemarin,19,8,Kandungan
+PS1206,2026-05-07,17,P,saya haid tidak teratur juga keluar flek saat hamil dan pusing makin parah,16,2,Kandungan
+PS1207,2026-04-29,21,P,sudah beberapa hari gerakan janin berkurang sama keputihan berbau,5,9,Kandungan
+PS1208,2026-04-08,31,P,dok saya perdarahan di luar jadwal haid sama nyeri perut bawah saat hamil dan darah haid sangat banyak,16,5,Kandungan
+PS1209,2026-03-17,32,P,keluhan gerakan janin berkurang disertai telat haid dan mengganggu aktivitas,25,9,Kandungan
+PS1210,2026-11-22,44,P,gerakan janin berkurang disertai haid tidak teratur dan mengganggu aktivitas,9,8,Kandungan
+PS1211,2026-09-05,31,P,saya haid tidak teratur disertai mual di pagi hari saat hamil sama pusing terutama malam hari,27,1,Kandungan
+PS1212,2026-04-02,19,P,perdarahan di luar jadwal haid banget,3,7,Kandungan
+PS1213,2026-11-10,22,P,dok saya keluar flek saat hamil disertai telat haid makin parah,22,6,Kandungan
+PS1214,2026-04-10,37,P,gerakan janin berkurang,7,5,Kandungan
+PS1215,2026-09-14,34,P,"sudah beberapa hari keluar flek saat hamil, telat haid",2,6,Kandungan
+PS1216,2026-09-17,41,P,gerakan janin berkurang disertai lemas sejak kemarin,29,2,Kandungan
+PS1217,2026-09-25,33,P,dok saya nyeri perut bawah saat hamil sama keputihan berbau terutama malam hari,9,9,Kandungan
+PS1218,2026-08-08,30,P,perdarahan di luar jadwal haid terutama malam hari,8,2,Kandungan
+PS1220,2026-05-16,33,P,keputihan berbau dan gerakan janin berkurang disertai mual di pagi hari saat hamil sejak kemarin,6,5,Kandungan
+PS1221,2026-06-17,38,P,keluhan perdarahan di luar jadwal haid juga keluar flek saat hamil banget,18,7,Kandungan
+PS1222,2026-09-29,33,P,"sudah beberapa hari mual di pagi hari saat hamil, keluar flek saat hamil disertai lemas hilang timbul",17,3,Kandungan
+PS1223,2026-09-21,18,P,keluhan telat haid terutama malam hari,4,7,Kandungan
+PS1224,2026-07-27,33,P,sudah beberapa hari nyeri perut bawah saat hamil disertai nyeri haid hebat makin parah,27,3,Kandungan
+PS1225,2026-01-24,38,P,"sudah beberapa hari gerakan janin berkurang, darah haid sangat banyak hilang timbul",15,1,Kandungan
+PS1226,2026-06-21,34,P,"nyeri haid hebat, telat haid",17,4,Kandungan
+PS1227,2026-01-12,43,P,keluar flek saat hamil,3,10,Kandungan
+PS1228,2026-01-23,45,P,"sudah beberapa hari perdarahan di luar jadwal haid disertai haid tidak teratur, mau kontrol kehamilan makin parah",17,7,Kandungan
+PS1230,2026-05-01,40,P,gerakan janin berkurang dan mual di pagi hari saat hamil sama nyeri perut bawah saat hamil hilang timbul,16,7,Kandungan
+PS1231,2026-11-15,37,P,sudah beberapa hari mual di pagi hari saat hamil disertai kontraksi saat hamil hilang timbul,2,8,Kandungan
+PS1232,2026-10-09,38,P,"dok saya keputihan berbau, gerakan janin berkurang sejak kemarin",7,2,Kandungan
+PS1233,2026-04-29,28,P,kontraksi saat hamil juga darah haid sangat banyak dan mengganggu aktivitas,13,1,Kandungan
+PS1234,2026-06-19,29,P,saya nyeri perut bawah saat hamil sama keluar flek saat hamil sejak kemarin,2,5,Kandungan
+PS1235,2026-11-20,25,P,dok saya gerakan janin berkurang disertai haid tidak teratur,18,9,Kandungan
+PS1236,2026-08-01,41,P,darah haid sangat banyak sama keputihan berbau juga pusing banget,24,5,Kandungan
+PS1237,2026-08-20,38,P,keluhan mual di pagi hari saat hamil disertai keluar flek saat hamil juga mual terutama malam hari,15,7,Kandungan
+PS1238,2026-01-11,34,P,saya haid tidak teratur terutama malam hari,14,9,Kandungan
+PS1239,2026-02-17,32,P,keluhan kontraksi saat hamil disertai haid tidak teratur terutama malam hari,21,8,Kandungan
+PS1240,2026-02-07,17,P,dok saya telat haid sama perdarahan di luar jadwal haid,27,9,Kandungan
+PS1241,2026-02-13,20,P,keluar flek saat hamil juga nyeri perut bawah saat hamil banget,26,3,Kandungan
+PS1243,2026-09-10,45,P,saya mual di pagi hari saat hamil disertai keputihan berbau terutama malam hari,10,2,Kandungan
+PS1244,2026-01-28,24,P,perdarahan di luar jadwal haid dan darah haid sangat banyak,6,9,Kandungan
+PS1245,2026-10-15,27,P,dok saya keluar flek saat hamil dan mual di pagi hari saat hamil dan lemas sejak kemarin,25,5,Kandungan
+PS1246,2026-01-16,32,P,saya haid tidak teratur sama gerakan janin berkurang banget,2,7,Kandungan
+PS1247,2026-11-12,23,P,saya kontraksi saat hamil dan mengganggu aktivitas,3,1,Kandungan
+PS1248,2026-01-05,31,P,dok saya keputihan berbau sama perdarahan di luar jadwal haid makin parah,27,3,Kandungan
+PS1249,2026-09-04,28,P,mual di pagi hari saat hamil sama gerakan janin berkurang disertai nyeri haid hebat,14,2,Kandungan
+PS1250,2026-11-14,20,P,dok saya mau kontrol kehamilan disertai nyeri perut bawah saat hamil banget :(,28,2,Kandungan
+PS1251,2026-05-01,25,P,keputihan berbau disertai nyeri perut bawah saat hamil terutama malam hari,27,4,Kandungan
+PS1252,2026-02-08,26,P,keluhan mual di pagi hari saat hamil disertai telat haid terutama malam hari,15,10,Kandungan
+PS1253,2026-04-15,20,P,nyeri perut bawah saat hamil disertai kontraksi saat hamil dan haid tidak teratur,24,4,Kandungan
+PS1254,2026-02-02,28,P,dok saya kontraksi saat hamil dan keputihan berbau banget,22,9,Kandungan
+PS1255,2026-10-18,29,P,"perdarahan di luar jadwal haid, keputihan berbau hilang timbul",1,6,Kandungan
+PS1256,2026-08-24,17,P,dok saya keluar flek saat hamil dan perdarahan di luar jadwal haid dan mengganggu aktivitas,2,9,Kandungan
+PS1257,2026-07-16,22,P,haid tidak teratur disertai keputihan berbau sejak kemarin,26,4,Kandungan
+PS1258,2026-11-14,32,P,sudah beberapa hari telat haid sama kontraksi saat hamil juga pusing terutama malam hari,27,8,Kandungan
+PS1259,2026-01-22,33,P,sudah beberapa hari perdarahan di luar jadwal haid dan haid tidak teratur terutama malam hari,22,1,Kandungan
+PS1260,2026-08-17,31,P,"dok saya darah haid sangat banyak, keputihan berbau juga perdarahan di luar jadwal haid dan mengganggu aktivitas",1,10,Kandungan
+PS1261,2026-02-16,36,P,dok saya keluar flek saat hamil sama mau kontrol kehamilan disertai lemas dan mengganggu aktivitas,22,1,Kandungan
+PS1262,2026-01-14,33,P,dok saya telat haid makin parah,24,2,Kandungan
+PS1263,2026-03-23,42,P,keluhan darah haid sangat banyak dan nyeri haid hebat hilang timbul,29,8,Kandungan
+PS1264,2026-11-22,33,P,dok saya haid tidak teratur dan nyeri perut bawah saat hamil makin parah,29,7,Kandungan
+PS1265,2026-05-10,33,P,dok saya darah haid sangat banyak sejak kemarin,13,6,Kandungan
+PS1266,2026-06-01,28,P,sudah beberapa hari mual di pagi hari saat hamil disertai mau kontrol kehamilan,21,10,Kandungan
+PS1269,2026-07-25,39,P,sudah beberapa hari mau kontrol kehamilan dan mual di pagi hari saat hamil hilang timbul,2,9,Kandungan
+PS1270,2026-05-02,36,P,dok saya nyeri perut bawah saat hamil disertai mau kontrol kehamilan dan nyeri haid hebat juga demam makin parah,30,8,Kandungan
+PS1271,2026-01-27,25,P,sudah beberapa hari darah haid sangat banyak dan telat haid hilang timbul,14,9,Kandungan
+PS1272,2026-03-23,45,P,mual di pagi hari saat hamil dan gerakan janin berkurang terutama malam hari,29,7,Kandungan
+PS1273,2026-10-20,37,P,sudah beberapa hari mau kontrol kehamilan dan nyeri perut bawah saat hamil dan gerakan janin berkurang terutama malam hari,13,10,Kandungan
+PS1274,2026-01-16,18,P,mual di pagi hari saat hamil disertai lemas,29,2,Kandungan
+PS1275,2026-01-18,29,P,nyeri haid hebat,25,2,Kandungan
+PS1276,2026-05-14,20,P,saya mual di pagi hari saat hamil disertai darah haid sangat banyak,12,8,Kandungan
+PS1277,2026-01-01,44,P,kontraksi saat hamil,25,1,Kandungan
+PS1278,2026-04-29,35,P,saya gerakan janin berkurang juga keputihan berbau terutama malam hari,21,2,Kandungan
+PS1279,2026-08-05,20,P,sudah beberapa hari haid tidak teratur sama mual di pagi hari saat hamil sejak kemarin,7,5,Kandungan
+PS1280,2026-06-28,29,P,sudah beberapa hari mau kontrol kehamilan juga keluar flek saat hamil,28,8,Kandungan
+PS1281,2026-09-17,31,P,sudah beberapa hari kontraksi saat hamil disertai nyeri haid hebat terutama malam hari,22,2,Kandungan
+PS1282,2026-08-26,26,P,perdarahan di luar jadwal haid disertai keputihan berbau dan lemas,14,10,Kandungan
+PS1283,2026-08-03,38,P,saya nyeri haid hebat dan darah haid sangat banyak sama keluar flek saat hamil sejak kemarin,7,3,Kandungan
+PS1284,2026-09-20,28,P,kontraksi saat hamil banget,22,3,Kandungan
+PS1285,2026-01-07,36,P,"dok saya darah haid sangat banyak, telat haid",26,7,Kandungan
+PS1286,2026-11-24,19,P,mau kontrol kehamilan juga darah haid sangat banyak dan mengganggu aktivitas,14,8,Kandungan
+PS1287,2026-08-07,41,P,"sudah beberapa hari haid tidak teratur, nyeri haid hebat hilang timbul",26,5,Kandungan
+PS1288,2026-06-05,32,P,saya kontraksi saat hamil dan darah haid sangat banyak makin parah,27,10,Kandungan
+PS1289,2026-05-31,43,P,darah haid sangat banyak dan kontraksi saat hamil sejak kemarin,5,4,Kandungan
+PS1290,2026-10-08,23,P,keluhan gerakan janin berkurang juga keluar flek saat hamil sejak kemarin,7,8,Kandungan
+PS1291,2026-09-10,31,P,gerakan janin berkurang sama pusing banget,29,3,Kandungan
+PS1292,2026-06-01,36,P,dok saya keluar flek saat hamil banget,14,2,Kandungan
+PS1293,2026-04-20,17,P,telat haid dan darah haid sangat banyak juga haid tidak teratur,11,2,Kandungan
+PS1294,2026-05-30,33,P,"nyeri haid hebat, keputihan berbau sama perdarahan di luar jadwal haid hilang timbul",11,9,Kandungan
+PS1295,2026-10-28,23,P,saya mual di pagi hari saat hamil disertai haid tidak teratur makin parah,2,7,Kandungan
+PS1296,2026-11-12,18,P,keluhan keputihan berbau dan mual di pagi hari saat hamil sama demam,1,6,Kandungan
+PS1297,2026-09-12,39,P,keluhan keputihan berbau sama keluar flek saat hamil dan mual,4,7,Kandungan
+PS1298,2026-02-12,17,P,dok saya kontraksi saat hamil disertai nyeri perut bawah saat hamil sejak kemarin,21,1,Kandungan
+PS1299,2026-01-10,44,P,nyeri haid hebat banget,15,3,Kandungan
+PS1300,2026-08-24,39,P,"sudah beberapa hari nyeri perut bawah saat hamil, mual di pagi hari saat hamil banget",30,1,Kandungan
+PS1301,2026-06-11,38,P,"dok saya mual di pagi hari saat hamil, perdarahan di luar jadwal haid juga keputihan berbau",15,8,Kandungan
+PS1302,2026-10-18,28,P,dok saya darah haid sangat banyak sama perdarahan di luar jadwal haid hilang timbul,20,10,Kandungan
+PS1304,2026-05-21,25,P,keluar flek saat hamil dan kontraksi saat hamil makin parah,18,8,Kandungan
+PS1305,2026-05-11,23,P,dok saya keputihan berbau dan kontraksi saat hamil terutama malam hari,13,8,Kandungan
+PS1306,2026-09-02,19,P,keluhan perdarahan di luar jadwal haid juga kontraksi saat hamil dan mengganggu aktivitas,7,2,Kandungan
+PS1307,2026-02-24,35,P,dok saya perdarahan di luar jadwal haid disertai gerakan janin berkurang dan mengganggu aktivitas,3,3,Kandungan
+PS1308,2026-10-28,17,P,keluhan telat haid banget,25,5,Kandungan
+PS1309,2026-01-15,43,P,"dok saya keluar flek saat hamil, keputihan berbau disertai telat haid sejak kemarin",22,9,Kandungan
+PS1311,2026-06-15,38,P,kontraksi saat hamil sama nyeri perut bawah saat hamil banget,12,8,Kandungan
+PS1312,2026-03-22,38,P,mau kontrol kehamilan :(,28,6,Kandungan
+PS1313,2026-04-30,20,P,saya telat haid dan darah haid sangat banyak dan mengganggu aktivitas,5,6,Kandungan
+PS1314,2026-05-19,21,P,keluar flek saat hamil sama keputihan berbau,26,3,Kandungan
+PS1315,2026-10-14,32,P,keluar flek saat hamil terutama malam hari,9,4,Kandungan
+PS1316,2026-05-31,24,P,"mual di pagi hari saat hamil, perdarahan di luar jadwal haid",6,3,Kandungan
+PS1317,2026-05-21,22,P,sudah beberapa hari kontraksi saat hamil dan mual di pagi hari saat hamil banget,3,1,Kandungan
+PS1318,2026-03-25,38,P,saya nyeri haid hebat juga keluar flek saat hamil,28,1,Kandungan
+PS1319,2026-10-23,19,P,saya haid tidak teratur,28,2,Kandungan
+PS1320,2026-06-09,33,P,keluar flek saat hamil dan telat haid disertai nyeri haid hebat sejak kemarin,1,1,Kandungan
+PS1321,2026-01-24,37,P,mau kontrol kehamilan sama gerakan janin berkurang dan nyeri haid hebat makin parah,19,9,Kandungan
+PS1322,2026-07-23,45,P,gerakan janin berkurang disertai kontraksi saat hamil banget,11,7,Kandungan
+PS1323,2026-05-08,35,P,perdarahan di luar jadwal haid dan gerakan janin berkurang dan mengganggu aktivitas,1,6,Kandungan
+PS1324,2026-11-21,38,P,dok saya nyeri haid hebat banget,21,9,Kandungan
+PS1325,2026-02-27,33,P,perdarahan di luar jadwal haid hilang timbul,4,1,Kandungan
+PS1326,2026-03-05,25,P,mau kontrol kehamilan banget,30,7,Kandungan
+PS1327,2026-08-24,40,P,keputihan berbau juga mau kontrol kehamilan disertai kontraksi saat hamil dan mengganggu aktivitas,16,8,Kandungan
+PS1328,2026-10-13,33,P,"perdarahan di luar jadwal haid dan kontraksi saat hamil, nyeri perut bawah saat hamil dan mengganggu aktivitas",29,4,Kandungan
+PS1329,2026-09-24,19,P,saya haid tidak teratur juga mau kontrol kehamilan sama telat haid sejak kemarin,26,3,Kandungan
+PS1330,2026-07-14,34,P,saya mual di pagi hari saat hamil juga mau kontrol kehamilan disertai perdarahan di luar jadwal haid sejak kemarin,10,6,Kandungan
+PS1331,2026-03-16,42,L,nyeri pada testis sama testis terasa berat hilang timbul,8,2,Andrologi
+PS1332,2026-01-25,56,L,jumlah sperma sedikit sama sulit ereksi,10,9,Andrologi
+PS1333,2026-08-20,51,L,keluhan testis tidak turun sama varikokel kambuh sama gairah seksual menurun dan mengganggu aktivitas,17,4,Andrologi
+PS1334,2026-09-29,54,L,keluhan sulit ereksi sama gairah seksual menurun dan mengganggu aktivitas,12,6,Andrologi
+PS1335,2026-09-26,25,L,dok saya testis tidak turun juga jumlah sperma sedikit makin parah,17,4,Andrologi
+PS1336,2026-10-11,58,L,testis tidak turun hilang timbul,18,10,Andrologi
+PS1337,2026-01-15,27,L,keluhan sulit ereksi dan gairah seksual menurun disertai darah pada air mani sejak kemarin,19,2,Andrologi
+PS1338,2026-05-08,21,L,keluhan gairah seksual menurun dan darah pada air mani terutama malam hari,19,4,Andrologi
+PS1339,2026-05-29,19,L,buah zakar bengkak disertai benjolan di buah zakar,11,9,Andrologi
+PS1340,2026-06-26,25,L,dok saya jumlah sperma sedikit disertai nyeri saat ejakulasi hilang timbul,6,6,Andrologi
+PS1341,2026-05-14,55,L,dok saya ejakulasi dini juga testis terasa berat makin parah,12,9,Andrologi
+PS1342,2026-06-09,25,L,keluhan buah zakar bengkak sama nyeri saat ejakulasi dan ejakulasi dini makin parah,27,7,Andrologi
+PS1343,2026-07-31,58,L,sudah beberapa hari ejakulasi dini dan benjolan di buah zakar dan mengganggu aktivitas,25,5,Andrologi
+PS1344,2026-08-11,58,L,keluhan darah pada air mani juga sulit ereksi hilang timbul,30,1,Andrologi
+PS1345,2026-02-14,55,L,testis tidak turun dan nyeri pada testis dan sulit ereksi dan mengganggu aktivitas,24,10,Andrologi
+PS1346,2026-08-08,45,L,sudah beberapa hari jumlah sperma sedikit sama nyeri saat ejakulasi terutama malam hari,25,3,Andrologi
+PS1347,2026-10-06,53,L,sudah beberapa hari benjolan di buah zakar disertai nyeri saat ejakulasi terutama malam hari,6,6,Andrologi
+PS1348,2026-03-10,61,L,varikokel kambuh disertai testis terasa berat banget,10,3,Andrologi
+PS1349,2026-11-03,39,L,nyeri saat ejakulasi makin parah,13,4,Andrologi
+PS1350,2026-03-24,21,L,dok saya ejakulasi dini dan sulit ereksi sejak kemarin,12,5,Andrologi
+PS1351,2026-02-25,49,L,sudah beberapa hari testis tidak turun hilang timbul,16,4,Andrologi
+PS1352,2026-01-15,23,L,"varikokel kambuh, darah pada air mani makin parah",10,10,Andrologi
+PS1353,2026-01-30,38,L,saya jumlah sperma sedikit juga benjolan di buah zakar terutama malam hari,6,3,Andrologi
+PS1354,2026-11-09,20,L,testis terasa berat disertai sulit ereksi,14,3,Andrologi
+PS1355,2026-07-13,44,L,buah zakar bengkak dan testis terasa berat makin parah,19,6,Andrologi
+PS1356,2026-01-31,51,L,keluhan gairah seksual menurun disertai nyeri saat ejakulasi sejak kemarin,22,5,Andrologi
+PS1357,2026-04-24,60,L,ejakulasi dini juga jumlah sperma sedikit terutama malam hari,3,3,Andrologi
+PS1358,2026-04-27,44,L,saya nyeri saat ejakulasi juga sulit ereksi sejak kemarin,8,9,Andrologi
+PS1359,2026-11-17,55,L,keluhan buah zakar bengkak sama gairah seksual menurun disertai testis tidak turun sejak kemarin,4,8,Andrologi
+PS1360,2026-01-08,30,L,"saya testis terasa berat, buah zakar bengkak juga benjolan di buah zakar disertai demam",15,5,Andrologi
+PS1361,2026-01-06,57,L,"sudah beberapa hari darah pada air mani, buah zakar bengkak dan mengganggu aktivitas",12,9,Andrologi
+PS1362,2026-05-05,20,L,"jumlah sperma sedikit juga buah zakar bengkak, testis tidak turun",1,10,Andrologi
+PS1363,2026-03-15,22,L,sudah beberapa hari benjolan di buah zakar juga testis tidak turun,23,5,Andrologi
+PS1364,2026-09-01,49,L,sudah beberapa hari testis terasa berat dan nyeri pada testis disertai varikokel kambuh,15,7,Andrologi
+PS1365,2026-04-19,41,L,"keluhan nyeri saat ejakulasi, sulit ereksi",11,4,Andrologi
+PS1366,2026-09-14,58,L,saya testis tidak turun disertai varikokel kambuh sejak kemarin,19,9,Andrologi
+PS1367,2026-07-05,53,L,sudah beberapa hari sulit ereksi sejak kemarin,8,3,Andrologi
+PS1368,2026-06-21,65,L,keluhan nyeri saat ejakulasi disertai varikokel kambuh,5,4,Andrologi
+PS1369,2026-10-20,37,L,saya darah pada air mani disertai buah zakar bengkak hilang timbul,11,2,Andrologi
+PS1370,2026-02-04,29,L,sudah beberapa hari darah pada air mani sama jumlah sperma sedikit,6,5,Andrologi
+PS1371,2026-09-14,58,L,keluhan sulit ereksi disertai nyeri pada testis sama pusing hilang timbul,5,10,Andrologi
+PS1372,2026-01-15,39,L,"nyeri pada testis, sulit ereksi dan mengganggu aktivitas",21,10,Andrologi
+PS1373,2026-08-01,34,L,"saya nyeri pada testis, testis tidak turun",11,3,Andrologi
+PS1374,2026-11-05,23,L,"keluhan jumlah sperma sedikit, gairah seksual menurun makin parah :(",9,8,Andrologi
+PS1375,2026-05-10,53,L,"saya nyeri saat ejakulasi, ejakulasi dini makin parah",5,2,Andrologi
+PS1376,2026-06-29,56,L,testis tidak turun disertai benjolan di buah zakar,7,6,Andrologi
+PS1377,2026-06-29,19,L,varikokel kambuh,22,4,Andrologi
+PS1378,2026-04-21,32,L,saya sulit ereksi sama jumlah sperma sedikit banget,16,5,Andrologi
+PS1379,2026-04-19,23,L,sudah beberapa hari nyeri pada testis disertai testis terasa berat banget,7,6,Andrologi
+PS1380,2026-06-04,37,L,buah zakar bengkak makin parah,30,7,Andrologi
+PS1381,2026-10-22,33,L,keluhan varikokel kambuh dan nyeri pada testis terutama malam hari,1,1,Andrologi
+PS1382,2026-09-29,25,L,sudah beberapa hari benjolan di buah zakar sama nyeri saat ejakulasi disertai pusing sejak kemarin,30,2,Andrologi
+PS1383,2026-05-18,32,L,ejakulasi dini hilang timbul,1,6,Andrologi
+PS1384,2026-07-16,53,L,"saya testis tidak turun, gairah seksual menurun",13,7,Andrologi
+PS1385,2026-02-14,33,L,sudah beberapa hari nyeri saat ejakulasi sama ejakulasi dini disertai darah pada air mani sejak kemarin,30,1,Andrologi
+PS1386,2026-09-19,46,L,sudah beberapa hari varikokel kambuh juga jumlah sperma sedikit dan testis terasa berat banget,13,4,Andrologi
+PS1387,2026-02-06,40,L,saya gairah seksual menurun dan mengganggu aktivitas,8,10,Andrologi
+PS1388,2026-09-28,64,L,nyeri saat ejakulasi sama darah pada air mani sejak kemarin,27,6,Andrologi
+PS1389,2026-03-04,47,L,saya varikokel kambuh dan testis tidak turun,13,2,Andrologi
+PS1390,2026-08-19,37,L,"dok saya varikokel kambuh, buah zakar bengkak sejak kemarin",6,9,Andrologi
+PS1391,2026-01-30,33,L,"keluhan jumlah sperma sedikit sama nyeri saat ejakulasi, testis tidak turun disertai demam hilang timbul",18,5,Andrologi
+PS1392,2026-03-07,46,L,nyeri saat ejakulasi terutama malam hari,20,6,Andrologi
+PS1393,2026-07-17,20,L,saya gairah seksual menurun juga testis tidak turun terutama malam hari,20,4,Andrologi
+PS1394,2026-09-27,22,L,dok saya jumlah sperma sedikit dan buah zakar bengkak,21,1,Andrologi
+PS1395,2026-09-20,45,L,dok saya testis terasa berat dan benjolan di buah zakar makin parah,8,4,Andrologi
+PS1396,2026-02-22,42,L,keluhan buah zakar bengkak disertai testis tidak turun,7,10,Andrologi
+PS1397,2026-01-26,39,L,nyeri pada testis sama nyeri saat ejakulasi,11,4,Andrologi
+PS1398,2026-01-27,23,L,"keluhan gairah seksual menurun, ejakulasi dini",26,7,Andrologi
+PS1399,2026-10-26,21,L,"sudah beberapa hari nyeri saat ejakulasi, varikokel kambuh banget",2,5,Andrologi
+PS1400,2026-08-11,31,L,darah pada air mani sama testis terasa berat disertai gairah seksual menurun makin parah,5,2,Andrologi
+PS1401,2026-03-16,53,L,"keluhan testis terasa berat, sulit ereksi makin parah",17,2,Andrologi
+PS1402,2026-03-21,21,L,"dok saya sulit ereksi, varikokel kambuh",5,1,Andrologi
+PS1403,2026-10-08,55,L,saya testis tidak turun disertai nyeri saat ejakulasi dan mengganggu aktivitas,26,4,Andrologi
+PS1404,2026-08-09,36,L,varikokel kambuh dan nyeri saat ejakulasi makin parah,2,6,Andrologi
+PS1405,2026-02-17,51,L,ejakulasi dini banget,7,3,Andrologi
+PS1406,2026-03-19,32,L,saya ejakulasi dini juga nyeri pada testis dan darah pada air mani terutama malam hari,11,6,Andrologi
+PS1407,2026-02-18,29,L,sudah beberapa hari ejakulasi dini banget,6,10,Andrologi
+PS1408,2026-07-11,24,L,saya varikokel kambuh sama benjolan di buah zakar sejak kemarin,12,3,Andrologi
+PS1409,2026-05-19,48,L,benjolan di buah zakar dan ejakulasi dini disertai demam banget,15,4,Andrologi
+PS1410,2026-10-01,41,L,ejakulasi dini juga gairah seksual menurun terutama malam hari,1,2,Andrologi
+PS1411,2026-01-16,54,L,testis tidak turun dan sulit ereksi hilang timbul,4,5,Andrologi
+PS1412,2026-02-07,31,L,sulit ereksi juga darah pada air mani terutama malam hari,2,4,Andrologi
+PS1413,2026-06-12,39,L,testis terasa berat,14,1,Andrologi
+PS1414,2026-02-04,28,L,jumlah sperma sedikit disertai benjolan di buah zakar dan mengganggu aktivitas,16,1,Andrologi
+PS1415,2026-07-30,56,L,sulit ereksi dan mengganggu aktivitas,5,5,Andrologi
+PS1416,2026-10-31,65,L,sudah beberapa hari varikokel kambuh disertai darah pada air mani hilang timbul,4,2,Andrologi
+PS1417,2026-07-20,32,L,dok saya sulit ereksi sama darah pada air mani,21,6,Andrologi
+PS1418,2026-09-08,59,L,varikokel kambuh sama darah pada air mani hilang timbul,29,8,Andrologi
+PS1419,2026-02-15,39,L,saya sulit ereksi sama buah zakar bengkak sama jumlah sperma sedikit dan mengganggu aktivitas,29,8,Andrologi
+PS1420,2026-05-19,31,L,gairah seksual menurun,6,4,Andrologi
+PS1421,2026-03-25,43,L,keluhan testis terasa berat juga jumlah sperma sedikit terutama malam hari,28,3,Andrologi
+PS1422,2026-03-11,34,L,keluhan varikokel kambuh juga buah zakar bengkak,22,7,Andrologi
+PS1423,2026-09-13,41,L,sudah beberapa hari varikokel kambuh sama testis tidak turun,1,1,Andrologi
+PS1424,2026-01-18,42,L,sudah beberapa hari ejakulasi dini disertai nyeri saat ejakulasi banget,1,5,Andrologi
+PS1425,2026-10-08,55,L,"varikokel kambuh, sulit ereksi",26,7,Andrologi
+PS1426,2026-03-13,35,L,keluhan benjolan di buah zakar sama darah pada air mani dan mengganggu aktivitas,20,6,Andrologi
+PS1427,2026-09-14,41,L,jumlah sperma sedikit sama gairah seksual menurun banget,25,6,Andrologi
+PS1428,2026-11-19,53,L,dok saya buah zakar bengkak sama ejakulasi dini hilang timbul,20,7,Andrologi
+PS1429,2026-07-24,28,L,dok saya testis tidak turun dan varikokel kambuh dan mengganggu aktivitas,12,3,Andrologi
+PS1430,2026-09-15,44,L,"dok saya benjolan di buah zakar, sulit ereksi sejak kemarin",8,9,Andrologi
+PS1431,2026-11-05,59,L,saya ejakulasi dini sama benjolan di buah zakar sejak kemarin,20,4,Andrologi
+PS1432,2026-04-22,54,L,jumlah sperma sedikit juga demam dan mengganggu aktivitas,4,8,Andrologi
+PS1433,2026-04-25,39,L,keluhan darah pada air mani juga sulit ereksi disertai varikokel kambuh,17,5,Andrologi
+PS1434,2026-04-26,55,L,keluhan gairah seksual menurun,2,6,Andrologi
+PS1435,2026-04-08,22,L,sudah beberapa hari darah pada air mani sama benjolan di buah zakar banget,13,3,Andrologi
+PS1436,2026-05-16,51,L,sudah beberapa hari testis terasa berat terutama malam hari,27,9,Andrologi
+PS1437,2026-08-21,58,L,dok saya jumlah sperma sedikit dan ejakulasi dini disertai lemas,28,3,Andrologi
+PS1438,2026-09-18,23,L,keluhan jumlah sperma sedikit disertai testis terasa berat hilang timbul,22,1,Andrologi
+PS1439,2026-03-12,51,L,dok saya testis tidak turun disertai gairah seksual menurun makin parah,20,9,Andrologi
+PS1440,2026-02-23,31,L,saya sulit ereksi,30,8,Andrologi
+PS1441,2026-11-07,48,L,dok saya gairah seksual menurun disertai varikokel kambuh banget,24,1,Andrologi
+PS1442,2026-10-12,18,L,sudah beberapa hari testis terasa berat disertai pusing,9,1,Andrologi
+PS1443,2026-11-12,63,L,keluhan benjolan di buah zakar makin parah,26,7,Andrologi
+PS1444,2026-01-04,23,L,dok saya nyeri saat ejakulasi juga darah pada air mani juga varikokel kambuh dan lemas,27,9,Andrologi
+PS1445,2026-02-18,59,L,varikokel kambuh dan gairah seksual menurun dan mengganggu aktivitas,7,1,Andrologi
+PS1446,2026-02-10,56,L,keluhan nyeri saat ejakulasi sama gairah seksual menurun terutama malam hari,23,1,Andrologi
+PS1447,2026-06-03,21,L,darah pada air mani sama ejakulasi dini hilang timbul,13,2,Andrologi
+PS1448,2026-10-03,59,L,"darah pada air mani, jumlah sperma sedikit",18,3,Andrologi
+PS1449,2026-11-28,22,L,dok saya buah zakar bengkak disertai testis terasa berat juga benjolan di buah zakar juga pusing sejak kemarin,21,10,Andrologi
+PS1450,2026-02-07,37,L,keluhan buah zakar bengkak,4,8,Andrologi
+PS1451,2026-08-16,46,L,"sudah beberapa hari buah zakar bengkak, ejakulasi dini makin parah",28,8,Andrologi
+PS1452,2026-05-23,32,L,sudah beberapa hari sulit ereksi dan mengganggu aktivitas,3,2,Andrologi
+PS1453,2026-05-11,60,L,benjolan di buah zakar disertai nyeri pada testis,8,1,Andrologi
+PS1454,2026-07-09,40,L,sudah beberapa hari nyeri saat ejakulasi disertai benjolan di buah zakar hilang timbul,4,4,Andrologi
+PS1455,2026-11-25,19,L,saya varikokel kambuh disertai sulit ereksi terutama malam hari,1,1,Andrologi
+PS1456,2026-03-02,19,L,testis terasa berat dan testis tidak turun juga mual,30,4,Andrologi
+PS1457,2026-09-05,41,L,"testis terasa berat, sulit ereksi terutama malam hari",28,7,Andrologi
+PS1458,2026-02-08,28,L,dok saya jumlah sperma sedikit dan sulit ereksi sama buah zakar bengkak makin parah,4,4,Andrologi
+PS1459,2026-11-26,63,L,sudah beberapa hari testis terasa berat disertai ejakulasi dini,18,4,Andrologi
+PS1460,2026-04-27,41,L,saya gairah seksual menurun dan jumlah sperma sedikit makin parah,1,3,Andrologi
+PS1601,2026-02-25,4,P,sembelit dan rewel terus terutama malam hari,2,5,Anak
+PS1602,2026-02-14,0,P,"dok bayi saya sariawan, diare, kulit bayi kuning",6,1,Anak
+PS1603,2026-03-09,0,P,bayi saya tidak mau menyusu dan berat badan tidak naik dan tali pusar kemerahan terutama malam hari,11,7,Anak
+PS1604,2026-04-20,3,P,anak saya kejang saat demam disertai susah tidur malam terutama malam hari,5,1,Anak
+PS1605,2026-10-28,0,P,bayi saya menangis terus sejak kemarin,14,10,Anak
+PS1606,2026-02-25,2,L,dok anak saya kejang saat demam disertai terlambat bicara terutama malam hari,9,5,Anak
+PS1607,2026-02-07,5,P,dok anak saya rewel terus dan terlambat bicara terutama malam hari,4,4,Anak
+PS1608,2026-08-19,0,P,bayi saya gumoh berlebihan sama kulit bayi kuning,11,9,Anak
+PS1609,2026-02-07,4,L,anak saya terlambat bicara,8,9,Anak
+PS1610,2026-07-15,7,P,anak saya sariawan makin parah,10,1,Anak
+PS1611,2026-11-04,3,L,"bintik merah seperti campak, cacingan, diare terutama malam hari",8,1,Anak
+PS1612,2026-06-25,0,P,dok bayi saya tali pusar kemerahan sama menangis terus,8,4,Anak
+PS1613,2026-01-21,9,L,dok anak saya diare sama bintik merah seperti campak makin parah,5,3,Anak
+PS1614,2026-05-24,16,P,"si kecil batuk pilek, sariawan",5,10,Anak
+PS1615,2026-09-01,1,P,anak saya muntah dan cacingan dan napas grok-grok,3,1,Anak
+PS1616,2026-11-17,2,L,"dok anak saya diare, sariawan makin parah",7,9,Anak
+PS1617,2026-06-14,4,P,anak saya rewel terus dan kejang saat demam,12,1,Anak
+PS1618,2026-03-13,5,P,diare dan sariawan,3,9,Anak
+PS1619,2026-10-14,0,P,"bayi saya ruam popok, jarang buang air kecil",5,7,Anak
+PS1620,2026-01-23,3,P,cacingan disertai muntah disertai belum bisa jalan,9,10,Anak
+PS1622,2026-10-26,1,L,dok anak saya sembelit dan napas grok-grok,14,9,Anak
+PS1623,2026-04-30,12,P,dok anak saya lemas dan tidak aktif disertai muntah terutama malam hari,3,6,Anak
+PS1624,2026-08-04,2,L,dok anak saya lemas dan tidak aktif makin parah,4,7,Anak
+PS1625,2026-10-10,5,P,si kecil belum bisa jalan dan ruam merah di badan,3,4,Anak
+PS1626,2026-07-01,0,P,bayi saya muntah sejak kemarin,4,10,Anak
+PS1627,2026-06-15,12,L,si kecil bintik merah seperti campak sama muntah sama perut kembung,13,7,Anak
+PS1628,2026-07-27,0,L,adek bayi susah makan disertai sembelit disertai ruam popok sejak kemarin,12,3,Anak
+PS1629,2026-07-19,0,P,bayi saya sembelit sama ruam merah di badan makin parah,11,4,Anak
+PS1630,2026-07-12,0,L,adek bayi bintik merah seperti campak disertai kejang saat demam terutama malam hari,2,5,Anak
+PS1631,2026-07-17,0,L,adek bayi ruam popok terutama malam hari,7,8,Anak
+PS1632,2026-09-05,6,P,"lemas dan tidak aktif, ruam merah di badan terutama malam hari",9,5,Anak
+PS1633,2026-06-13,0,L,adek bayi tali pusar kemerahan disertai kejang saat demam disertai batuk pilek sejak kemarin,13,4,Anak
+PS1634,2026-01-27,7,P,dok anak saya demam tinggi terutama malam hari,9,3,Anak
+PS1635,2026-06-08,4,P,perut kembung sama susah makan,5,5,Anak
+PS1636,2026-01-14,2,L,dok anak saya tinggi badan kurang,2,4,Anak
+PS1637,2026-02-08,5,L,"ruam merah di badan, sembelit sejak kemarin",8,10,Anak
+PS1638,2026-02-19,4,P,si kecil perut kembung disertai cacingan,6,2,Anak
+PS1639,2026-06-17,0,P,bayi saya tali pusar kemerahan sama menangis terus,3,4,Anak
+PS1641,2026-01-12,4,L,berat badan tidak naik disertai diare makin parah,9,1,Anak
+PS1642,2026-11-21,1,L,anak saya lemas dan tidak aktif,2,7,Anak
+PS1643,2026-11-13,4,L,si kecil terlambat bicara sama tinggi badan kurang terutama malam hari,7,6,Anak
+PS1644,2026-05-06,0,L,adek bayi muntah makin parah,11,7,Anak
+PS1645,2026-02-01,5,P,"anak saya muntah, perut kembung",1,10,Anak
+PS1646,2026-03-30,2,P,dok anak saya susah tidur malam disertai belum bisa jalan disertai rewel terus makin parah,11,9,Anak
+PS1647,2026-05-21,0,L,dok bayi saya batuk pilek disertai ruam merah di badan disertai susah makan makin parah,11,4,Anak
+PS1648,2026-09-22,17,L,"dok anak saya kejang saat demam, berat badan tidak naik",11,10,Anak
+PS1649,2026-09-03,5,P,dok anak saya napas grok-grok sejak kemarin,2,10,Anak
+PS1650,2026-06-09,0,P,dok bayi saya ruam popok makin parah,5,7,Anak
+PS1651,2026-05-31,1,L,"anak saya muntah, bintik merah seperti campak, demam tinggi makin parah",8,1,Anak
+PS1652,2026-02-26,10,P,si kecil lemas dan tidak aktif sama sembelit sama batuk pilek sejak kemarin,5,5,Anak
+PS1653,2026-08-26,0,L,bayi saya tali pusar kemerahan dan jarang buang air kecil,2,4,Anak
+PS1654,2026-06-12,3,L,dok anak saya terlambat bicara disertai sembelit disertai sariawan terutama malam hari,11,10,Anak
+PS1655,2026-03-23,16,P,"anak saya lemas dan tidak aktif, berat badan tidak naik sejak kemarin",13,9,Anak
+PS1656,2026-08-20,13,L,si kecil bintik merah seperti campak sejak kemarin,4,10,Anak
+PS1657,2026-03-26,2,L,dok anak saya perut kembung sejak kemarin,10,9,Anak
+PS1658,2026-10-19,10,P,anak saya ruam merah di badan disertai rewel terus,3,6,Anak
+PS1659,2026-10-17,0,P,adek bayi tidak mau menyusu disertai menangis terus disertai muntah makin parah,13,5,Anak
+PS1660,2026-08-10,0,P,adek bayi sariawan sama demam tinggi sama sembelit,10,6,Anak
+PS1661,2026-06-06,7,P,dok anak saya rewel terus,4,2,Anak
+PS1662,2026-10-03,3,P,dok anak saya diare,1,5,Anak
+PS1663,2026-06-10,13,P,napas grok-grok disertai perut kembung,6,8,Anak
+PS1664,2026-10-14,0,L,bayi saya tidak mau menyusu sama demam tinggi,9,4,Anak
+PS1665,2026-06-07,3,L,"si kecil sembelit, bintik merah seperti campak makin parah",12,4,Anak
+PS1666,2026-02-16,0,P,adek bayi berat badan tidak naik disertai tali pusar kemerahan,2,8,Anak
+PS1667,2026-04-02,5,P,si kecil berat badan tidak naik sejak kemarin,12,9,Anak
+PS1668,2026-07-04,15,P,anak saya diare,11,8,Anak
+PS1669,2026-05-01,5,P,"anak saya bintik merah seperti campak, cacingan sejak kemarin",8,9,Anak
+PS1670,2026-08-11,0,P,"adek bayi sembelit, susah makan terutama malam hari",12,5,Anak
+PS1671,2026-05-16,2,P,dok anak saya sariawan dan batuk pilek sejak kemarin,2,9,Anak
+PS1672,2026-11-04,0,L,"dok bayi saya napas grok-grok, mau imunisasi, ruam merah di badan",3,8,Anak
+PS1673,2026-11-10,2,L,"anak saya terlambat bicara, sariawan",5,5,Anak
+PS1674,2026-06-25,1,L,si kecil batuk pilek sama berat badan tidak naik makin parah,8,7,Anak
+PS1675,2026-06-07,2,P,dok anak saya terlambat bicara disertai ruam merah di badan makin parah,8,8,Anak
+PS1676,2026-05-15,12,P,anak saya berat badan tidak naik dan susah makan terutama malam hari,10,4,Anak
+PS1677,2026-01-29,0,P,bayi saya bintik merah seperti campak sama diare sama kejang saat demam sejak kemarin,7,10,Anak
+PS1678,2026-06-10,0,P,bayi saya sariawan sama tidak mau menyusu sama ruam popok,11,7,Anak
+PS1679,2026-01-21,5,L,muntah sama perut kembung sejak kemarin,12,8,Anak
+PS1680,2026-09-10,2,L,anak saya tinggi badan kurang sama lemas dan tidak aktif,8,7,Anak
+PS1681,2026-03-19,2,P,rewel terus disertai belum bisa jalan,10,5,Anak
+PS1682,2026-06-16,0,P,dok bayi saya kejang saat demam makin parah,2,1,Anak
+PS1683,2026-02-08,3,L,"napas grok-grok, demam tinggi terutama malam hari",10,9,Anak
+PS1684,2026-01-11,13,L,sembelit dan lemas dan tidak aktif sejak kemarin,10,4,Anak
+PS1685,2026-06-20,6,P,anak saya sariawan disertai sembelit disertai kejang saat demam terutama malam hari,6,2,Anak
+PS1686,2026-10-01,4,P,dok anak saya mau imunisasi lanjutan sama perut kembung sama napas grok-grok makin parah,4,4,Anak
+PS1687,2026-03-25,0,P,adek bayi bintik merah seperti campak terutama malam hari,14,8,Anak
+PS1688,2026-03-06,3,P,dok anak saya mau imunisasi lanjutan sama susah makan terutama malam hari,13,3,Anak
+PS1689,2026-07-17,3,L,"anak saya lemas dan tidak aktif, tinggi badan kurang makin parah",1,3,Anak
+PS1690,2026-04-21,10,P,si kecil napas grok-grok disertai perut kembung disertai ruam merah di badan,13,3,Anak
+PS1691,2026-07-24,0,P,bayi saya lemas dan tidak aktif terutama malam hari,6,4,Anak
+PS1692,2026-04-14,0,P,bayi saya demam tinggi,8,1,Anak
+PS1693,2026-04-01,1,L,si kecil rewel terus disertai bintik merah seperti campak terutama malam hari,3,9,Anak
+PS1694,2026-09-27,0,P,adek bayi ruam merah di badan,13,4,Anak
+PS1695,2026-07-18,0,P,"dok bayi saya lemas dan tidak aktif, menangis terus, demam tinggi",9,5,Anak
+PS1696,2026-01-25,3,L,anak saya lemas dan tidak aktif sejak kemarin,9,5,Anak
+PS1697,2026-06-14,2,L,dok anak saya demam tinggi makin parah,1,3,Anak
+PS1699,2026-07-16,1,L,muntah makin parah,7,10,Anak
+PS1700,2026-11-15,4,P,anak saya susah makan dan cacingan makin parah,4,8,Anak
+PS1701,2026-01-20,4,P,dok anak saya belum bisa jalan sejak kemarin,5,9,Anak
+PS1702,2026-05-04,9,L,si kecil batuk pilek terutama malam hari,13,8,Anak
+PS1703,2026-04-04,1,P,anak saya napas grok-grok,1,10,Anak
+PS1704,2026-04-18,5,L,"dok anak saya demam tinggi, sembelit, susah tidur malam sejak kemarin",13,3,Anak
+PS1705,2026-07-04,3,P,si kecil ruam merah di badan sama demam tinggi,13,7,Anak
+PS1706,2026-05-01,15,P,"si kecil lemas dan tidak aktif, batuk pilek",10,2,Anak
+PS1707,2026-10-27,9,P,perut kembung disertai muntah disertai rewel terus,11,5,Anak
+PS1708,2026-10-30,6,L,si kecil ruam merah di badan disertai bintik merah seperti campak sejak kemarin,9,2,Anak
+PS1709,2026-11-30,3,L,anak saya diare disertai napas grok-grok disertai berat badan tidak naik makin parah,4,1,Anak
+PS1710,2026-09-21,0,P,"dok bayi saya gumoh berlebihan, kulit bayi kuning",2,2,Anak
+PS1711,2026-02-26,1,L,anak saya demam tinggi sama muntah sejak kemarin,5,9,Anak
+PS1712,2026-10-29,1,P,si kecil rewel terus sama mau imunisasi lanjutan makin parah,3,9,Anak
+PS1713,2026-03-22,5,P,demam tinggi dan rewel terus dan susah makan,9,10,Anak
+PS1714,2026-10-14,4,L,anak saya cacingan disertai muntah makin parah,10,9,Anak
+PS1715,2026-06-20,3,P,dok anak saya sariawan makin parah,2,1,Anak
+PS1716,2026-04-28,4,P,napas grok-grok,12,1,Anak
+PS1717,2026-03-02,1,P,si kecil ruam merah di badan sama susah tidur malam terutama malam hari,1,2,Anak
+PS1718,2026-05-27,4,P,anak saya rewel terus dan lemas dan tidak aktif dan sembelit,1,8,Anak
+PS1719,2026-07-13,1,P,"anak saya sembelit, diare, berat badan tidak naik",11,7,Anak
+PS1720,2026-02-19,0,P,adek bayi perut kembung dan mau imunisasi dan jarang buang air kecil terutama malam hari,6,9,Anak
+PS1721,2026-07-18,0,P,"dok bayi saya tali pusar kemerahan, mau imunisasi makin parah",2,9,Anak
+PS1722,2026-07-03,2,L,dok anak saya mau imunisasi lanjutan sama belum bisa jalan sama kejang saat demam makin parah,8,7,Anak
+PS1723,2026-08-10,17,L,anak saya kejang saat demam sejak kemarin,9,3,Anak
+PS1724,2026-03-23,4,P,dok anak saya belum bisa jalan dan susah makan,6,8,Anak
+PS1725,2026-07-08,3,P,dok anak saya muntah disertai berat badan tidak naik,6,2,Anak
+PS1726,2026-05-15,5,P,si kecil cacingan dan lemas dan tidak aktif sejak kemarin,2,5,Anak
+PS1727,2026-10-05,4,L,anak saya perut kembung disertai batuk pilek makin parah,8,8,Anak
+PS1728,2026-10-17,3,L,dok anak saya mau imunisasi lanjutan,4,6,Anak
+PS1729,2026-09-13,6,L,dok anak saya lemas dan tidak aktif dan sembelit dan diare,12,2,Anak
+PS1730,2026-03-21,0,P,bayi saya sembelit sama rewel terus sejak kemarin,13,1,Anak
+PS1731,2026-01-13,5,P,dok anak saya batuk pilek dan muntah,1,3,Anak
+PS1732,2026-05-04,1,P,anak saya rewel terus disertai sariawan disertai napas grok-grok sejak kemarin,1,10,Anak
+PS1733,2026-06-20,3,L,susah makan disertai ruam merah di badan sejak kemarin,4,10,Anak
+PS1734,2026-10-04,1,L,dok anak saya belum bisa jalan dan sembelit,2,9,Anak
+PS1735,2026-05-27,2,L,anak saya susah makan dan sariawan dan rewel terus sejak kemarin,8,1,Anak
+PS1736,2026-01-22,0,L,bayi saya rewel terus disertai sembelit disertai susah makan,4,3,Anak
+PS1737,2026-06-14,0,L,dok bayi saya berat badan tidak naik sejak kemarin,10,2,Anak
+PS1738,2026-09-15,0,L,bayi saya diare sejak kemarin,3,6,Anak
+PS1739,2026-10-06,11,L,diare dan rewel terus,5,3,Anak
+PS1740,2026-06-22,9,P,demam tinggi dan diare dan berat badan tidak naik,14,10,Anak
+PS1741,2026-04-30,3,L,"dok anak saya cacingan, mau imunisasi lanjutan, bintik merah seperti campak sejak kemarin",8,9,Anak
+PS1742,2026-09-12,14,P,dok anak saya sembelit sama batuk pilek,11,1,Anak
+PS1743,2026-08-15,0,L,bayi saya jarang buang air kecil sama tidak mau menyusu sama batuk pilek,2,5,Anak
+PS1744,2026-06-11,0,P,dok bayi saya diare makin parah,4,4,Anak
+PS1745,2026-01-12,2,P,si kecil terlambat bicara sejak kemarin,8,10,Anak
+PS1746,2026-11-15,2,L,"si kecil lemas dan tidak aktif, berat badan tidak naik terutama malam hari",12,1,Anak
+PS1747,2026-04-28,10,L,napas grok-grok disertai berat badan tidak naik disertai demam tinggi,11,10,Anak
+PS1748,2026-05-29,3,P,dok anak saya muntah dan sembelit sejak kemarin,8,1,Anak
+PS1749,2026-08-11,0,P,adek bayi gumoh berlebihan dan rewel terus dan perut kembung,7,2,Anak
+PS1752,2026-09-30,33,P,"dokter, ada yang berbisik di telinga saya terus padahal saya sendirian dan saya jadi gampang marah, juga saya tidak tidur berhari-hari tapi merasa sangat bertenaga",6,4,Jiwa
+PS1753,2026-03-26,68,L,"dokter, tembok kamar saya bisa bicara sudah seminggu",18,6,Jiwa
+PS1754,2026-02-03,55,P,sudah beberapa hari televisi selalu membicarakan saya tapi tidak ada yang percaya,13,5,Jiwa
+PS1755,2026-04-29,18,L,"tolong dok, penyiar radio mengirim pesan rahasia khusus untuk saya",6,1,Jiwa
+PS1756,2026-01-28,37,P,ada chip yang ditanam di dalam kepala saya,7,4,Jiwa
+PS1757,2026-08-27,50,P,"dokter, pikiran saya disadap lewat sinyal wifi sudah seminggu",23,1,Jiwa
+PS1758,2026-05-14,40,L,sudah beberapa hari orang-orang bisa membaca isi pikiran saya,21,4,Jiwa
+PS1759,2026-08-30,73,P,dok tetangga memasang kamera di mata cicak untuk mengintai saya sejak kemarin,12,2,Jiwa
+PS1760,2026-02-13,42,L,saya diikuti intel ke mana pun pergi sampai tidak bisa kerja,21,10,Jiwa
+PS1761,2026-08-11,29,L,tiap malam makanan di rumah sengaja diracuni keluarga saya,8,6,Jiwa
+PS1762,2026-03-14,39,L,"dok saya mau cerita, semua orang di jalan bersekongkol mau mencelakai saya dan saya jadi gampang marah, juga saya utusan dari langit yang harus menyelamatkan dunia",26,5,Jiwa
+PS1763,2026-09-16,39,L,"dokter, saya utusan dari langit yang harus menyelamatkan dunia tapi tidak ada yang percaya",8,5,Jiwa
+PS1764,2026-03-25,39,L,"dokter, saya sebenarnya anak raja yang tertukar waktu lahir sampai tidak bisa kerja",7,2,Jiwa
+PS1766,2026-05-23,65,L,sejak pindah rumah saya bisa bicara dengan kucing dan mereka menjawab,26,10,Jiwa
+PS1767,2026-02-26,44,P,"sudah beberapa hari artis terkenal itu diam-diam suami atau istri saya dan saya jadi gampang marah, lalu saya bisa bicara dengan kucing dan mereka menjawab",7,9,Jiwa
+PS1768,2026-08-17,60,P,tiap malam saya punya triliunan rupiah yang disembunyikan pemerintah tapi tidak ada yang percaya,10,4,Jiwa
+PS1769,2026-08-09,38,L,"dok saya merasa sudah mati tapi masih berjalan terutama malam hari, lalu artis terkenal itu diam-diam suami atau istri saya",20,5,Jiwa
+PS1770,2026-06-08,30,L,tiap malam organ dalam saya sudah hilang semua dan saya jadi takut keluar rumah,8,1,Jiwa
+PS1771,2026-09-16,60,L,ada ular hidup di dalam perut saya yang mengajak ngobrol hilang timbul,23,5,Jiwa
+PS1772,2026-05-06,64,L,dok keluarga saya sudah diganti orang lain yang mirip,3,2,Jiwa
+PS1773,2026-08-24,43,P,keluhan bayangan saya bergerak sendiri,3,6,Jiwa
+PS1774,2026-09-08,24,P,"sudah beberapa hari saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong, juga presiden mengirim perintah ke otak saya",7,2,Jiwa
+PS1775,2026-06-16,48,P,"kata keluarga saya aneh, tapi ada semut merayap di bawah kulit tapi tidak ada yang bisa melihatnya dan saya jadi takut keluar rumah, terus saya mendengar suara yang menyuruh-nyuruh saya padahal tidak ada orang",10,2,Jiwa
+PS1776,2026-11-22,31,L,"dok lampu jalan berkedip untuk memberi kode kepada saya dan susah tidur, lalu saya merasa sudah mati tapi masih berjalan",26,1,Jiwa
+PS1777,2026-11-11,40,P,dok plat nomor kendaraan berisi pesan untuk saya,14,5,Jiwa
+PS1778,2026-02-08,32,P,"tubuh saya dikendalikan dari jarak jauh sampai tidak bisa kerja, lalu makanan di rumah sengaja diracuni keluarga saya",14,4,Jiwa
+PS1779,2026-07-31,21,L,keluhan saya merasa kepala saya terbuat dari kaca sejak kemarin,12,9,Jiwa
+PS1780,2026-06-09,51,L,waktu berhenti dan hanya saya yang masih bergerak tapi tidak ada yang percaya,19,2,Jiwa
+PS1783,2026-09-16,55,P,keluhan saya tidak tidur berhari-hari tapi merasa sangat bertenaga sejak kemarin,8,5,Jiwa
+PS1784,2026-04-20,26,L,"dok pikiran saya balapan sampai tidak bisa berhenti bicara dan saya jadi gampang marah, terus televisi selalu membicarakan saya",23,2,Jiwa
+PS1785,2026-07-13,22,P,dok saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya dan susah tidur,14,2,Jiwa
+PS1787,2026-06-21,31,L,saya yakin ada orang mengirim guna-guna lewat suara jangkrik dan saya jadi takut keluar rumah,1,10,Jiwa
+PS1788,2026-08-09,53,L,sejak pindah rumah suara di kepala mengomentari semua yang saya lakukan sampai tidak bisa kerja,27,3,Jiwa
+PS1789,2026-05-07,26,L,keluhan foto di dinding mengedipkan mata dan mengejek saya sampai tidak bisa kerja,4,5,Jiwa
+PS1790,2026-05-01,30,L,"dok saya mau cerita, saya dipilih alien untuk jadi penghubung bumi sampai tidak bisa kerja",9,4,Jiwa
+PS1791,2026-10-26,36,L,dok orang di cermin itu bukan saya makin parah,25,1,Jiwa
+PS1792,2026-04-15,43,P,"keluhan saya curiga semua orang membicarakan saya dari belakang tembok dan susah tidur, lalu nama saya disebut terus oleh pengeras suara yang mati",2,9,Jiwa
+PS1793,2026-05-19,21,P,nama saya disebut terus oleh pengeras suara yang mati terutama malam hari,29,5,Jiwa
+PS1794,2026-08-05,36,L,dok saya mencium bau asap beracun yang cuma saya yang tahu sampai tidak bisa kerja,1,3,Jiwa
+PS1795,2026-11-14,43,L,"kata keluarga saya aneh, tapi presiden mengirim perintah ke otak saya sudah seminggu",7,3,Jiwa
+PS1797,2026-01-21,38,L,sejak pindah rumah ada yang berbisik di telinga saya terus padahal saya sendirian hilang timbul,17,5,Jiwa
+PS1798,2026-03-26,29,L,sejak pindah rumah tembok kamar saya bisa bicara dan susah tidur,20,8,Jiwa
+PS1799,2026-03-24,26,P,"tolong dok, televisi selalu membicarakan saya dan saya jadi takut keluar rumah, juga plat nomor kendaraan berisi pesan untuk saya",4,1,Jiwa
+PS1800,2026-11-19,41,P,"dokter, penyiar radio mengirim pesan rahasia khusus untuk saya dan susah tidur",25,4,Jiwa
+PS1801,2026-01-12,39,P,keluhan ada chip yang ditanam di dalam kepala saya dan saya jadi gampang marah,10,4,Jiwa
+PS1802,2026-02-01,62,P,"sejak pindah rumah pikiran saya disadap lewat sinyal wifi makin parah, juga tembok kamar saya bisa bicara",20,4,Jiwa
+PS1804,2026-04-14,42,P,"dokter, tetangga memasang kamera di mata cicak untuk mengintai saya hilang timbul, terus artis terkenal itu diam-diam suami atau istri saya",28,9,Jiwa
+PS1805,2026-07-20,20,L,saya diikuti intel ke mana pun pergi dan susah tidur,20,6,Jiwa
+PS1806,2026-02-27,30,L,"makanan di rumah sengaja diracuni keluarga saya sampai tidak bisa kerja, juga saya punya kekuatan mengendalikan hujan",4,4,Jiwa
+PS1807,2026-09-26,47,L,sudah beberapa hari semua orang di jalan bersekongkol mau mencelakai saya terutama malam hari,16,9,Jiwa
+PS1808,2026-10-07,66,P,sudah beberapa hari saya utusan dari langit yang harus menyelamatkan dunia dan susah tidur,20,10,Jiwa
+PS1809,2026-10-24,28,P,"saya sebenarnya anak raja yang tertukar waktu lahir dan saya jadi takut keluar rumah, terus saya punya triliunan rupiah yang disembunyikan pemerintah",10,10,Jiwa
+PS1810,2026-03-14,35,P,saya punya kekuatan mengendalikan hujan dan susah tidur,24,4,Jiwa
+PS1811,2026-05-14,34,L,"dok saya mau cerita, saya bisa bicara dengan kucing dan mereka menjawab, terus keluarga saya sudah diganti orang lain yang mirip",6,7,Jiwa
+PS1812,2026-09-08,48,L,"tolong dok, artis terkenal itu diam-diam suami atau istri saya sejak kemarin",7,2,Jiwa
+PS1813,2026-08-04,31,P,"kata keluarga saya aneh, tapi saya punya triliunan rupiah yang disembunyikan pemerintah sampai tidak bisa kerja, juga tubuh saya dikendalikan dari jarak jauh",17,7,Jiwa
+PS1814,2026-03-16,40,P,saya merasa sudah mati tapi masih berjalan hilang timbul,27,4,Jiwa
+PS1816,2026-09-13,47,L,"dok saya mau cerita, ada ular hidup di dalam perut saya yang mengajak ngobrol",10,6,Jiwa
+PS1817,2026-02-18,27,P,"dok keluarga saya sudah diganti orang lain yang mirip dan saya jadi gampang marah, lalu bayangan saya bergerak sendiri",5,6,Jiwa
+PS1818,2026-07-01,59,P,"sudah beberapa hari bayangan saya bergerak sendiri hilang timbul, terus saya merasa sudah mati tapi masih berjalan",7,2,Jiwa
+PS1819,2026-11-21,20,L,"saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong, juga saya mencium bau asap beracun yang cuma saya yang tahu",30,1,Jiwa
+PS1820,2026-08-09,55,L,"kata keluarga saya aneh, tapi ada semut merayap di bawah kulit tapi tidak ada yang bisa melihatnya sejak kemarin",14,7,Jiwa
+PS1822,2026-08-29,67,L,"tolong dok, plat nomor kendaraan berisi pesan untuk saya dan saya jadi gampang marah",26,7,Jiwa
+PS1823,2026-01-01,54,P,keluhan tubuh saya dikendalikan dari jarak jauh tapi tidak ada yang percaya,2,3,Jiwa
+PS1824,2026-02-13,50,P,saya merasa kepala saya terbuat dari kaca tapi tidak ada yang percaya,8,1,Jiwa
+PS1826,2026-08-23,63,L,tiap malam saya sering bicara sendiri dan tertawa tanpa sebab dan saya jadi takut keluar rumah,3,10,Jiwa
+PS1827,2026-01-31,52,L,"omongan saya loncat-loncat, kata keluarga tidak nyambung makin parah, terus bayangan saya bergerak sendiri",21,5,Jiwa
+PS1828,2026-03-13,19,L,"dok saya mau cerita, saya tidak tidur berhari-hari tapi merasa sangat bertenaga makin parah, lalu saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong",11,4,Jiwa
+PS1829,2026-03-25,36,P,"dokter, pikiran saya balapan sampai tidak bisa berhenti bicara sampai tidak bisa kerja",17,1,Jiwa
+PS1830,2026-04-09,49,L,saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya,26,5,Jiwa
+PS1831,2026-10-16,57,P,saya merasa dunia di sekitar saya tidak nyata dan susah tidur,30,9,Jiwa
+PS1832,2026-03-27,18,P,"dokter, saya yakin ada orang mengirim guna-guna lewat suara jangkrik makin parah",24,1,Jiwa
+PS1833,2026-08-27,60,P,"dokter, suara di kepala mengomentari semua yang saya lakukan, terus orang-orang bisa membaca isi pikiran saya",8,3,Jiwa
+PS1834,2026-11-05,33,P,foto di dinding mengedipkan mata dan mengejek saya sampai tidak bisa kerja,27,7,Jiwa
+PS1835,2026-05-08,22,L,"tolong dok, saya dipilih alien untuk jadi penghubung bumi hilang timbul, lalu bayangan saya bergerak sendiri",17,4,Jiwa
+PS1836,2026-11-14,20,P,dok orang di cermin itu bukan saya sejak kemarin,4,7,Jiwa
+PS1837,2026-03-17,41,L,"tiap malam saya curiga semua orang membicarakan saya dari belakang tembok dan susah tidur, lalu saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya",24,9,Jiwa
+PS1838,2026-06-05,32,P,"tolong dok, nama saya disebut terus oleh pengeras suara yang mati tapi tidak ada yang percaya",18,10,Jiwa
+PS1839,2026-06-30,55,L,"dok saya mau cerita, saya mencium bau asap beracun yang cuma saya yang tahu sampai tidak bisa kerja",24,8,Jiwa
+PS1840,2026-09-12,59,L,"kata keluarga saya aneh, tapi presiden mengirim perintah ke otak saya hilang timbul",13,8,Jiwa
+PS1841,2026-09-13,25,P,dok saya mendengar suara yang menyuruh-nyuruh saya padahal tidak ada orang,19,6,Jiwa
+PS1842,2026-06-03,39,P,"dok ada yang berbisik di telinga saya terus padahal saya sendirian sejak kemarin, lalu saya tidak tidur berhari-hari tapi merasa sangat bertenaga",22,8,Jiwa
+PS1843,2026-07-25,37,L,"dokter, tembok kamar saya bisa bicara sampai tidak bisa kerja",20,10,Jiwa
+PS1844,2026-06-25,54,P,"sudah beberapa hari televisi selalu membicarakan saya hilang timbul, lalu organ dalam saya sudah hilang semua",29,3,Jiwa
+PS1845,2026-03-16,39,L,"dok saya mau cerita, penyiar radio mengirim pesan rahasia khusus untuk saya dan saya jadi gampang marah, lalu tetangga memasang kamera di mata cicak untuk mengintai saya",20,1,Jiwa
+PS1846,2026-10-26,21,L,dok ada chip yang ditanam di dalam kepala saya dan susah tidur,19,1,Jiwa
+PS1847,2026-09-06,27,L,sudah beberapa hari pikiran saya disadap lewat sinyal wifi sampai tidak bisa kerja,10,6,Jiwa
+PS1848,2026-04-08,45,P,"tolong dok, orang-orang bisa membaca isi pikiran saya hilang timbul",5,3,Jiwa
+PS1849,2026-04-21,30,P,keluhan tetangga memasang kamera di mata cicak untuk mengintai saya terutama malam hari,7,8,Jiwa
+PS1850,2026-09-19,57,L,tiap malam saya diikuti intel ke mana pun pergi makin parah,25,10,Jiwa
+PS1851,2026-07-05,23,P,"dokter, makanan di rumah sengaja diracuni keluarga saya sudah seminggu",27,5,Jiwa
+PS1852,2026-06-29,29,L,"sudah beberapa hari semua orang di jalan bersekongkol mau mencelakai saya terutama malam hari, lalu saya mencium bau asap beracun yang cuma saya yang tahu",12,2,Jiwa
+PS1853,2026-03-21,65,L,"kata keluarga saya aneh, tapi saya utusan dari langit yang harus menyelamatkan dunia makin parah",8,9,Jiwa
+PS1854,2026-10-27,20,L,saya sebenarnya anak raja yang tertukar waktu lahir dan susah tidur,25,2,Jiwa
+PS1855,2026-06-24,27,P,"tolong dok, saya punya kekuatan mengendalikan hujan sampai tidak bisa kerja",28,3,Jiwa
+PS1856,2026-05-14,23,L,"dok saya mau cerita, saya bisa bicara dengan kucing dan mereka menjawab",5,8,Jiwa
+PS1857,2026-02-28,21,L,sejak pindah rumah artis terkenal itu diam-diam suami atau istri saya sampai tidak bisa kerja,7,5,Jiwa
+PS1858,2026-09-06,24,P,dok saya punya triliunan rupiah yang disembunyikan pemerintah sejak kemarin,14,9,Jiwa
+PS1859,2026-11-12,28,L,"saya merasa sudah mati tapi masih berjalan terutama malam hari, lalu ada ular hidup di dalam perut saya yang mengajak ngobrol",30,5,Jiwa
+PS1860,2026-09-13,25,P,dok organ dalam saya sudah hilang semua makin parah,5,7,Jiwa
+PS1861,2026-08-04,55,L,"dok saya mau cerita, ada ular hidup di dalam perut saya yang mengajak ngobrol dan susah tidur, juga pikiran saya balapan sampai tidak bisa berhenti bicara",6,1,Jiwa
+PS1862,2026-11-17,54,P,sejak pindah rumah keluarga saya sudah diganti orang lain yang mirip sampai tidak bisa kerja,22,5,Jiwa
+PS1863,2026-08-18,41,L,"tiap malam bayangan saya bergerak sendiri, juga saya punya kekuatan mengendalikan hujan",17,8,Jiwa
+PS1864,2026-05-09,41,L,"sudah beberapa hari saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong, lalu saya mencium bau asap beracun yang cuma saya yang tahu",17,10,Jiwa
+PS1865,2026-07-01,18,P,ada semut merayap di bawah kulit tapi tidak ada yang bisa melihatnya sudah seminggu,8,9,Jiwa
+PS1866,2026-07-14,54,P,tiap malam lampu jalan berkedip untuk memberi kode kepada saya dan susah tidur,14,3,Jiwa
+PS1868,2026-09-14,67,P,sudah beberapa hari tubuh saya dikendalikan dari jarak jauh sampai tidak bisa kerja,2,2,Jiwa
+PS1869,2026-06-05,44,P,keluhan saya merasa kepala saya terbuat dari kaca terutama malam hari,18,6,Jiwa
+PS1870,2026-03-19,34,L,keluhan waktu berhenti dan hanya saya yang masih bergerak makin parah,25,3,Jiwa
+PS1872,2026-06-24,59,L,"dok saya mau cerita, omongan saya loncat-loncat, kata keluarga tidak nyambung dan saya jadi gampang marah, juga suara di kepala mengomentari semua yang saya lakukan",14,6,Jiwa
+PS1873,2026-02-14,34,P,dok saya tidak tidur berhari-hari tapi merasa sangat bertenaga sampai tidak bisa kerja,14,6,Jiwa
+PS1875,2026-02-16,27,L,saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya makin parah,9,6,Jiwa
+PS1876,2026-09-13,27,P,"tolong dok, saya merasa dunia di sekitar saya tidak nyata",1,1,Jiwa
+PS1877,2026-11-18,35,L,"kata keluarga saya aneh, tapi saya yakin ada orang mengirim guna-guna lewat suara jangkrik sampai tidak bisa kerja",7,7,Jiwa
+PS1878,2026-05-25,26,L,sudah beberapa hari suara di kepala mengomentari semua yang saya lakukan terutama malam hari,20,4,Jiwa
+PS1880,2026-03-11,25,L,"dokter, saya dipilih alien untuk jadi penghubung bumi sudah seminggu",17,9,Jiwa
+PS1881,2026-01-08,21,L,"keluhan orang di cermin itu bukan saya, lalu semua orang di jalan bersekongkol mau mencelakai saya",12,6,Jiwa
+PS1882,2026-08-05,51,P,saya curiga semua orang membicarakan saya dari belakang tembok,26,1,Jiwa
+PS1883,2026-01-26,46,P,"keluhan nama saya disebut terus oleh pengeras suara yang mati, lalu tembok kamar saya bisa bicara",14,8,Jiwa
+PS1884,2026-07-21,31,P,"kata keluarga saya aneh, tapi saya mencium bau asap beracun yang cuma saya yang tahu dan saya jadi takut keluar rumah",18,10,Jiwa
+PS1885,2026-02-03,54,P,presiden mengirim perintah ke otak saya makin parah,6,8,Jiwa
+PS1886,2026-07-12,30,P,"tolong dok, saya mendengar suara yang menyuruh-nyuruh saya padahal tidak ada orang sampai tidak bisa kerja, juga saya punya triliunan rupiah yang disembunyikan pemerintah",9,8,Jiwa
+PS1887,2026-09-24,29,P,ada yang berbisik di telinga saya terus padahal saya sendirian terutama malam hari,1,1,Jiwa
+PS1888,2026-09-10,30,L,sejak pindah rumah tembok kamar saya bisa bicara sudah seminggu,3,7,Jiwa
+PS1890,2026-01-05,46,L,"dok saya mau cerita, penyiar radio mengirim pesan rahasia khusus untuk saya hilang timbul",25,8,Jiwa
+PS1891,2026-01-04,33,P,"tolong dok, ada chip yang ditanam di dalam kepala saya makin parah",10,9,Jiwa
+PS1892,2026-03-09,48,P,tiap malam pikiran saya disadap lewat sinyal wifi dan susah tidur,30,4,Jiwa
+PS1893,2026-05-30,36,L,"orang-orang bisa membaca isi pikiran saya dan saya jadi takut keluar rumah, juga waktu berhenti dan hanya saya yang masih bergerak",15,5,Jiwa
+PS1894,2026-01-30,28,L,sejak pindah rumah tetangga memasang kamera di mata cicak untuk mengintai saya,11,3,Jiwa
+PS1895,2026-06-17,23,P,keluhan saya diikuti intel ke mana pun pergi sampai tidak bisa kerja,24,6,Jiwa
+PS1896,2026-04-27,16,P,"dok saya mau cerita, makanan di rumah sengaja diracuni keluarga saya tapi tidak ada yang percaya",5,1,Jiwa
+PS1898,2026-01-22,40,P,keluhan saya utusan dari langit yang harus menyelamatkan dunia terutama malam hari,30,9,Jiwa
+PS1899,2026-11-01,32,L,saya sebenarnya anak raja yang tertukar waktu lahir makin parah,7,3,Jiwa
+PS1900,2026-09-19,27,L,"kata keluarga saya aneh, tapi saya punya kekuatan mengendalikan hujan sejak kemarin, juga saya diikuti intel ke mana pun pergi",22,2,Jiwa
+PS1901,2026-07-07,42,L,"saya bisa bicara dengan kucing dan mereka menjawab, lalu televisi selalu membicarakan saya",16,8,Jiwa
+PS1902,2026-09-20,57,L,"artis terkenal itu diam-diam suami atau istri saya dan saya jadi gampang marah, terus saya curiga semua orang membicarakan saya dari belakang tembok",19,4,Jiwa
+PS1904,2026-08-23,43,L,"kata keluarga saya aneh, tapi saya merasa sudah mati tapi masih berjalan sampai tidak bisa kerja",3,3,Jiwa
+PS1905,2026-04-05,28,P,dok organ dalam saya sudah hilang semua sampai tidak bisa kerja,20,7,Jiwa
+PS1906,2026-01-01,54,L,"dok saya mau cerita, ada ular hidup di dalam perut saya yang mengajak ngobrol sampai tidak bisa kerja",12,9,Jiwa
+PS1907,2026-06-19,44,P,"kata keluarga saya aneh, tapi keluarga saya sudah diganti orang lain yang mirip sudah seminggu",17,1,Jiwa
+PS1908,2026-08-18,20,L,bayangan saya bergerak sendiri sudah seminggu,14,5,Jiwa
+PS1909,2026-05-04,45,L,saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong dan susah tidur,22,8,Jiwa
+PS1910,2026-03-13,26,L,dok ada semut merayap di bawah kulit tapi tidak ada yang bisa melihatnya hilang timbul,2,7,Jiwa
+PS1911,2026-07-26,53,P,lampu jalan berkedip untuk memberi kode kepada saya dan saya jadi takut keluar rumah,4,10,Jiwa
+PS1913,2026-02-05,35,L,"tolong dok, tubuh saya dikendalikan dari jarak jauh dan susah tidur",4,3,Jiwa
+PS1914,2026-09-13,25,P,saya merasa kepala saya terbuat dari kaca dan saya jadi takut keluar rumah,14,5,Jiwa
+PS1915,2026-07-15,33,L,dok waktu berhenti dan hanya saya yang masih bergerak,23,10,Jiwa
+PS1916,2026-09-22,51,P,saya sering bicara sendiri dan tertawa tanpa sebab sudah seminggu,17,8,Jiwa
+PS1917,2026-03-30,44,P,"omongan saya loncat-loncat, kata keluarga tidak nyambung sejak kemarin",19,7,Jiwa
+PS1918,2026-04-08,49,L,sejak pindah rumah saya tidak tidur berhari-hari tapi merasa sangat bertenaga makin parah,15,4,Jiwa
+PS1919,2026-01-09,44,L,dok pikiran saya balapan sampai tidak bisa berhenti bicara,18,6,Jiwa
+PS1920,2026-01-16,57,P,saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya dan saya jadi takut keluar rumah,29,2,Jiwa
+PS1921,2026-01-11,71,L,keluhan saya merasa dunia di sekitar saya tidak nyata dan saya jadi takut keluar rumah,24,3,Jiwa
+PS1922,2026-07-15,27,L,keluhan saya yakin ada orang mengirim guna-guna lewat suara jangkrik makin parah,19,8,Jiwa
+PS1923,2026-08-29,38,P,suara di kepala mengomentari semua yang saya lakukan makin parah,23,5,Jiwa
+PS1924,2026-04-13,65,L,keluhan foto di dinding mengedipkan mata dan mengejek saya sudah seminggu,25,9,Jiwa
+PS1925,2026-10-12,42,L,dok saya dipilih alien untuk jadi penghubung bumi sudah seminggu,3,9,Jiwa
+PS1926,2026-04-17,39,L,tiap malam orang di cermin itu bukan saya tapi tidak ada yang percaya,3,2,Jiwa
+PS1927,2026-02-28,34,L,"tolong dok, saya curiga semua orang membicarakan saya dari belakang tembok makin parah, juga tembok kamar saya bisa bicara",21,2,Jiwa
+PS1928,2026-05-11,19,P,"kata keluarga saya aneh, tapi nama saya disebut terus oleh pengeras suara yang mati sejak kemarin, terus saya merasa kepala saya terbuat dari kaca",6,8,Jiwa
+PS1929,2026-07-02,53,P,"kata keluarga saya aneh, tapi saya mencium bau asap beracun yang cuma saya yang tahu hilang timbul, juga saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya",3,7,Jiwa
+PS1930,2026-07-28,50,L,presiden mengirim perintah ke otak saya,23,2,Jiwa
+PS1931,2026-01-15,45,L,"kata keluarga saya aneh, tapi saya mendengar suara yang menyuruh-nyuruh saya padahal tidak ada orang makin parah",5,10,Jiwa
+PS1934,2026-03-30,22,P,"kata keluarga saya aneh, tapi televisi selalu membicarakan saya sudah seminggu",16,6,Jiwa
+PS1935,2026-01-29,23,L,"kata keluarga saya aneh, tapi penyiar radio mengirim pesan rahasia khusus untuk saya sudah seminggu, terus saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya",15,8,Jiwa
+PS1936,2026-09-01,54,L,"dokter, ada chip yang ditanam di dalam kepala saya sudah seminggu",21,1,Jiwa
+PS1937,2026-04-04,22,L,"tolong dok, pikiran saya disadap lewat sinyal wifi, terus saya mencium bau asap beracun yang cuma saya yang tahu",2,3,Jiwa
+PS1938,2026-04-30,38,P,dok orang-orang bisa membaca isi pikiran saya dan saya jadi takut keluar rumah,20,4,Jiwa
+PS1939,2026-06-25,28,L,"tolong dok, tetangga memasang kamera di mata cicak untuk mengintai saya sejak kemarin",5,5,Jiwa
+PS1940,2026-03-11,22,L,"sudah beberapa hari saya diikuti intel ke mana pun pergi sampai tidak bisa kerja, juga saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya",26,10,Jiwa
+PS1941,2026-02-23,35,P,dok makanan di rumah sengaja diracuni keluarga saya sampai tidak bisa kerja,28,9,Jiwa
+PS1942,2026-05-10,44,L,"tiap malam semua orang di jalan bersekongkol mau mencelakai saya hilang timbul, juga foto di dinding mengedipkan mata dan mengejek saya",17,2,Jiwa
+PS1943,2026-11-12,32,L,"sudah beberapa hari saya utusan dari langit yang harus menyelamatkan dunia sudah seminggu, juga plat nomor kendaraan berisi pesan untuk saya",12,7,Jiwa
+PS1944,2026-10-09,27,L,"dokter, saya sebenarnya anak raja yang tertukar waktu lahir",10,3,Jiwa
+PS1945,2026-10-15,23,L,dok saya punya kekuatan mengendalikan hujan dan saya jadi gampang marah,6,5,Jiwa
+PS1946,2026-06-18,74,P,"dokter, saya bisa bicara dengan kucing dan mereka menjawab dan saya jadi gampang marah, terus tetangga memasang kamera di mata cicak untuk mengintai saya",25,7,Jiwa
+PS1947,2026-04-05,25,P,artis terkenal itu diam-diam suami atau istri saya tapi tidak ada yang percaya,15,5,Jiwa
+PS1948,2026-03-31,24,L,"tolong dok, saya punya triliunan rupiah yang disembunyikan pemerintah hilang timbul",17,8,Jiwa
+PS1949,2026-11-23,37,L,"saya merasa sudah mati tapi masih berjalan sejak kemarin, terus ada chip yang ditanam di dalam kepala saya",10,6,Jiwa
+PS1950,2026-06-11,51,P,tiap malam organ dalam saya sudah hilang semua sudah seminggu,11,4,Jiwa
+PS1951,2026-09-20,74,L,sejak pindah rumah ada ular hidup di dalam perut saya yang mengajak ngobrol sudah seminggu,28,6,Jiwa
+PS1952,2026-05-11,57,L,keluhan keluarga saya sudah diganti orang lain yang mirip dan saya jadi gampang marah,9,5,Jiwa
+PS1953,2026-10-18,21,L,"kata keluarga saya aneh, tapi bayangan saya bergerak sendiri",6,5,Jiwa
+PS1954,2026-06-26,25,L,"tolong dok, saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong",24,9,Jiwa
+PS1956,2026-10-23,59,P,lampu jalan berkedip untuk memberi kode kepada saya,4,9,Jiwa
+PS1957,2026-09-26,43,P,"dok plat nomor kendaraan berisi pesan untuk saya, juga semua orang di jalan bersekongkol mau mencelakai saya",12,7,Jiwa
+PS1958,2026-09-15,41,L,dok tubuh saya dikendalikan dari jarak jauh makin parah,21,1,Jiwa
+PS1959,2026-04-14,48,L,"dok saya mau cerita, saya merasa kepala saya terbuat dari kaca makin parah",27,5,Jiwa
+PS1960,2026-06-11,36,P,"keluhan waktu berhenti dan hanya saya yang masih bergerak tapi tidak ada yang percaya, juga foto di dinding mengedipkan mata dan mengejek saya",16,5,Jiwa
+PS1961,2026-07-26,56,P,saya sering bicara sendiri dan tertawa tanpa sebab sampai tidak bisa kerja,15,10,Jiwa
+PS1962,2026-10-11,33,L,"kata keluarga saya aneh, tapi omongan saya loncat-loncat, kata keluarga tidak nyambung dan saya jadi gampang marah",26,10,Jiwa
+PS1964,2026-07-18,55,L,sudah beberapa hari pikiran saya balapan sampai tidak bisa berhenti bicara sejak kemarin,23,2,Jiwa
+PS1965,2026-04-02,20,P,"dokter, saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya",23,2,Jiwa
+PS1966,2026-05-10,48,P,"kata keluarga saya aneh, tapi saya merasa dunia di sekitar saya tidak nyata dan saya jadi takut keluar rumah",6,6,Jiwa
+PS1967,2026-11-04,21,P,"tiap malam saya yakin ada orang mengirim guna-guna lewat suara jangkrik dan saya jadi gampang marah, terus ada yang berbisik di telinga saya terus padahal saya sendirian",17,3,Jiwa
+PS1968,2026-04-07,41,P,dok suara di kepala mengomentari semua yang saya lakukan dan saya jadi takut keluar rumah,6,7,Jiwa
+PS1970,2026-04-20,63,P,"tolong dok, saya dipilih alien untuk jadi penghubung bumi sudah seminggu, lalu organ dalam saya sudah hilang semua",17,10,Jiwa
+PS1971,2026-11-08,45,L,"sejak pindah rumah orang di cermin itu bukan saya, terus keluarga saya sudah diganti orang lain yang mirip",9,3,Jiwa
+PS1972,2026-02-02,37,P,"dok saya mau cerita, saya curiga semua orang membicarakan saya dari belakang tembok dan saya jadi gampang marah",2,4,Jiwa
+PS1973,2026-03-27,41,P,"dokter, nama saya disebut terus oleh pengeras suara yang mati hilang timbul",16,10,Jiwa
+PS1975,2026-04-09,23,L,"keluhan presiden mengirim perintah ke otak saya, terus pikiran saya disadap lewat sinyal wifi",29,1,Jiwa
+PS1977,2026-01-03,37,P,"kata keluarga saya aneh, tapi ada yang berbisik di telinga saya terus padahal saya sendirian terutama malam hari",11,1,Jiwa
+PS1978,2026-06-19,31,P,"tembok kamar saya bisa bicara terutama malam hari, terus pikiran saya disadap lewat sinyal wifi",30,3,Jiwa
+PS1979,2026-03-22,21,L,televisi selalu membicarakan saya sejak kemarin,24,9,Jiwa
+PS1980,2026-05-17,47,P,sudah beberapa hari penyiar radio mengirim pesan rahasia khusus untuk saya dan saya jadi takut keluar rumah,5,1,Jiwa
+PS1981,2026-09-11,54,P,keluhan ada chip yang ditanam di dalam kepala saya sudah seminggu,5,7,Jiwa
+PS1983,2026-06-09,32,P,orang-orang bisa membaca isi pikiran saya dan saya jadi gampang marah,8,9,Jiwa
+PS1984,2026-07-11,40,L,tetangga memasang kamera di mata cicak untuk mengintai saya,10,1,Jiwa
+PS1985,2026-07-04,35,L,sudah beberapa hari saya diikuti intel ke mana pun pergi tapi tidak ada yang percaya,9,1,Jiwa
+PS1986,2026-08-30,29,L,sudah beberapa hari makanan di rumah sengaja diracuni keluarga saya makin parah,23,6,Jiwa
+PS1987,2026-05-06,27,L,"dok saya mau cerita, semua orang di jalan bersekongkol mau mencelakai saya, terus televisi selalu membicarakan saya",12,2,Jiwa
+PS1988,2026-07-10,44,P,"dok saya mau cerita, saya utusan dari langit yang harus menyelamatkan dunia sampai tidak bisa kerja",1,10,Jiwa
+PS1989,2026-05-05,53,L,keluhan saya sebenarnya anak raja yang tertukar waktu lahir,9,8,Jiwa
+PS1990,2026-03-23,50,L,sejak pindah rumah saya punya kekuatan mengendalikan hujan hilang timbul,29,8,Jiwa
+PS1991,2026-07-18,29,P,tiap malam saya bisa bicara dengan kucing dan mereka menjawab makin parah,20,6,Jiwa
+PS1992,2026-04-24,39,L,"dokter, artis terkenal itu diam-diam suami atau istri saya dan saya jadi takut keluar rumah, juga ada semut merayap di bawah kulit tapi tidak ada yang bisa melihatnya",9,8,Jiwa
+PS1993,2026-01-22,22,P,"tolong dok, saya punya triliunan rupiah yang disembunyikan pemerintah",6,9,Jiwa
+PS1994,2026-06-13,26,P,saya merasa sudah mati tapi masih berjalan makin parah,30,10,Jiwa
+PS1995,2026-09-24,47,L,"dokter, organ dalam saya sudah hilang semua terutama malam hari",28,6,Jiwa
+PS1996,2026-01-31,45,L,sudah beberapa hari ada ular hidup di dalam perut saya yang mengajak ngobrol hilang timbul,20,3,Jiwa
+PS1997,2026-09-19,28,P,keluhan keluarga saya sudah diganti orang lain yang mirip dan susah tidur,12,6,Jiwa
+PS1998,2026-03-20,52,L,"kata keluarga saya aneh, tapi bayangan saya bergerak sendiri terutama malam hari",24,10,Jiwa
+PS1999,2026-01-01,40,P,keluhan saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong dan saya jadi takut keluar rumah,21,3,Jiwa
+PS2000,2026-04-07,25,L,ada semut merayap di bawah kulit tapi tidak ada yang bisa melihatnya,28,5,Jiwa
+PS2001,2026-02-20,45,L,sejak pindah rumah lampu jalan berkedip untuk memberi kode kepada saya,14,5,Jiwa
+PS2002,2026-05-10,21,L,"dokter, plat nomor kendaraan berisi pesan untuk saya, terus saya diikuti intel ke mana pun pergi",3,2,Jiwa
+PS2003,2026-09-20,51,P,"kata keluarga saya aneh, tapi tubuh saya dikendalikan dari jarak jauh sudah seminggu",27,7,Jiwa
+PS2004,2026-08-09,26,L,"dokter, saya merasa kepala saya terbuat dari kaca sudah seminggu",27,5,Jiwa
+PS2005,2026-06-16,46,L,dok waktu berhenti dan hanya saya yang masih bergerak sampai tidak bisa kerja,26,9,Jiwa
+PS2006,2026-07-13,45,P,"kata keluarga saya aneh, tapi saya sering bicara sendiri dan tertawa tanpa sebab makin parah",30,8,Jiwa
+PS2007,2026-02-11,62,P,"sudah beberapa hari omongan saya loncat-loncat, kata keluarga tidak nyambung makin parah, juga plat nomor kendaraan berisi pesan untuk saya",25,2,Jiwa
+PS2008,2026-11-23,22,L,"dokter, saya tidak tidur berhari-hari tapi merasa sangat bertenaga sejak kemarin, lalu saya punya kekuatan mengendalikan hujan",14,10,Jiwa
+PS2009,2026-09-11,38,P,"dokter, pikiran saya balapan sampai tidak bisa berhenti bicara sudah seminggu",12,9,Jiwa
+PS2010,2026-03-07,47,L,"saya mendadak menghabiskan semua uang karena yakin akan jadi orang terkaya makin parah, lalu nama saya disebut terus oleh pengeras suara yang mati",13,2,Jiwa
+PS2011,2026-08-24,60,P,"tolong dok, saya merasa dunia di sekitar saya tidak nyata dan susah tidur",18,3,Jiwa
+PS2013,2026-08-03,69,L,"sudah beberapa hari suara di kepala mengomentari semua yang saya lakukan makin parah, juga waktu berhenti dan hanya saya yang masih bergerak",2,2,Jiwa
+PS2014,2026-05-17,41,L,"dok saya mau cerita, foto di dinding mengedipkan mata dan mengejek saya sampai tidak bisa kerja, lalu waktu berhenti dan hanya saya yang masih bergerak",21,7,Jiwa
+PS2015,2026-05-14,36,P,"dokter, saya dipilih alien untuk jadi penghubung bumi sejak kemarin",11,10,Jiwa
+PS2016,2026-02-14,28,L,orang di cermin itu bukan saya sampai tidak bisa kerja,16,1,Jiwa
+PS2018,2026-09-16,51,L,sejak pindah rumah nama saya disebut terus oleh pengeras suara yang mati,3,10,Jiwa
+PS2019,2026-11-05,55,P,"kata keluarga saya aneh, tapi saya mencium bau asap beracun yang cuma saya yang tahu sudah seminggu",29,1,Jiwa
+PS2020,2026-01-24,47,L,sudah beberapa hari presiden mengirim perintah ke otak saya,7,3,Jiwa
+PS2021,2026-03-14,33,L,saya mendengar suara yang menyuruh-nyuruh saya padahal tidak ada orang dan saya jadi takut keluar rumah,26,9,Jiwa
+PS2022,2026-01-01,33,L,"dokter, ada yang berbisik di telinga saya terus padahal saya sendirian terutama malam hari",18,10,Jiwa
+PS2023,2026-03-20,62,L,"dokter, tembok kamar saya bisa bicara makin parah",29,8,Jiwa
+PS2024,2026-03-16,40,P,"tolong dok, televisi selalu membicarakan saya",28,3,Jiwa
+PS2025,2026-08-27,34,L,"sudah beberapa hari penyiar radio mengirim pesan rahasia khusus untuk saya dan saya jadi takut keluar rumah, terus presiden mengirim perintah ke otak saya",7,1,Jiwa
+PS2026,2026-08-07,47,P,sejak pindah rumah ada chip yang ditanam di dalam kepala saya sudah seminggu,17,1,Jiwa
+PS2027,2026-07-20,31,P,pikiran saya disadap lewat sinyal wifi,10,10,Jiwa
+PS2028,2026-08-28,23,L,keluhan orang-orang bisa membaca isi pikiran saya sampai tidak bisa kerja,8,4,Jiwa
+PS2029,2026-10-26,44,P,"dokter, tetangga memasang kamera di mata cicak untuk mengintai saya makin parah, lalu orang-orang bisa membaca isi pikiran saya",21,9,Jiwa
+PS2030,2026-01-28,60,L,saya diikuti intel ke mana pun pergi hilang timbul,25,9,Jiwa
+PS2031,2026-05-23,26,L,makanan di rumah sengaja diracuni keluarga saya sampai tidak bisa kerja,23,3,Jiwa
+PS2033,2026-07-13,42,L,sejak pindah rumah saya utusan dari langit yang harus menyelamatkan dunia dan saya jadi gampang marah,21,6,Jiwa
+PS2034,2026-01-01,44,P,sejak pindah rumah saya sebenarnya anak raja yang tertukar waktu lahir makin parah,24,4,Jiwa
+PS2036,2026-11-23,23,L,"tiap malam saya bisa bicara dengan kucing dan mereka menjawab dan susah tidur, terus orang-orang bisa membaca isi pikiran saya",16,9,Jiwa
+PS2037,2026-02-13,60,L,"sejak pindah rumah artis terkenal itu diam-diam suami atau istri saya makin parah, terus tembok kamar saya bisa bicara",21,10,Jiwa
+PS2038,2026-04-17,27,P,sejak pindah rumah saya punya triliunan rupiah yang disembunyikan pemerintah dan saya jadi takut keluar rumah,4,8,Jiwa
+PS2039,2026-07-05,30,P,tiap malam saya merasa sudah mati tapi masih berjalan,26,8,Jiwa
+PS2040,2026-08-06,48,L,keluhan organ dalam saya sudah hilang semua dan saya jadi takut keluar rumah,20,9,Jiwa
+PS2041,2026-08-25,44,L,tiap malam ada ular hidup di dalam perut saya yang mengajak ngobrol sejak kemarin,9,7,Jiwa
+PS2042,2026-01-22,25,L,sejak pindah rumah keluarga saya sudah diganti orang lain yang mirip dan saya jadi gampang marah,26,9,Jiwa
+PS2043,2026-06-04,37,L,bayangan saya bergerak sendiri makin parah,2,4,Jiwa
+PS2044,2026-10-29,35,P,saya melihat orang tak dikenal duduk di kamar padahal keluarga bilang kosong sejak kemarin,14,9,Jiwa
+PS2046,2026-08-29,58,L,sejak pindah rumah lampu jalan berkedip untuk memberi kode kepada saya dan susah tidur,4,8,Jiwa
+PS2047,2026-11-12,64,L,plat nomor kendaraan berisi pesan untuk saya tapi tidak ada yang percaya,4,8,Jiwa
+PS2048,2026-02-03,43,L,tubuh saya dikendalikan dari jarak jauh hilang timbul,11,8,Jiwa
+PS2049,2026-08-16,55,L,saya merasa kepala saya terbuat dari kaca terutama malam hari,28,7,Jiwa
+PS2050,2026-10-06,23,P,"waktu berhenti dan hanya saya yang masih bergerak makin parah, lalu keluarga saya sudah diganti orang lain yang mirip",10,6,Jiwa
